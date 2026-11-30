@@ -1,0 +1,36 @@
+{
+ "key": "1f53f0ab9b64",
+ "duration": 1.567313,
+ "words": [
+  {
+   "start": 0.171,
+   "end": 0.301,
+   "text": "Họ"
+  },
+  {
+   "start": 0.301,
+   "end": 0.496,
+   "text": "nghi"
+  },
+  {
+   "start": 0.496,
+   "end": 0.724,
+   "text": "Người"
+  },
+  {
+   "start": 0.724,
+   "end": 0.854,
+   "text": "là"
+  },
+  {
+   "start": 0.854,
+   "end": 1.049,
+   "text": "gián"
+  },
+  {
+   "start": 1.049,
+   "end": 1.324,
+   "text": "điệp."
+  }
+ ]
+}

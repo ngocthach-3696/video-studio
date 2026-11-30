@@ -1,0 +1,46 @@
+{
+ "key": "2b55120e95b7",
+ "duration": 2.847313,
+ "words": [
+  {
+   "start": 0.152,
+   "end": 0.381,
+   "text": "Bốn"
+  },
+  {
+   "start": 0.381,
+   "end": 0.701,
+   "text": "tháng"
+  },
+  {
+   "start": 0.701,
+   "end": 0.975,
+   "text": "trôi"
+  },
+  {
+   "start": 0.975,
+   "end": 1.331,
+   "text": "qua."
+  },
+  {
+   "start": 1.523,
+   "end": 1.843,
+   "text": "Người"
+  },
+  {
+   "start": 1.843,
+   "end": 2.025,
+   "text": "tự"
+  },
+  {
+   "start": 2.025,
+   "end": 2.208,
+   "text": "tả"
+  },
+  {
+   "start": 2.208,
+   "end": 2.535,
+   "text": "mình:"
+  }
+ ]
+}

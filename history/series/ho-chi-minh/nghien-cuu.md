@@ -41,5 +41,5 @@ Không đưa vào video: chuyện hôn nhân 1926; cáo buộc vụ Phan Bội C
 ## Chia tập (dự kiến)
 1. 1911–1923: anh Ba → Chen Vang biến mất khỏi Pa-ri.
 2. 1924–1933: Quảng Châu → Thầu Chín → Hồng Kông, Tống Văn Sơ, "đã chết".
-3. 1934–1945: Moskva im lặng → Pác Bó → nhà tù Quảng Tây → OSS → Tuyên ngôn.
+3. 1934–1945 (đã làm thành nhiều tập): tập 3 = Pác Bó 1941–42; tập 4 = nhà tù Quảng Tây 1942–43; tập 5 = 1945 Tân Trào, OSS, Tuyên ngôn (người dùng chốt tách 2026-11-28).
 4. (thêm) 1945–46. 5. (thêm) 1965–69 Di chúc, ngày mất bị dời.

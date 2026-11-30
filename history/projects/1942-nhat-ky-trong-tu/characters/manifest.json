@@ -1,0 +1,23 @@
+{
+ "bac-1942": {
+  "provider": "manual"
+ },
+ "pham-van-dong": {
+  "provider": "manual"
+ },
+ "vo-nguyen-giap": {
+  "provider": "manual"
+ },
+ "anh-cap": {
+  "provider": "manual"
+ },
+ "si-quan-qdd": {
+  "provider": "manual"
+ },
+ "linh-gac": {
+  "provider": "manual"
+ },
+ "dan-dao": {
+  "provider": "manual"
+ }
+}

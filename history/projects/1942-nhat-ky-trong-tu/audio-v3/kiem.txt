@@ -1,0 +1,307 @@
+s001 dur 4.21 tail 0.23 last viết/viết
+  REF: Năm một chín bốn ba, ở Cao Bằng… một bài điếu văn được giao người viết.
+  HYP: năm 1943 ở Cao Bằng, một bài đíu văn được giao người viết.
+s002 dur 1.96 tail 0.22 last đồng/đồng
+  REF: Người nhận việc ấy là Phạm Văn Đồng.
+  HYP: Người nhận việc ấy là phạm văn đồng.
+s003 dur 2.77 tail 0.19 last ra/ra
+  REF: Chiếc va li mây của người đã khuất được mở ra.
+  HYP: Chiếc va ly may của người đã khuất được mở ra.
+s004 dur 3.00 tail 0.29 last niệm/niệm
+  REF: Mọi người lặng lẽ tìm vài món để giữ làm kỷ niệm.
+  HYP: Mọi người lặng lẽ tìm vài món để giữ làm kỷ niệm.
+s005 dur 3.87 tail 0.24 last quốc/quốc
+  REF: Tin báo về: Bác đã mất… trong một nhà tù bên Trung Quốc.
+  HYP: Tin báo về bác đã mất trong một nhà tù bên Trung Quốc.
+s006 dur 2.59 tail 0.16 last sống/sống
+  REF: Nhưng lúc ấy… Bác vẫn còn sống.
+  HYP: Nhưng lúc ấy, Bác vẫn còn sống.
+s007 dur 3.55 tail 0.19 last nhầm/nhầm
+  REF: Cả cái tang ấy bắt đầu từ hai tiếng Trung Quốc… bị nghe nhầm.
+  HYP: Cả cái ta ngấy bắt đầu từ hai tiếng Trung Quốc bị nghe nhầm.
+s008 dur 3.24 tail 0.17 last cùm/cùm
+  REF: Còn Người khi ấy đang ngồi trong ngục, một chân bị cùm.
+  HYP: Còn người khi ấy đang ngồi trong ngục, một chân bị cùm.
+s009 dur 1.41 tail 0.16 last thơ/thơ
+  REF: Và Người đang làm thơ.
+  HYP: và người đang làm thơ.
+s010 dur 3.55 tail 0.13 last thơ/thơ
+  REF: Mười ba tháng. Mười tám nhà lao. Hơn một trăm bài thơ.
+  HYP: 13 tháng, 18 nhà lao, hơn 100 bài thơ.
+s011 dur 4.91 tail 0.19 last yên/yên
+  REF: Rồi một ngày, ở nhà nhận được mấy chữ Người viết: "Ở bên này… bình yên."
+  HYP: Rồi một ngày ở nhà nhận được mấy chữ người viết ở bên này Bình Yên.
+s012 dur 4.52 tail 0.27 last nào/nào
+  REF: Bị trói, bị cùm, bị tưởng là đã chết. Vậy bình yên ở chỗ nào?
+  HYP: bị trói, bị cùm, bị tưởng là đã chết. Vậy bình yên ở chỗ nào?
+s013 dur 3.71 tail 0.13 last nhé/nhé
+  REF: Hôm nay, hãy cùng Vy mở cuốn sổ nhỏ của những ngày trong ngục ấy nhé.
+  HYP: Hôm nay, hãy cùng vi mở quấn sổ nhỏ của những ngày trong ngục ấy nhé!
+s014 dur 4.60 tail 0.30 last quốc/quốc
+  REF: Ngày mười ba tháng Tám năm một chín bốn hai, Người rời Pác Bó, sang Trung Quốc.
+  HYP: Ngày 13 tháng 8 năm 1942, người dời bác bó sang Trung Quốc.
+s015 dur 3.47 tail 0.22 last dương/dương
+  REF: Người đi tìm đồng minh, trong lúc phát xít Nhật đã vào Đông Dương.
+  HYP: người đi tìm đồng minh trong lúc phát sít nhật đã vào Đông Dương.
+s016 dur 4.36 tail 0.20 last minh/minh
+  REF: Trong túi là tấm danh thiếp nhà báo, mang một cái tên mới… Hồ Chí Minh.
+  HYP: Trong túi là tấm danh thiếp nhà báo mang một cái tên mới Hồ Chí Minh.
+s017 dur 4.68 tail 0.21 last quốc/quốc
+  REF: Cái tên ấy để che một cái tên cũ mà mật thám nhiều nước đang tìm: Nguyễn Ái Quốc.
+  HYP: Cái tên ấy để che một cái tên cũ mà mật thám nhiều nước đang tìm, nguyễn ai quốc.
+s018 dur 2.93 tail 0.24 last tuổi/tuổi
+  REF: Dẫn đường cho Người là một chàng trai mười chín tuổi.
+  HYP: Dẫn đường cho người là một chàng trai 19 tuổi.
+s019 dur 3.87 tail 0.23 last tây/tây
+  REF: Cuối tháng Tám, hai người dừng chân ở phố chợ Túc Vinh, Quảng Tây.
+  HYP: Cuối tháng 8, hai người dừng chân ở phố chợ Túc Vinh, Quảng Tây.
+s020 dur 2.59 tail 0.17 last giấy/giấy
+  REF: Lính Quốc dân đảng chặn lại, đòi xem giấy.
+  HYP: Lính quốc dân đảng chặn lại, đòi xem giấy.
+s021 dur 2.59 tail 0.14 last hạn/hạn
+  REF: Tờ giấy thông hành của Người… đã quá hạn.
+  HYP: tờ giấy thông hành của người đã quá hạn.
+s022 dur 1.57 tail 0.12 last điệp/điệp  <-- KIỂM
+  REF: Họ nghi Người là gián điệp.
+  HYP: Họ nghi người là gián điệp.
+s023 dur 6.27 tail 0.15 last nhân/nhân
+  REF: Bị bắt ngày hai mươi bảy hay hai mươi chín, sách chép khác nhau. Cái chắc là: từ chiều hôm ấy, Người thành tù nhân.
+  HYP: bị bắt ngày 27-29 xách chép khác nhau. Cái chắc là từ chiều hôm ấy người thành tủ nhân.
+s024 dur 2.59 tail 0.24 last bắt/bắt
+  REF: Tin dữ về đến Pác Bó: Bác bị bắt.
+  HYP: Tin giữ về đến bác bó. Bác bị bắt!
+s025 dur 1.80 tail 0.25 last đi/đi
+  REF: Rồi bắt đầu những chuyến giải đi.
+  HYP: rồi bắt đầu những chuyến giải đi.
+s026 dur 3.87 tail 0.15 last đường/đường
+  REF: Có hôm gà gáy lần đầu, trời còn tối, đã bị giải lên đường.
+  HYP: Có hôm gà gái lần đầu, trời còn tối đã bị giải lên đường.
+s027 dur 3.08 tail 0.23 last bên/bên
+  REF: Đi bộ qua đèo, có lính cầm súng kèm hai bên.
+  HYP: Đi bộ qua đèo, có lính cầm súng kèm hai bên.
+s028 dur 4.91 tail 0.11 last trùng/trùng  <-- KIỂM
+  REF: Người viết: "Đi đường mới biết gian lao. Núi cao rồi lại núi cao trập trùng."
+  HYP: Người viết, đi đường mới biết gian lao, núi cao rồi lại núi cao chập trùng.
+s029 dur 3.71 tail 0.28 last chì/chi  <-- KIỂM
+  REF: Đến nơi nghỉ, người tù chẳng có gì, ngoài một mẩu bút chì.
+  HYP: Đến nơi nghỉ, người tu chẳng có gì ngoài một mẫu bút chi?
+s030 dur 2.35 tail 0.25 last cũ/cụ  <-- KIỂM
+  REF: Giấy viết là mép trắng của những tờ báo cũ.
+  HYP: Giấy viết là mép trắng của những tờ báo cụ.
+s031 dur 4.68 tail 0.19 last tù/tù
+  REF: Viết xong, Người khâu lại thành tập, ngoài bìa đề: "Chuyện sinh hoạt trong tù".
+  HYP: viết xong người khâu lại thành tập, ngoài bia đề, chuyện sinh hoạt trong tù.
+s032 dur 5.33 tail 0.26 last lao/lao
+  REF: Trang đầu, Người chép bốn câu: "Thân thể ở trong lao. Tinh thần ở ngoài lao."
+  HYP: Trang đầu người chép bốn câu, thân thể ở trong lao, tinh thần ở ngoài lao.
+s033 dur 3.87 tail 0.23 last đây/đây
+  REF: Hãy nhớ bốn câu này. Chữ "bình yên"… bắt đầu từ đây.
+  HYP: Hãy nhớ 4 câu này. Chữ bình yên bắt đầu từ đây.
+s034 dur 3.71 tail 0.14 last cùm/cùm
+  REF: Đêm trong nhà lao, có một thứ Người gặp nhiều nhất… cái cùm.
+  HYP: Đêm trong nhà lao, có một thứ người gặp nhiều nhất, cái cùm.
+s035 dur 4.52 tail 0.23 last tù/tù
+  REF: Người tả nó như một con thú, đêm nào cũng há miệng đớp lấy chân phải người tù.
+  HYP: Người tả nó như một con thú, đêm nào cũng há miệng đớp lấy trên phải người tù.
+s036 dur 2.69 tail 0.17 last tiền/tiền
+  REF: Có nhà lao, người mới vào phải nộp tiền.
+  HYP: Có nhà lao, người mới vào phải nộp tiền.
+s037 dur 3.47 tail 0.15 last ngày/ngày
+  REF: Có nhà lao rận nhiều đến mức tù nhân bắt rận như một việc hằng ngày.
+  HYP: Có nhà lao dẫn nhiều đến mức tù nhân bắt dẫn như một việc hàng ngày.
+s038 dur 3.40 tail 0.19 last mẹ/mẹ
+  REF: Có nhà lao giam cả một em bé, khóc oa oa bên người mẹ.
+  HYP: Có nhà lao giam cả một em bé khóc hoa hoa bên người mẹ.
+s039 dur 3.08 tail 0.26 last thay/thay
+  REF: Cha em trốn lính, nên mẹ em phải vào tù thay.
+  HYP: Chà em chốn lính nên mẹ em phải vào tù thay.
+s040 dur 2.85 tail 0.15 last mình/mình
+  REF: Bốn tháng trôi qua. Người tự tả mình:
+  HYP: Bốn tháng trôi qua, người tự tả mình.
+s041 dur 2.93 tail 0.19 last phần/phần
+  REF: "Răng rụng mất một chiếc. Tóc bạc thêm mấy phần."
+  HYP: rằng dụng mất một chiếc, tóc bạc thêm mấy phần.
+s042 dur 3.16 tail 0.13 last thân/thân
+  REF: "Gầy đen như quỷ đói. Ghẻ lở mọc đầy thân."
+  HYP: gầy đen như quỷ đói, gẹ lở mọc đầy thân.
+s043 dur 4.60 tail 0.22 last vững/vững
+  REF: Năm ấy, Người năm mươi hai tuổi. Mắt mờ đi, chân bước không vững.
+  HYP: Năm ấy, người 52 tuổi, mắt mở đi, chân bước không vững.
+s044 dur 3.97 tail 0.24 last tỉnh/tỉnh
+  REF: Tới Nam Ninh, tỉnh không nhận xét xử, vì lệnh bắt không phải của tỉnh.
+  HYP: tới Nam Ninh tỉnh không nhận xét sử vì lệnh bắt không phải của tỉnh.
+s045 dur 1.88 tail 0.23 last tiếp/tiếp
+  REF: Thế là Người lại bị giải đi tiếp.
+  HYP: Thế là người lại bị giải đi tiếp.
+s046 dur 4.28 tail 0.23 last thơ/thơ
+  REF: Mười ba huyện. Mười tám nhà lao. Chính Người đếm lại trong một bài thơ.
+  HYP: Mười ba huyện, 18 nhà lao, chính người đếm lại trong một bài thơ.
+s047 dur 3.40 tail 0.27 last buộc/buộc
+  REF: Đi qua ngần ấy nơi, mà không ai tìm được một tội gì để buộc.
+  HYP: đi qua ngần lấy nơi mà không ai tìm được một tội gì để buộc.
+s048 dur 3.63 tail 0.16 last khóc/khóc
+  REF: Nhưng lật cuốn sổ ra, người ta không gặp một người tù than khóc.
+  HYP: nhưng lật cuốn sổ ra người ta không gặp một người tủ than khóc.
+s049 dur 2.51 tail 0.10 last cười/cười  <-- KIỂM
+  REF: Người ta gặp một người tù… đang cười.
+  HYP: Người ta gặp một người tu đang cười
+s050 dur 4.52 tail 0.20 last khai/khai
+  REF: Ở ngoài, đánh bạc thì bị bắt giam. Trong tù, đánh bạc lại được công khai.
+  HYP: Ở ngoài, đánh bạc thì bị bắt giam, trong tù, đánh bạc lại được công khai.
+s051 dur 4.60 tail 0.22 last tù/tù
+  REF: Người viết: con bạc vào tù cứ tiếc mãi… "sao trước không vô quách ở tù".
+  HYP: Người viết, con bạc vào tù cứ tiết mãi, sao trước không vô quách ở tù.
+s052 dur 4.60 tail 0.15 last ăn/ăn
+  REF: Ở nhà lao Lai Tân, ban trưởng chuyên đánh bạc. Cảnh trưởng giải người để kiếm ăn.
+  HYP: Phở nhà Lao Lightton ban trưởng chuyên đánh bạc. Cảnh trưởng giải người để kiếm ăn.
+s053 dur 2.51 tail 0.21 last công/công
+  REF: Huyện trưởng thì chong đèn, làm việc công.
+  HYP: Huyện trưởng thì trong đèn làm việc công.
+s054 dur 4.68 tail 0.22 last bình/bình
+  REF: Câu cuối bài, Người chỉ hạ một chữ: "Trời đất Lai Tân… vẫn thái bình."
+  HYP: Câu cuối bài, người chỉ hạ một chữ, trời đất lai tân vẫn thái bình.
+s055 dur 3.00 tail 0.26 last tát/tác  <-- KIỂM
+  REF: Hai chữ "thái bình"… mà đọc lên như một cái tát.
+  HYP: Hai chữ thái bình mà đọc lên như một cái tác.
+s056 dur 3.32 tail 0.19 last trăng/trăng
+  REF: Rồi có đêm, qua khe cửa nhà lao, Người thấy trăng.
+  HYP: Rồi có đêm qua khê cửa nhà lao người thấy trăng.
+s057 dur 2.19 tail 0.11 last hoa/hoa  <-- KIỂM
+  REF: "Trong tù không rượu cũng không hoa."
+  HYP: trong tù không dựa cũng không hoa.
+s058 dur 4.44 tail 0.18 last thơ/thơ
+  REF: "Người ngắm trăng soi ngoài cửa sổ. Trăng nhòm khe cửa ngắm nhà thơ."
+  HYP: Người ngắm trăng xoay ngoài cửa sổ, trăng nhòm khê cửa ngắm nhà thơ.
+s059 dur 4.99 tail 0.13 last ấy/khẻ  <-- KIỂM
+  REF: Cái cùm giữ được chân. Cánh cửa khóa được người. Nhưng không khóa được cái khe ấy.
+  HYP: Cái cùm giữ được chân, cánh cửa khóa được người, nhưng không khóa được cái khẻ.
+s060 dur 3.79 tail 0.20 last ngô/ngô
+  REF: Một chiều bị giải qua xóm núi, Người thấy một cô gái đang xay ngô.
+  HYP: Một chiều bị giải qua sóm núi, người thấy một cô gái đang xây ngô.
+s061 dur 4.60 tail 0.15 last hồng/hồng
+  REF: "Cô em xóm núi xay ngô tối. Xay hết… lò than đã rực hồng."
+  HYP: Cô em xóng núi xay ngô tối, xay hết, lò than đã dực hồng.
+s062 dur 3.24 tail 0.20 last hồng/hồng
+  REF: Bài thơ mở bằng trời tối, khép bằng ánh lửa hồng.
+  HYP: Bài thơ mở bằng trời tối khép bằng ánh lửa hồng.
+s063 dur 3.40 tail 0.21 last người/người
+  REF: Trong lúc ấy, ở Cao Bằng, không ai có tin gì về Người.
+  HYP: Trong lúc ấy, ở cao bằng, không ai có tin gì về người.
+s064 dur 3.47 tail 0.26 last lạng/lạng
+  REF: Năm một chín bốn ba, Pháp khủng bố trắng khắp Cao Bắc Lạng.
+  HYP: năm 1943 Pháp khủng bố trắng khắp cao bắc lạng
+s065 dur 3.08 tail 0.25 last tin/tin
+  REF: Một cán bộ tên Cáp được cử sang Trung Quốc dò tin.
+  HYP: một cán bộ tên cáp được cử sang Trung Quốc giò tin.
+s066 dur 2.59 tail 0.21 last người/người
+  REF: Anh hỏi một sĩ quan Quốc dân đảng về Người.
+  HYP: Anh hỏi một sĩ quan quốc dân đảng về người.
+s067 dur 2.93 tail 0.18 last lần/lần
+  REF: Viên sĩ quan đáp hai tiếng, lặp lại hai lần.
+  HYP: Viện sĩ Quan đáp 2 tiếng, lập lại 2 lần.
+s068 dur 2.93 tail 0.13 last rồi/rồi
+  REF: Anh Cáp nghe ra… chết rồi, chết rồi.
+  HYP: Anh cắp nghe ra, chết rồi, chết rồi.
+s069 dur 5.07 tail 0.15 last đồng/đồng
+  REF: Tin ấy về đến cơ quan. Thư báo cáo gửi về Trung ương. Điếu văn giao cho Phạm Văn Đồng.
+  HYP: Tìn ấy về đến cơ quan, thư báo cáo gửi về Trung ương, đíu văn giao cho phạm văn đồng.
+s070 dur 4.52 tail 0.20 last rưng/dưng  <-- KIỂM
+  REF: Võ Nguyên Giáp kể, đêm ấy đi qua đồi cỏ tranh, nước mắt cứ rưng rưng.
+  HYP: Võ nguyên giáp kể. Để mấy đi qua đôi cỏ tranh, nước mắt cứ dưng dưng.
+s071 dur 4.13 tail 0.08 last người/người  <-- KIỂM
+  REF: Họ còn định cử anh Cáp sang lần nữa, để hỏi cho chắc… và tìm mộ Người.
+  HYP: Họ còn định cử anh cáp sang lần nữa để hỏi cho chắc và tìm mộ người.
+s072 dur 4.52 tail 0.11 last thả/thả  <-- KIỂM
+  REF: Nhưng bên kia biên giới, tháng Chín năm một chín bốn ba… Người được thả.
+  HYP: Nhưng bên kia bên giới, tháng 9 năm 1943, người được thả.
+s073 dur 4.99 tail 0.28 last gì/gì
+  REF: Vì sao được thả, các sách kể khác nhau. Cái chắc là: chẳng ai tìm được tội gì.
+  HYP: Vì sao được thả các sách kể khác nhau? Cái chắc là chẳng ai tìm được tội gì?
+s074 dur 5.56 tail 0.31 last quốc/quốc
+  REF: Có tài liệu chép, vị tướng giữ Người không báo lên trên rằng Hồ Chí Minh… chính là Nguyễn Ái Quốc.
+  HYP: Có tài liệu chép, vị tướng giữ người không báo lên trên rằng Hồ Chí Minh chính là nguyện ái quốc.
+s075 dur 2.27 tail 0.22 last nó/nó
+  REF: Cái tên mới đã làm đúng việc của nó.
+  HYP: Cái tên mới đã làm đúng việc của nó.
+s076 dur 3.47 tail 0.11 last đầu/đầu  <-- KIỂM
+  REF: Ra tù, chân Người yếu đến mức phải tập leo núi lại từ đầu.
+  HYP: Gia tù, chân người yếu đến mức phải tập leo núi lại từ đầu.
+s077 dur 6.77 tail 0.17 last bụi/bụi
+  REF: Trên núi, Người viết: "Mây ôm dãy núi, núi ôm mây. Lòng sông như gương, không chút bụi."
+  HYP: Trên núi người viết, mây ôm dãy núi, núi ôm mây, lòng xong như gương, không chút bụi.
+s078 dur 3.55 tail 0.28 last nước/nước
+  REF: Rồi Người chép bài thơ ấy vào lề một tờ báo, gửi về nước.
+  HYP: Rồi người chép bài thợ ấy vào lề một tờ báo gửi về nước.
+s079 dur 5.07 tail 0.24 last không/không
+  REF: Ở Cao Bằng, mấy người xúm quanh tờ báo vừa tới: "Anh xem, có đúng chữ của Bác không?"
+  HYP: Ở cao bằng mấy người súng quanh tờ báo vừa tới,  anh xem có đúng chữ của bác không?
+s080 dur 1.57 tail 0.25 last ngay/ngay
+  REF: Võ Nguyên Giáp nhận ra ngay.
+  HYP: Võ nguyên giáp nhận ra ngay.
+s081 dur 4.83 tail 0.25 last yên/yên
+  REF: "Chúc chư huynh ở nhà mạnh khỏe và cố gắng công tác. Ở bên này… bình yên."
+  HYP: Chúc Chư Huyên ở nhà mạnh khỏe và cố gắng công tác.  Ở bên này, bình yên.
+s082 dur 2.77 tail 0.24 last nào/nào
+  REF: Họ gọi anh Cáp tới. Thế này là thế nào?
+  HYP: Họ gọi anh Cắp tới, thế này là thế nào?
+s083 dur 2.35 tail 0.25 last đáp/đáp
+  REF: Anh Cáp nhắc lại câu viên sĩ quan đáp.
+  HYP: Anh Cáp nhắc lại cầu viên sĩ quan đáp.
+s084 dur 4.44 tail 0.08 last phải/phải  <-- KIỂM
+  REF: Viên sĩ quan nói "sư tờ, sư tờ", nghĩa là: phải, phải.
+  HYP: Viên sĩ Quà nói sư tờ, sư tờ, nghĩa là phải, phải.
+s085 dur 4.60 tail 0.11 last rồi/rồi  <-- KIỂM
+  REF: Anh Cáp nghe thành "xử lờ, xử lờ", nghĩa là: chết rồi, chết rồi.
+  HYP: Anh Cáp nghe thành sử lờ, sử lờ, nghĩa là, chết rồi, chết rồi.
+s086 dur 2.77 tail 0.18 last tang/tăng  <-- KIỂM
+  REF: Một tiếng nghe nhầm… suýt thành một đám tang.
+  HYP: Một tiếng nghe nhầm, suít thành một đám tăng.
+s087 dur 1.72 tail 0.21 last nào/nào
+  REF: Vậy "bình yên" ở chỗ nào?
+  HYP: Vậy bình yên ở chỗ nào?
+s088 dur 5.96 tail 0.11 last thơ/thơ  <-- KIỂM
+  REF: Thân bị cùm, bị giải, bị đói. Nhưng mỗi lần như thế, cuốn sổ lại dày thêm một bài thơ.
+  HYP: Thân bị cùm, bị giải, bị đói. Nhưng mỗi lần như thế, cuốn sổ lại dày thêm một bài thơ.
+s089 dur 5.07 tail 0.11 last lao/lao  <-- KIỂM
+  REF: Nhà lao giữ được thân. Còn tinh thần, đúng như bốn câu đầu sổ, vẫn ở ngoài lao.
+  HYP: Nhà lao giữ được thân, còn tinh thân đúng như bốn câu đầu sổ vẫn ở ngoài lao.
+s090 dur 3.71 tail 0.16 last mình/mình
+  REF: Bình yên, với Người, là không cho nhà tù bước vào bên trong mình.
+  HYP: Bình yên với người là không cho nhà tù bước vào bên trong mình.
+s091 dur 4.60 tail 0.23 last ký/ký
+  REF: Ở Liễu Châu, Người chép sạch cuốn sổ, đặt tên: "Ngục trung nhật ký".
+  HYP: Ở Liệu Châu, người chép sạch quấn sổ đặt tên Ngục Trung Nhật Ký.
+s092 dur 5.15 tail 0.19 last năm/năm
+  REF: Lạ là ngoài bìa, Người ghi năm một chín ba hai đến một chín ba ba… lùi đúng mười năm.
+  HYP: Lạ là ngoài bia, người ghi năm 1932 đến 1933 lùi đúng 10 năm.
+s093 dur 3.16 tail 0.23 last hoàn/hoàn
+  REF: Ngày thật chỉ nằm ở trang cuối, ngay trên chữ "hoàn".
+  HYP: Ngay thật chỉ nằm ở trang cuối, ngay trên Chữ Hoàn.
+s094 dur 5.25 tail 0.21 last rối/rối
+  REF: Vì sao ghi lùi, Người không để lại lời nào. Nhiều người đoán, đó là để tránh rắc rối.
+  HYP: Vì sao ghi lùi người không để lại lời nào, nhiều người đoán đó là để tránh rắc rối.
+s095 dur 2.85 tail 0.29 last lạc/lạc
+  REF: Sau năm một chín bốn lăm, cuốn sổ thất lạc.
+  HYP: sau năm 1945, cuốn sổ thất lạc.
+s096 dur 4.44 tail 0.27 last gửi/gửi
+  REF: Mười năm sau, Văn phòng Chủ tịch phủ nhận một phong bì… không ghi tên người gửi.
+  HYP: 10 năm sau, văn phòng chủ tịch phủ nhận một phong bì không ghi tên người gửi.
+s097 dur 3.71 tail 0.25 last chú/chú
+  REF: Bên trong là cuốn sổ nhỏ ấy. Bác chỉ nói: "Bác cảm ơn chú!"
+  HYP: Bên trong là cuốn sổ nhỏ ấy. Bác chỉ nói, bác cảm ơn chú.
+s098 dur 5.80 tail 0.19 last thơ/thơ
+  REF: Hôm nay, cuốn sổ là bảo vật quốc gia. Học sinh vẫn đọc "trăng nhòm khe cửa ngắm nhà thơ".
+  HYP: Hôm nay, quấn sổ là bảo vật quốc gia. Học sinh vẫn đọc trang nhòm khe cửa ngắm nhà thơ.
+s099 dur 5.88 tail 0.22 last năm/năm
+  REF: Một bài điếu văn chưa kịp đọc. Một tờ báo có mấy dòng chữ. Một cuốn sổ ghi lùi mười năm.
+  HYP: Một bài đíu văn chưa kịp đọc, một tờ báo có mấy dòng chữ, một cuốn sổ ghi lùi 10 năm.
+s100 dur 3.40 tail 0.20 last bằng/bằng
+  REF: Tháng Chín năm một chín bốn bốn, Người về lại Cao Bằng.
+  HYP: tháng 9 năm 1944, người về lại cao bằng.
+s101 dur 5.64 tail 0.25 last thật/thật
+  REF: Mười một tháng sau, ở Tân Trào, Người sốt mê man. Lần này… suýt chết thật.
+  HYP: 11 tháng sau, ở Tân Chào, người sốt mê man, lần này suít chết thật.
+s102 dur 3.97 tail 0.12 last rừng/dừng  <-- KIỂM
+  REF: Và người đến bên giường bệnh lại là một người lính Mỹ, vừa nhảy dù xuống rừng.
+  HYP: và người đến bên dường bệnh lại là một người lính Mỹ vừa nhảy dù xuống dừng.
+XONG
