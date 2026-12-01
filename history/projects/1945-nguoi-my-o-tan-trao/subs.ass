@@ -1,0 +1,34 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans Condensed,82,&H00FFFFFF,&H000000FF,&H00000000,&H78000000,-1,0,0,0,100,100,0,0,1,6,3,2,110,110,420,1
+Style: Title,Noto Sans Condensed,120,&H00C8E6F5,&H000000FF,&H0014243A,&H64000000,-1,0,0,0,100,100,0,0,1,7,4,8,60,60,190,1
+Style: Watermark,Noto Sans Condensed,37,&H50E0E0E0,&H000000FF,&H70000000,&H00000000,-1,-1,0,0,100,100,0,0,1,2,0,6,0,162,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:04.00,Title,,0,0,0,,{\fad(120,0)\fs92}LỜI NƯỚC MỸ,\NTUYÊN NGÔN VIỆT NAM
+Dialogue: 1,0:00:14.30,0:00:17.87,Title,,0,0,0,,{\fad(120,0)}MỸ · 1776
+Dialogue: 1,0:00:17.87,0:00:21.43,Title,,0,0,0,,{\fad(120,0)}20 NĂM SAU
+Dialogue: 1,0:00:35.07,0:00:38.63,Title,,0,0,0,,{\fad(120,0)}MỘT TẤM ẢNH
+Dialogue: 1,0:00:38.63,0:00:41.63,Title,,0,0,0,,{\fad(120,0)}VÌ SAO?
+Dialogue: 1,0:00:48.37,0:00:52.73,Title,,0,0,0,,{\fad(120,0)}9.3.1945
+Dialogue: 1,0:01:15.97,0:01:20.97,Title,,0,0,0,,{\fad(120,0)}CAO BẰNG\N11.1944
+Dialogue: 1,0:01:45.27,0:01:49.07,Title,,0,0,0,,{\fad(120,0)}29.3.1945
+Dialogue: 1,0:02:21.87,0:02:25.83,Title,,0,0,0,,{\fad(120,0)}TÂN TRÀO
+Dialogue: 1,0:02:25.83,0:02:29.70,Title,,0,0,0,,{\fad(120,0)}16.7.1945
+Dialogue: 1,0:03:15.53,0:03:19.90,Title,,0,0,0,,{\fad(120,0)}NÀ LỪA
+Dialogue: 1,0:03:36.60,0:03:38.40,Title,,0,0,0,,{\fad(120,0)}AI CỨU NGƯỜI?
+Dialogue: 1,0:04:04.27,0:04:07.20,Title,,0,0,0,,{\fad(120,0)}15.8.1945
+Dialogue: 1,0:04:34.00,0:04:50.67,Title,,0,0,0,,{\fad(120,0)\fs92}MỌI NGƯỜI\NSINH RA BÌNH ĐẲNG
+Dialogue: 1,0:04:54.70,0:04:58.03,Title,,0,0,0,,{\fad(120,0)}2.9.1945
+Dialogue: 1,0:05:18.97,0:05:23.43,Title,,0,0,0,,{\fad(120,0)}15.9.1945
+Dialogue: 1,0:05:43.50,0:05:46.10,Title,,0,0,0,,{\fad(120,0)}KHÔNG HỒI ÂM
+Dialogue: 1,0:06:35.07,0:06:39.03,Title,,0,0,0,,{\fad(120,0)}2.9.1969
+Dialogue: 1,0:06:55.63,0:06:59.93,Title,,0,0,0,,{\fad(120,0)}30.4.1975

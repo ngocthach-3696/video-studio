@@ -1,0 +1,29 @@
+{
+ "bac-1945": {
+  "provider": "manual"
+ },
+ "bac-badinh": {
+  "provider": "manual"
+ },
+ "vo-nguyen-giap": {
+  "provider": "manual"
+ },
+ "allison-thomas": {
+  "provider": "manual"
+ },
+ "paul-hoagland": {
+  "provider": "manual"
+ },
+ "rudolph-shaw": {
+  "provider": "manual"
+ },
+ "chennault": {
+  "provider": "manual"
+ },
+ "cu-lang-tay": {
+  "provider": "manual"
+ },
+ "y-ta-viet-cuong": {
+  "provider": "manual"
+ }
+}

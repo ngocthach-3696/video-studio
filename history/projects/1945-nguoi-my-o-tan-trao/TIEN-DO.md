@@ -1,0 +1,34 @@
+# Tiến độ – Loạt Bác Hồ, Tập 5: mùa hè 1945, người Mỹ ở Tân Trào
+
+- [x] 2026-11-30 Người dùng: "ok làm tập tiếp theo đi". Slug tạm: 1945-nguoi-my-o-tan-trao (nối 2 câu hỏi cuối tập 1942).
+- [x] sources.md bản 1 (HistoryNet, Wikipedia Deer Team, Báo Pháp Luật, Nhân Dân, Viettimes, Sotheby's lot nhật ký Shaw, NARA).
+- [x] kich-ban.md bản nháp 1 (93 câu + câu chào, ~5:40). Chờ người dùng duyệt.
+- Chưa chọn: tên tập, nhạc nền, câu chào, có làm tập 1946 không (câu mồi 90–93).
+- Còn tra trước khi đọc giọng: câu ⚠ (24, 25, 43, 53).
+- [x] 2026-11-30 Người dùng duyệt hook mới: mở bằng giọng thật của Bác đọc Tuyên ngôn (bản ghi âm đọc lại, VTC: 1960), dùng lại ở câu 69. Chờ người dùng gửi file ghi âm vào music/.
+- [x] 2026-11-30 Cắt giọng thật của Bác từ video báo Nhân Dân (music/NGUON.txt): bac-A-hook.mp3 6,85 s (câu 1), bac-B-cao-trao.mp3 16,5 s (câu 69), bac-C-doc-lap.mp3 7,85 s (đề xuất câu 76, chờ duyệt). Lúc đọc giọng: chép thành audio/s001.mp3, s069.mp3 thay cho TTS.
+- [x] 2026-11-30 Người dùng duyệt câu 76 = giọng thật đoạn C.
+- [x] 2026-11-30 Người dùng: CHỐT kịch bản, đọc giọng luôn; KHÉP series ở 1945 (bỏ mồi tập 1946); câu chào giới thiệu sang những người đi cùng Bác (Võ Nguyên Giáp, Lê Duẩn…) vì loạt sau làm về một trong số họ; nhạc = bài mặc định.
+- [~] 2026-11-30 Đọc giọng câu 2–89 (tts-v3.sh, eleven_v3, ~7.400 ký tự; vibi trước khi chạy 33.245). Giọng thật đã chép: audio/s001, s069, s076. Đoạn kết 90–97 viết lại, chờ chọn câu.
+- 2026-11-30 Người dùng đổi kết: không nối sang người khác, chỉ tóm tắt cuộc đời Bác. Bản đề xuất 90–100 trong kich-ban.md, chờ duyệt.
+- 2026-11-30 Kết bản 2 (công lao, câu ham muốn tột bậc, ngày mất 2/9/1969, đời đời ghi nhớ), chờ duyệt.
+- [x] 2026-11-30 Duyệt kết 90–102 (101–102 cách 1). Chờ chọn câu chào 103.
+- [x] 2026-11-30 Kịch bản CHỐT 103 câu. Câu chào 103: "Cảm ơn bạn đã đồng hành cùng Vy suốt hành trình hy vọng này." tts-ngat-nhip.txt đủ 103 dòng; câu 90–103 đọc sau khi lô 2–89 xong.
+- [x] 2026-11-30 Flow project: https://flow.google.com/project/ab909b7d-5c78-4ec3-a701-73e6349eb90c ("1945 – Người Mỹ ở Tân Trào"; Hình ảnh 9:16, x1, Nano Banana 2.1). Script: .playwright-mcp/batch-1945.js. Nhân vật: bac-1945 + vo-nguyen-giap = bản sao tập 1942; vẽ mới bac-badinh, allison-thomas, paul-hoagland, rudolph-shaw, chennault, cu-lang-tay, y-ta-viet-cuong (characters/make-jobs.mjs).
+- [x] 2026-12-01 Giọng câu 2–103 xong (audio/, kiểm audio-v3/kiem.txt): các chỗ đánh dấu chủ yếu do Whisper nghe giọng Bắc/số/tên riêng; tên riêng gom ở audio-v3/NGHE-ten-rieng.mp3 chờ người dùng nghe. vibi sau khi đọc: xem lại.
+- [~] 2026-12-01 02:00 Ảnh cảnh: s001–s058 xong (lot.sh, batch qua 127.0.0.1:8765/batch.js). Từ s059 Flow báo "Không thành công" liên tục (giới hạn) → chờ ~45 phút rồi chạy tiếp. Người dùng dặn: làm xong thì TẮT MÁY.
+- [!] 2026-12-01 02:47 Flow DỪNG ở s059: thẻ lỗi ghi "Chúng tôi nhận thấy có hoạt động bất thường… tiện ích trình duyệt sửa đổi trang có thể gây ra vấn đề" (không phải hết lượt). Thử lại sau 45 phút vẫn bị. Không lách chặn; dừng tự động, tắt máy theo lời dặn của người dùng.
+  - Còn thiếu 45 ảnh: s059–s103 (bash lot.sh missing). Chạy tiếp: bật server ảnh tham chiếu (python -m http.server 8765 trong thư mục scratchpad/up, hoặc chép characters/*.jpg thành ref-*.jpg + anh-mau-style-khong-hoa.jpg thành ref-style-2.jpg vào thư mục mới và sửa SP trong lot.sh), bash lot.sh next 10, chạy .playwright-mcp/batch-1945.js, bash lot.sh collect <id…>.
+  - Soát sơ 58 ảnh đầu (sheets/lo-01-08, lo-09-38, lo-39-58): đạt; ghi chú cho người dùng xem: s031 tấm ảnh dưới tay Chennault mặt hơi méo, s005 áo bác nông dân hơi lạ.
+  - Chưa làm: chèn chữ biển (s025 CÔN MINH, s050 NÀ LỪA, s066 HÀNG NGANG, băng rôn s072), bgm (bash src/build-bgm.sh <độ dài+9>), render, người dùng nghe audio-v3/NGHE-ten-rieng.mp3.
+- [~] 2026-12-01 15:18 Chạy tiếp: Flow hết chặn, s059–s066 xong (8 ảnh). batch-1945.js giờ dừng ngay ở lỗi đầu tiên. 15:31 dừng ở s067: cửa sổ Chrome bị thu nhỏ (khung trang 0×0) nên không bấm được nút "+". Còn s067–s103 (37 ảnh).
+- [~] 2026-12-01 16:09 Thu về s067–s076 (10 ảnh, chưa soát sheet). Còn s077–s103 (27 ảnh).
+- [x] 2026-12-01 19:37 Đủ 103 ảnh (s077–s103 xong).
+- [x] 2026-12-01 Chèn chữ (chu.sh, Alegreya SC Bold; gốc ở images/_goc-chua-chu/): s025 CÔN MINH, s050 NÀ LỪA, s066 "48 / HÀNG / NGANG", s040 băng rôn "HOAN NGHÊNH / CÁC BẠN ĐỒNG MINH" (người dùng đổi sang tiếng Việt), s072 "HOAN NGHÊNH ĐỒNG MINH" (người dùng đổi sang tiếng Việt) + "VIỆT NAM ĐỘC LẬP", s093 bảng đen "A Ă Â". Để trống có chủ đích: s011 lịch, s017 bản đồ (bịt mắt), s036 danh thiếp, s080 giấy đóng dấu, s084 tờ giấy trắng (không hồi âm). s088 ảnh chia đôi là đúng prompt.
+- [x] 2026-12-01 Người dùng: "tôi ko duyệt video nữa, cứ làm hết clip AI". 12 clip Omni 1.2 Flash (144 credit): s001 s005 s006 s007 s014 s021 s022 s039 s059 s065 s071 s087 (videos/v2/omni-prompts.json, script .playwright-mcp/omni-batch-1945.js), đều khớp ảnh gốc. Flow đang để chế độ Video/Khung hình.
+- [~] 2026-12-01 build-project.mjs gắn clip (clipSpeed original, veoAudio -24). bgm 453,6 s (video 444,6 s + 9). Render final.mp4.
+- [x] 2026-12-01 Người dùng: "xem lại trang phục bộ đội Việt Nam thời đó… màu chưa đúng". 1945 Giải phóng quân/du kích chưa có quân phục: áo chàm/nâu như dân, khăn chàm, chân đất/dép, không mũ cối, không đồ ô-liu/kaki (hằng VM trong build-project.mjs). Làm lại s006 (mũ cối ô-liu), s063 (đồng phục nâu + mũ lưỡi trai; lần 2 thừa một ông cụ râu dê → lần 3 đạt), s086 (một người mặc đồ ô-liu), s073 (nền có Lăng Bác, sai thời đại). Ảnh cũ ở images/_thua/. Clip s006 làm lại (12 credit, clip cũ ở videos/v2/_thua/). Tổng Omni: 13 lượt = 156 credit.
+- [x] 2026-12-01 20:27 final.mp4 (444,6 s, 175 MB, 12 clip Omni). Chữ biển thu nhỏ cho có lề (s066 "NGANG" từng lấn mép); băng rôn s040, s072 đổi sang tiếng Việt; tiêu đề s001, s069 titleSize 92 (ở 120 tự xuống 3 dòng). Đã soát: hình 444,6 = tiếng 444,5 s, không hở tiếng, −16,2 LUFS, logo đủ ở 93 khung quanh 12 clip, nhạc còn đến cuối rồi tắt dần, Whisper 4 đoạn đúng. Chờ người dùng xem. Còn: tên tập, bìa, caption, dọn file, commit.
+- [x] 2026-12-01 Bìa: người dùng chọn nền = ảnh s069 (không làm nền Flow riêng; 3 nền thử thumbnail/nen-1..3 bỏ), tên "TUYÊN NGÔN / ĐỘC LẬP", phụ đề series. Bản phóng to quanh Bác bị mờ → dùng cả khung s069 gốc (images/_goc-chua-giam/s069.png, kéo 1,4 lần như video): thumbnail/mk-nen-s069.py 0 0 768 330 + mk-bia.cjs → thumbnail/BIA-CHON.png/.jpg. Người dùng duyệt ("ok đc rồi").
+- [x] 2026-12-01 Caption: người dùng muốn caption cảm xúc, cảm ơn Bác (bỏ các kiểu kể chuyện/mốc năm/câu nói nổi tiếng), chọn "Viết đến những dòng cuối về Bác, Vy thấy lòng mình nghẹn lại…" → caption.txt. Còn: dọn file, commit.
+- [x] 2026-12-01 Dọn file (clips, video.mp4, wav tạm, ảnh/clip thừa, sheets, bản đọc thử audio-v3, nền bìa không dùng). Commit.

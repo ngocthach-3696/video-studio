@@ -1,0 +1,17 @@
+[20:24:50] Dự án: 1945 – Người Mỹ ở Tân Trào (tên tạm) — 103 cảnh, 9:16, preset cartoon-flat
+[20:24:50] [0/7] Ảnh tham chiếu nhân vật
+[20:24:50]   C:\Users\huynh.ngoc.thach\Desktop\video-studio\history\projects\1945-nguoi-my-o-tan-trao\characters\bac-1945.jpg | C:\Users\huynh.ngoc.thach\Desktop\video-studio\history\projects\1945-nguoi-my-o-tan-trao\characters\bac-badinh.jpg | C:\Users\huynh.ngoc.thach\Desktop\video-studio\history\projects\1945-nguoi-my-o-tan-trao\characters\vo-nguyen-giap.jpg | C:\Users\huynh.ngoc.thach\Desktop\video-studio\history\projects\1945-nguoi-my-o-tan-trao\characters\allison-thomas.jpg | C:\Users\huynh.ngoc.thach\Desktop\video-studio\history\projects\1945-nguoi-my-o-tan-trao\characters\paul-hoagland.jpg | C:\Users\huynh.ngoc.thach\Desktop\video-studio\history\projects\1945-nguoi-my-o-tan-trao\characters\rudolph-shaw.jpg | C:\Users\huynh.ngoc.thach\Desktop\video-studio\history\projects\1945-nguoi-my-o-tan-trao\characters\chennault.jpg | C:\Users\huynh.ngoc.thach\Desktop\video-studio\history\projects\1945-nguoi-my-o-tan-trao\characters\cu-lang-tay.jpg | C:\Users\huynh.ngoc.thach\Desktop\video-studio\history\projects\1945-nguoi-my-o-tan-trao\characters\y-ta-viet-cuong.jpg
+[20:24:50] [1/7] Giọng đọc (Edge TTS)
+[20:24:50]   tổng lời đọc 425.0s
+[20:24:50] [2/7] Ảnh (khung đầu của clip Google Flow)
+[20:24:50]   contact sheet: C:\Users\huynh.ngoc.thach\Desktop\video-studio\history\projects\1945-nguoi-my-o-tan-trao\sheets\sheet-01.jpg | C:\Users\huynh.ngoc.thach\Desktop\video-studio\history\projects\1945-nguoi-my-o-tan-trao\sheets\sheet-02.jpg | C:\Users\huynh.ngoc.thach\Desktop\video-studio\history\projects\1945-nguoi-my-o-tan-trao\sheets\sheet-03.jpg | C:\Users\huynh.ngoc.thach\Desktop\video-studio\history\projects\1945-nguoi-my-o-tan-trao\sheets\sheet-04.jpg | C:\Users\huynh.ngoc.thach\Desktop\video-studio\history\projects\1945-nguoi-my-o-tan-trao\sheets\sheet-05.jpg | C:\Users\huynh.ngoc.thach\Desktop\video-studio\history\projects\1945-nguoi-my-o-tan-trao\sheets\sheet-06.jpg | C:\Users\huynh.ngoc.thach\Desktop\video-studio\history\projects\1945-nguoi-my-o-tan-trao\sheets\sheet-07.jpg | C:\Users\huynh.ngoc.thach\Desktop\video-studio\history\projects\1945-nguoi-my-o-tan-trao\sheets\sheet-08.jpg | C:\Users\huynh.ngoc.thach\Desktop\video-studio\history\projects\1945-nguoi-my-o-tan-trao\sheets\sheet-09.jpg
+[20:24:50] [3/7] Ảnh → video AI: dùng clip Google Flow có sẵn
+[20:24:51]   clip tốc độ gốc, cắt sớm: s001 -3.00s, s006 -0.60s, s007 -0.57s, s039 -0.03s, s059 -1.17s, s065 -0.20s, s087 -0.03s
+[20:24:51] [4/7] Clip từng cảnh
+[20:24:52] [5/7] Ghép clip (cắt thẳng)
+[20:24:54] [6/7] Âm thanh + phụ đề
+[20:24:56]   tiếng Veo: 12 clip (s001 s005 s006 s007 s014 s021 s022 s039 s059 s065 s071 s087)
+[20:24:56]   nhạc nền: C:\Users\huynh.ngoc.thach\Desktop\video-studio\history\projects\1945-nguoi-my-o-tan-trao\music\bgm.wav · logo: C:\Users\huynh.ngoc.thach\Desktop\video-studio\history\assets\brand\logo.png
+[20:24:56]   nhạc vào ở 0.0s (dài 453.6s)
+[20:24:56] [7/7] Xuất video
+[20:27:46] ✔ Xong: C:\Users\huynh.ngoc.thach\Desktop\video-studio\history\projects\1945-nguoi-my-o-tan-trao\final.mp4 — 444.6s, 175.0 MB, mất 2.9 phút

@@ -1,0 +1,301 @@
+s002 dur 4.60 tail 0.17 last lăm/1945  <-- KIỂM
+  REF: Đó là câu mở đầu bản Tuyên ngôn Độc lập, ngày hai tháng chín năm một chín bốn lăm.
+  HYP: Đó là câu mở đầu bản tuyên nguồn độc lập ngày 2 tháng 9 năm 1945.
+s003 dur 2.35 tail 0.30 last việt/việt
+  REF: Nhưng câu ấy… không phải của người Việt.
+  HYP: nhưng câu ấy không phải của người Việt.
+s004 dur 3.40 tail 0.25 last mỹ/mỹ
+  REF: Nó trích từ bản Tuyên ngôn Độc lập năm một bảy bảy sáu của nước Mỹ.
+  HYP: Nó chích từ bản tuyên nguồn độc lập năm 1776 của nước Mỹ.
+s005 dur 3.40 tail 0.14 last nam/nam
+  REF: Hai mươi năm sau, máy bay Mỹ ném bom miền Bắc Việt Nam.
+  HYP: 20 năm sau, máy bay Mỹ ném bom miền Bắc Việt Nam.
+s006 dur 4.44 tail 0.21 last quang/quang
+  REF: Vậy mà mùa hè năm một chín bốn lăm, người Mỹ lại nhảy dù xuống rừng Tuyên Quang.
+  HYP: Vậy mà mùa hè 1945, người Mỹ lại nhảy dù xuống dừng tuyên quang.
+s007 dur 3.79 tail 0.23 last man/man
+  REF: Một y tá Mỹ ngồi bên giường bệnh của Người, khi Người sốt mê man.
+  HYP: một y tá Mỹ ngồi bên dường bệnh của người khi người sốt me man.
+s008 dur 4.91 tail 0.25 last đi/đi
+  REF: Họ còn mang súng cho Việt Minh, rồi đánh điện về: "Hãy quên con ngáo ộp cộng sản đi."
+  HYP: Họ còn mang súng cho Việt Minh rồi đánh điện về, hãy quên con ngáo ộp cộng sản đi.
+s009 dur 3.40 tail 0.21 last ký/ký
+  REF: Mà mọi chuyện bắt đầu… chỉ từ một tấm ảnh có chữ ký.
+  HYP: Mà mọi chuyện bắt đầu chỉ từ một tấm ảnh có chữ ký.
+s010 dur 2.85 tail 0.21 last rừng/dưng  <-- KIỂM
+  REF: Vì sao nước Mỹ lại tìm đến một ông già giữa rừng?
+  HYP: Vì sao nước Mỹ lại tìm đến một ông già giữa dưng?
+s011 dur 2.85 tail 0.25 last tháng/tháng
+  REF: Và vì sao tình bạn ấy chỉ kéo dài vài tháng?
+  HYP: Và vì sao tình bạn ấy chỉ kéo dài vài tháng?
+s012 dur 3.55 tail 0.13 last nhé/nhé
+  REF: Hôm nay, hãy cùng Vy trở về mùa hè năm một chín bốn lăm ấy nhé.
+  HYP: Hôm nay hãy cùng Vi trở về mùa hè năm 1945 ấy nhé!
+s013 dur 4.21 tail 0.18 last dương/dương
+  REF: Đêm mùng chín tháng ba năm một chín bốn lăm, Nhật đảo chính Pháp ở Đông Dương.
+  HYP: đêm mùng 9 tháng 3 năm 1945, Nhật đảo chính pháp ở Đông Dương.
+s014 dur 3.08 tail 0.11 last giam/giàm  <-- KIỂM
+  REF: Chỉ một đêm, quân Pháp bị tước súng, bị bắt giam.
+  HYP: Chỉ một đêm, quân Pháp bị tước súng, bị bắt giàm.
+s015 dur 4.36 tail 0.25 last giới/dưới  <-- KIỂM
+  REF: Thế nhưng người mất nhiều nhất đêm ấy… lại là người Mỹ, ở bên kia biên giới.
+  HYP: Thế nhưng người mất nhiều nhất đêm ấy, lại là người Mỹ ở bên kia bên dưới.
+s016 dur 4.36 tail 0.31 last pháp/pháp
+  REF: Bao năm nay, tin tức về quân Nhật ở Đông Dương đến từ mạng lưới của người Pháp.
+  HYP: Bao năm nay tin thức về quân nhật ở Đông Dương đến từ mạng lưới của người Pháp.
+s017 dur 3.24 tail 0.27 last mắt/mắt
+  REF: Mạng lưới ấy vỡ. Nước Mỹ như một người bị bịt mắt.
+  HYP: Mạng lưới ấy vỡ, nước Mỹ như một người bị bịt mắt
+s018 dur 3.40 tail 0.20 last cứu/cứu
+  REF: Phi công Mỹ bị bắn rơi trên đất Việt cũng không còn ai cứu.
+  HYP: Phi Công Mỹ bị bắn rơi trên đất Việt cũng không có nai cứu.
+s019 dur 3.79 tail 0.25 last nhật/nhật
+  REF: Họ cần một người khác. Một người thuộc rừng… và đang đánh Nhật.
+  HYP: họ cần một người khác, một người thuộc dừng và đang đánh nhật.
+s020 dur 4.83 tail 0.19 last bằng/bằng
+  REF: Thật ra người ấy đã gõ cửa từ trước. Tháng mười một năm một chín bốn bốn, ở Cao Bằng.
+  HYP: Thật ra người ấy đã gõ cửa từ trước, tháng 11 năm 1944 ở Cao Bằng.
+s021 dur 3.08 tail 0.20 last núi/núi
+  REF: Một máy bay tiêm kích Mỹ hỏng máy, rơi xuống núi.
+  HYP: Một máy bay tiêm kích Mỹ hỏng máy rơi xuân núi.
+s022 dur 3.79 tail 0.26 last chết/chết
+  REF: Viên phi công là trung úy Ru-đôn Sô. Anh nhảy dù thoát chết.
+  HYP: Viên Phi Công là chung quý Zudonso, anh nhảy dù thoát chết.
+s023 dur 3.47 tail 0.22 last trước/trước
+  REF: Lính Nhật lùng khắp vùng. Nhưng Việt Minh tìm thấy anh trước.
+  HYP: Lính nhật lùng khắp vùng, nhưng Việt Minh tìm thấy anh trước.
+s024 dur 3.24 tail 0.23 last giới/giới
+  REF: Họ giấu anh, rồi dẫn anh vượt núi về phía biên giới.
+  HYP: Họ giấu anh rồi dẫn anh vượt núi về phía biên giới.
+s025 dur 2.93 tail 0.19 last minh/mình  <-- KIỂM
+  REF: Đầu năm một chín bốn lăm, Người cũng sang Côn Minh.
+  HYP: đầu năm 1945, người cũng sang côn mình.
+s026 dur 2.85 tail 0.06 last nhận/nhận  <-- KIỂM
+  REF: Phía Mỹ muốn trả ơn bằng tiền. Người không nhận.
+  HYP: Phía Mỹ muốn trả ơn bằng tiền. Người không nhận.
+s027 dur 3.79 tail 0.22 last quốc/quốc
+  REF: Người chỉ xin được gặp tướng Sen-nôn, chỉ huy không quân Mỹ ở Trung Quốc.
+  HYP: Người chỉ xin được gặp tướng Xen Non chỉ huy không quân Mỹ ở Trung Quốc.
+s028 dur 3.63 tail 0.26 last nhau/nhau
+  REF: Ngày hai mươi chín tháng ba năm một chín bốn lăm, hai người gặp nhau.
+  HYP: Ngày 29 tháng 3 năm 1945, hai người gặp nhau.
+s029 dur 4.21 tail 0.17 last khác/khác
+  REF: Sen-nôn cảm ơn vì viên phi công. Người hứa sẽ cứu thêm những phi công khác.
+  HYP: Xen non cảm ơn vì viên phi công. Người hứa sẽ cứu thêm những phi cộng khác.
+s030 dur 5.15 tail 0.23 last ký/ký
+  REF: Lúc chào ra về, Người chỉ xin một thứ: tấm ảnh của ông tướng… có chữ ký.
+  HYP: Lúc chào ra về, người chỉ xin một thứ, tấm ảnh của ông Tuấn có chữ ký.
+s031 dur 1.15 tail 0.25 last tặng/tặng
+  REF: Sen-nôn ký tặng.
+  HYP: Xen nôn ký tặng.
+s032 dur 3.97 tail 0.18 last chối/chối
+  REF: Hãy để ý tấm ảnh này. Nó đáng giá hơn mọi khoản tiền Người đã từ chối.
+  HYP: Hãy để ý tấm ảnh này. Nó đáng giá hơn mọi khoản tiêm người đã từ chối.
+s033 dur 3.79 tail 0.22 last xem/xem
+  REF: Về gần biên giới, Người đưa tấm ảnh cho các nhóm người Việt khác xem.
+  HYP: về gần biên giới, người đưa tấm ảnh cho các nhóm người Việt khác xem.
+s034 dur 3.47 tail 0.22 last mỹ/mỹ
+  REF: Một người đi tay không, nay có chữ ký của một vị tướng Mỹ.
+  HYP: Một người đi tay không? Này có chữ ký của một vị tướng Mỹ?
+s035 dur 3.16 tail 0.26 last lớn/lớn
+  REF: Ai nhìn cũng hiểu: Việt Minh có một người bạn lớn.
+  HYP: Ai nhìn cũng hiểu, Việt Minh có một người bạn lớn.
+s036 dur 6.61 tail 0.25 last người/người
+  REF: Năm một chín bốn hai, một tấm danh thiếp đưa Người vào ngục. Năm một chín bốn lăm, một tấm ảnh mở cửa cho Người.
+  HYP: năm 1942, một tấm danh thiếp đưa người vào ngục, năm 1945, một tấm ảnh mở cửa cho người.
+s037 dur 3.79 tail 0.09 last quang/quang  <-- KIỂM
+  REF: Tháng năm năm một chín bốn lăm, Người về Tân Trào, Tuyên Quang.
+  HYP: Tháng 5 năm 1945, người về Tân Chảo tuyên quang.
+s038 dur 3.71 tail 0.15 last làng/làng
+  REF: Ngày mười sáu tháng bảy, ba người Mỹ nhảy dù xuống bãi đất trước làng.
+  HYP: Ngày 16 tháng 7, 3 người Mỹ nhảy dù xuống bãi đất trước làng.
+s039 dur 3.87 tail 0.12 last nai/nài  <-- KIỂM
+  REF: Họ là toán đầu của một nhóm tình báo Mỹ, mật danh "Con Nai".
+  HYP: Họ là toán đầu của một nhóm tình báo Mỹ, mật danh con nài.
+s040 dur 2.59 tail 0.19 last chờ/chờ
+  REF: Dưới đất, khoảng hai trăm du kích đứng chờ.
+  HYP: Rồi đất khoảng 200 du kích đứng chờ.
+s041 dur 5.33 tail 0.30 last pháp/pháp
+  REF: Trưởng toán là thiếu tá A-li-xơn Tô-mát. Đi theo toán… có cả một sĩ quan người Pháp.
+  HYP: Trưởng toán là thiếu tá Alisson Tomas.  Đi theo toán, có cả một sĩ quan người Pháp.
+s042 dur 3.40 tail 0.27 last mỹ/mỹ
+  REF: Người nhìn qua, rồi nói nhẹ: "Ông này không phải người Mỹ."
+  HYP: Người nhìn qua rồi nói nhẹ, ông này không phải người Mỹ.
+s043 dur 2.43 tail 0.21 last quốc/quốc
+  REF: Viên sĩ quan Pháp bị đưa ngược về Trung Quốc.
+  HYP: viên sĩ quan Pháp bị đưa ngược về Trung Quốc.
+s044 dur 6.77 tail 0.21 last sản/sản
+  REF: Ít hôm sau, Tô-mát đánh điện về Côn Minh: "Hãy quên con ngáo ộp cộng sản đi. Việt Minh không phải cộng sản."
+  HYP: ít hôm sau, tôm át đánh điện về con minh.  Hãy quên con ngáo ộp cộng sản đi,  Việt Minh không phải cộng sản.
+s045 dur 5.15 tail 0.20 last nào/nào
+  REF: Tô-mát còn ghi: Người sẵn lòng đón một triệu lính Mỹ. Nhưng không một lính Pháp nào.
+  HYP: Thomas còn ghi, người sẵn lòng đón 1 triệu lính Mỹ, nhưng không một lính pháp nào.
+s046 dur 4.60 tail 0.11 last glen/len  <-- KIỂM
+  REF: Cuối tháng bảy, bốn người Mỹ nữa nhảy dù xuống. Trong đó có y tá Hô-glen.
+  HYP: Cuối tháng 7, bốn người Mỹ nữa nhảy dù xuống. Trong đó, có y tả hột len.
+s047 dur 3.79 tail 0.10 last theo/theo  <-- KIỂM
+  REF: Rồi súng trường, súng ba-dô-ca, lựu đạn được thả dù theo.
+  HYP: Rồi súng trường, súng bazoka, lựu đạn được thả dù theo.
+s048 dur 4.21 tail 0.27 last mỹ/mỹ
+  REF: Người Mỹ dạy, du kích học. Đơn vị ấy được gọi là Bộ đội Việt Mỹ.
+  HYP: Người Mỹ dạy du kích học, đơn vị ấy được gọi là Bộ đội Việt Mỹ.
+s049 dur 1.88 tail 0.22 last bệnh/bệnh
+  REF: Đúng lúc ấy… Người đổ bệnh.
+  HYP: Đúng lúc ấy, người đổ bệnh.
+s050 dur 4.21 tail 0.16 last man/man
+  REF: Trong chiếc lán nhỏ ở Nà Lừa, Người sốt li bì, nhiều lúc mê man.
+  HYP: trong chiếc lát nhỏ ở Nà Lừa, người sốt Liby nhiều lúc mê man.
+s051 dur 4.75 tail 0.08 last tuần/tuần  <-- KIỂM
+  REF: Một người Mỹ trong toán kể lại: tưởng Người chỉ còn vài ngày… không phải vài tuần.
+  HYP: Một người Mỹ trong toán kể lại, tưởng người chỉ còn vài ngày, không phải vài tuần.
+s052 dur 1.72 tail 0.10 last giường/dường  <-- KIỂM
+  REF: Võ Nguyên Giáp ngồi bên giường.
+  HYP: Võ nguyên Giáp ngồi bên dường
+s053 dur 7.81 tail 0.26 last lập/lập
+  REF: Trong cơn sốt, Người dặn: "Dù hy sinh tới đâu, dù phải đốt cháy cả dãy Trường Sơn… cũng phải kiên quyết giành cho được độc lập."
+  HYP: trong cơn sốt người dặn.  Dù hy sinh tới đâu, dù phải đốt cháy cả dãy trường sơn,  cũng phải kiên quyết dành cho được độc lập.
+s054 dur 1.72 tail 0.16 last cùng/cùng
+  REF: Nghe như một lời dặn cuối cùng.
+  HYP: Nghe như một lời dặn cuối cùng.
+s055 dur 1.65 tail 0.22 last người/người
+  REF: Vậy ai đã cứu Người?
+  HYP: Vậy ai đã cứu người?
+s056 dur 3.71 tail 0.14 last pha/pha
+  REF: Người Mỹ chép: y tá Hô-glen cho uống ký ninh và thuốc sun-pha.
+  HYP: Người Mỹ chép, y tá hôk len cho uống kí ninh và thuốc xuân pha.
+s057 dur 5.80 tail 0.23 last loãng/loãng
+  REF: Hồi ký Võ Nguyên Giáp chép: một cụ lang người Tày đốt một thứ củ trong rừng, hòa vào cháo loãng.
+  HYP: Hồi ký võ nguyên giáp chép, một cụ lá người tầy đốt một thứ củ trong dừng, hòa vào cháu loãng.
+s058 dur 4.44 tail 0.16 last ninh/ninh
+  REF: Còn y tá Việt Cường của Giải phóng quân kể: anh tiêm cho Người mấy mũi ký ninh.
+  HYP: Còn ý tá việt cường của giải phóng quân kể, anh tìm cho người mấy mũi ký ninh.
+s059 dur 4.99 tail 0.21 last được/được
+  REF: Ba người, ba câu chuyện. Cái chắc là: ít hôm sau, Người đã ngồi dậy được.
+  HYP: ba người, ba câu chuyện. Cái chắc là ít hôm sau người đã ngồi dậy được.
+s060 dur 6.11 tail 0.21 last phần/phần
+  REF: Thuốc Mỹ, củ rừng, mũi tiêm của một y tá Việt. Có lẽ… mỗi thứ góp một phần.
+  HYP: Thuốc Mỹ, củ dừng, mũi tiêm của một y tá Việt, có lẽ mỗi thứ góp một phần.
+s061 dur 2.77 tail 0.26 last minh/minh
+  REF: Ngày mười lăm tháng tám, Nhật đầu hàng Đồng minh.
+  HYP: Ngày 15 tháng 8, Nhật đầu hàng đồng minh.
+s062 dur 3.55 tail 0.27 last mạc/mạc
+  REF: Hôm sau, dưới mái đình Tân Trào, Quốc dân Đại hội khai mạc.
+  HYP: Hôm sau, dưới máy đình tân chào quốc dân đại hội khai mạc.
+s063 dur 4.44 tail 0.17 last nguyên/nguyên
+  REF: Cũng hôm ấy, dưới gốc đa, Võ Nguyên Giáp đọc quân lệnh tiến về Thái Nguyên.
+  HYP: Cũng hôm ấy, dưới gốc đa võ nguyên giáp độc quân lệnh tiến về Thái Nguyên.
+s064 dur 3.40 tail 0.23 last mỹ/mỹ
+  REF: Đi cùng đoàn quân có thiếu tá Tô-mát và những người lính Mỹ.
+  HYP: đi cùng đoàn quân có thiếu tá, tômát và những người lính Mỹ.
+s065 dur 4.05 tail 0.12 last phố/phố  <-- KIỂM
+  REF: Ba ngày sau, Hà Nội khởi nghĩa. Cờ đỏ sao vàng rợp phố.
+  HYP: 3 ngày sau, Hà Nội khởi nghĩa. Cơ đỏ sao vàng dập phố.
+s066 dur 3.08 tail 0.19 last ngang/ngang
+  REF: Người về Hà Nội, ở trên gác một ngôi nhà phố Hàng Ngang.
+  HYP: người về Hà Nội ở trên gác một ngôi nhà phố hàng ngang.
+s067 dur 2.93 tail 0.33 last lập/lập
+  REF: Ở đó, Người ngồi viết bản Tuyên ngôn Độc lập.
+  HYP: Ở đó, người ngồi viết bản tuyên nguồn độc lập.
+s068 dur 4.21 tail 0.22 last mỹ/mỹ
+  REF: Giờ thì ta hiểu… vì sao câu đầu tiên Người chọn lại là lời của nước Mỹ.
+  HYP: Giờ thì ta hiểu, vì sao câu đầu tiên người chọn lại là lời của nước Mỹ?
+s070 dur 3.87 tail 0.15 last mình/mình
+  REF: Người mượn chính lời nước Mỹ, để nói với những người bạn Mỹ vừa đứng cạnh mình.
+  HYP: Người mượn chính lời nước Mỹ để nói với những người bạn Mỹ vừa đứng cạnh mình.
+s071 dur 3.16 tail 0.16 last người/người
+  REF: Ngày hai tháng chín, quảng trường Ba Đình chật kín người.
+  HYP: Ngày 2 tháng 9, quảng trường Ba Đình trật kín người.
+s072 dur 2.77 tail 0.21 last minh/minh
+  REF: Trên phố có cả những băng rôn chào mừng Đồng minh.
+  HYP: Trên phố có cả những băng rôn chào mừng đồng minh.
+s073 dur 3.32 tail 0.23 last chụp/chụp
+  REF: Mấy người lính Mỹ đứng lẫn trong đám đông, giơ máy ảnh lên chụp.
+  HYP: Mấy người lính Mỹ đừng lẫn trong đám đông, giờ máy ảnh lên chụp.
+s074 dur 4.21 tail 0.22 last không/không
+  REF: Đọc đến giữa chừng, Người dừng lại hỏi: "Tôi nói đồng bào nghe rõ không?"
+  HYP: Đọc đến giữa trừng, người dừng lại hỏi.  Tôi nói đồng bào nghe gió không?
+s075 dur 1.96 tail 0.30 last sấm/sấm
+  REF: Cả quảng trường đáp lại như sấm.
+  HYP: Cả quảng trường đáp lại như sấm.
+s077 dur 4.28 tail 0.30 last nước/nước
+  REF: Ngày mười lăm tháng chín, ở Hà Nội, có một bữa tối tiễn toán Con Nai về nước.
+  HYP: Ngày 15 tháng 9, ở Hà Nội, có một bữa tối tiễn toán con nai về nước.
+s078 dur 2.93 tail 0.20 last không/không
+  REF: Tô-mát hỏi thẳng: "Ông có phải là người cộng sản không?"
+  HYP: Tô Mát hỏi thẳng, ông có phải là người cộng sản không?
+s079 dur 4.05 tail 0.13 last không/không
+  REF: Người đáp: "Phải. Nhưng chúng ta vẫn là bạn được… phải không?"
+  HYP: Người đáp phải, nhưng chúng ta vẫn là bạn được, phải không?
+s080 dur 4.60 tail 0.23 last nai/nai
+  REF: Ít ngày sau, Oa-sinh-tơn ra lệnh giải tán cơ quan tình báo của toán Con Nai.
+  HYP: ít ngày sau, Washington ra lệnh giải tán cơ quan tình báo của toán con Nai.
+s081 dur 4.91 tail 0.17 last man/chuman  <-- KIỂM
+  REF: Từ cuối năm một chín bốn lăm, Người gửi nhiều thư, nhiều bức điện cho Tổng thống Mỹ Tru-man.
+  HYP: Từ cuối năm 1945, người gửi nhiều thư, nhiều bức điện cho tổng thống Mỹ Chuman.
+s082 dur 2.77 tail 0.25 last được/được
+  REF: Thư xin nước Mỹ ủng hộ nền độc lập vừa giành được.
+  HYP: Thư xin nước Mỹ ủng hộ nên độc lập vừa danh được.
+s083 dur 2.43 tail 0.21 last lời/lời
+  REF: Không có lá thư nào… được trả lời.
+  HYP: không có lá thư nào được trả lời.
+s084 dur 5.56 tail 0.25 last mỹ/mỹ
+  REF: Người từng xin được chữ ký của một vị tướng Mỹ. Nhưng không xin được một dòng hồi âm của Tổng thống Mỹ.
+  HYP: Người từng xin được chữ ký của một vị tướng Mỹ, nhưng không xin được một dòng hồi âm của tổng thống Mỹ.
+s085 dur 2.59 tail 0.16 last rừng/dừng  <-- KIỂM
+  REF: Vậy vì sao nước Mỹ tìm đến ông già giữa rừng?
+  HYP: Vậy vì sao nước Mỹ tìm đến ông già giữa dừng?
+s086 dur 5.64 tail 0.27 last nhật/nhật
+  REF: Vì họ cần người cứu phi công, báo tin về quân Nhật. Và ở đó, chỉ Việt Minh đang đánh Nhật.
+  HYP: vì họ cần người cứu phi công, báo tin về quân nhật, và ở đó chỉ Việt Minh đang đánh nhật.
+s087 dur 3.87 tail 0.14 last lớn/lớn
+  REF: Còn Người đón họ, vì một nước chưa ai công nhận cần một người bạn lớn.
+  HYP: còn người đón họ vì một nước chưa ai công nhận cần một người bạn lớn.
+s088 dur 4.44 tail 0.19 last thư/thư
+  REF: Tháng tám, Nhật đầu hàng. Một bên hết cần. Một bên vẫn viết thư.
+  HYP: Tháng 8, Nhật đầu hàng. Một bên hết cần. Một bên vẫn viết thư.
+s089 dur 2.51 tail 0.22 last nhật/nhật
+  REF: Tình bạn ấy chỉ dài bằng cuộc chiến với quân Nhật.
+  HYP: Tình bạn ấy chỉ dài bằng cuộc chiến với quân nhật.
+s090 dur 4.75 tail 0.28 last lập/lập
+  REF: Ba mươi tư năm đi tìm đường, Người mang về cho dân tộc hai chữ… độc lập.
+  HYP: 34 năm đi tìm đường, người mang về cho dân tộc hai chữ, độc lập.
+s091 dur 4.28 tail 0.27 last mình/mình
+  REF: Mấy tháng sau ngày đọc Tuyên ngôn, Người nói với các nhà báo về mong muốn của mình.
+  HYP: mấy tháng sau ngày độc tuyên nguồn người nói với các nhà báo về mong muốn của mình.
+s092 dur 7.55 tail 0.16 last do/do
+  REF: "Tôi chỉ có một sự ham muốn, ham muốn tột bậc, là làm sao cho nước ta được hoàn toàn độc lập, dân ta được hoàn toàn tự do…"
+  HYP: Tôi chỉ có một sự ham muốn, ham muốn tột bậc là làm sao cho nước ta được hoàn toàn  độc lập, dân ta được hoàn toàn tự do.
+s093 dur 3.32 tail 0.13 last hành/hành
+  REF: "…đồng bào ai cũng có cơm ăn áo mặc, ai cũng được học hành."
+  HYP: Đồng bào ai cũng có cơm ăn áo mặt, ai cũng được học hành.
+s094 dur 2.59 tail 0.18 last ấy/ấy
+  REF: Cả cuộc đời, Người sống cho mong muốn ấy.
+  HYP: cả cuộc đời người sống cho mong muốn ấy.
+s095 dur 3.79 tail 0.17 last đi/đi
+  REF: Hai mươi bốn năm sau, cũng đúng ngày hai tháng chín, Người ra đi.
+  HYP: 24 năm sau cũng đúng ngày 2 tháng 9 người ra đi.
+s096 dur 4.91 tail 0.22 last phóng/phóng
+  REF: Khi ấy, đất nước vẫn còn chia cắt. Người chưa kịp nhìn thấy miền Nam giải phóng.
+  HYP: Khi ấy, đất nước vẫn còn chia cắt. Người chưa kịp nhìn thấy miền Nam giải phóng.
+s097 dur 4.60 tail 0.32 last chúc/chúc
+  REF: Người để lại đôi dép cao su, bộ quần áo ka-ki đã sờn, và một bản Di chúc.
+  HYP: người để lại đôi dép cao su, bộ quần áo Kaki đã sờn và một bản di chúc.
+s098 dur 6.61 tail 0.04 last nhà/nhà  <-- KIỂM
+  REF: Trong đó, Người viết: "Tổ quốc ta nhất định sẽ thống nhất. Đồng bào Nam Bắc nhất định sẽ sum họp một nhà."
+  HYP: Trong đó, người viết, tổ quốc ta nhất định sẽ thống nhất,  đồng bào Nam Bắc nhất định sẽ xùm họp một nhà.
+s099 dur 4.13 tail 0.36 last thật/thật
+  REF: Sáu năm sau, mùa xuân năm một chín bảy lăm, lời ấy thành sự thật.
+  HYP: 6 năm sau mua xuân 1975 lời ấy thành sự thật.
+s100 dur 4.75 tail 0.17 last mong/mong
+  REF: Hôm nay, trẻ em khắp ba miền được đến trường, được học hành, như Người từng mong.
+  HYP: Hôm nay, trẻ em khắp 3 miền được đến trường, được học hành như người từng mong.
+s101 dur 5.96 tail 0.18 last thế/thế
+  REF: Có lẽ trong lòng mỗi người dân Việt Nam, ai cũng tự hào… vì đất nước mình từng có một con người như thế.
+  HYP: Có lẽ trong lòng mỗi người dân Việt Nam ai cũng tự hào vì đất nước mình từng có một con người như thế.
+s102 dur 7.39 tail 0.19 last lại/lại
+  REF: Và công ơn của Người… chúng ta đời đời ghi nhớ, để thế hệ hôm nay và mai sau tiếp tục giữ gìn non sông mà Người đã trao lại.
+  HYP: và công ơn của người. Chúng ta đời đời ghi nhớ để thế hệ hôm nay và mai sau tiếp tục giữ gìn non-song mà người đã trao lại.
+s103 dur 3.47 tail 0.23 last này/này
+  REF: Cảm ơn bạn đã đồng hành cùng Vy… suốt hành trình hy vọng này.
+  HYP: Cảm ơn bạn đã đồng hành cùng Vi xuất hành trình hy vọng này.
+XONG

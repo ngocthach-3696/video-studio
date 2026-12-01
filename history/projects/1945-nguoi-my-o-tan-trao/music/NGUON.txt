@@ -1,0 +1,7 @@
+Giọng Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập (bản ghi âm đọc lại, theo VTC/TS Chu Đức Tính là năm 1960; không phải ghi âm ngày 2/9/1945).
+File gốc: tuyen-ngon-goc.mp4 = video báo Nhân Dân "Tuyên ngôn Độc lập của Chủ tịch Hồ Chí Minh" (logo Nhân Dân), người dùng tải về 2026-11-30 (Downloads\9 Video Facebook.mp4).
+Đoạn cắt (giây trong file gốc), lọc highpass 90 Hz + afftdn, loudnorm -18 LUFS:
+- bac-A-hook.mp3      6.95–13.80  "Hỡi đồng bào cả nước. Tất cả mọi người đều sinh ra có quyền bình đẳng."
+- bac-B-cao-trao.mp3  9.50–26.00  "Tất cả mọi người … quyền mưu cầu hạnh phúc."
+- bac-C-doc-lap.mp3  69.80–77.65  "Nước Việt Nam có quyền hưởng tự do và độc lập, và sự thật đã thành một nước tự do độc lập."
+Trong file gốc: 88–124 s là lời thề của nhân dân (không phải giọng Bác), 129 s trở đi là lời bình về Sài Gòn: không dùng.
