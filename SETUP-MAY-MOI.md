@@ -73,7 +73,7 @@ claude mcp add --scope user playwright -- C:/video-studio/tools/node/npx.cmd -y 
 - `CLAUDE.md` tự nạp rule/style của người dùng từ `.claude/memory/` — hỏi thử "style video lịch sử của tôi là gì?".
 - Thử render nhanh không tốn tiền:
   ```powershell
-  cd C:\video-studio\history; node src/make.mjs projects/mua-do-thanh-co-1972
+  cd C:\video-studio\history; node src/make.mjs projects/tap-le/mua-do-thanh-co-1972
   ```
   (ảnh, audio, nhạc của project đều nằm trong repo; render lại từ đầu có thể mất 10+ phút). Ra `final.mp4` là OK.
 

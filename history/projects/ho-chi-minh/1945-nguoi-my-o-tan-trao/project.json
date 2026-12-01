@@ -1,0 +1,913 @@
+{
+ "title": "1945 – Người Mỹ ở Tân Trào (tên tạm)",
+ "series": "Loạt Bác Hồ – Tập 5 (cuối)",
+ "preset": "cartoon-flat",
+ "format": "9:16",
+ "imageProvider": "manual",
+ "animate": "flow",
+ "animateScope": "marked",
+ "clipSpeed": "original",
+ "veoAudio": {
+  "volume": 1,
+  "lufs": -24
+ },
+ "motion": "alternate",
+ "pace": {
+  "tail": 2.5
+ },
+ "tts": "manual",
+ "voiceNote": "vibi.pro, giọng Tuấn Anh = ElevenLabs HG0MlJIknmaXREpTckfK, eleven_v3, stability 0.5, speed 1, lời từ tts-ngat-nhip.txt; s001, s069, s076 = giọng thật của Bác (music/NGUON.txt)",
+ "brand": {
+  "logo": "auto",
+  "watermark": null,
+  "logoWidth": 0.18,
+  "logoOpacity": 0.7,
+  "logoBlur": 0.8,
+  "logoMarginX": 0.06
+ },
+ "loudnorm": -16,
+ "music": "projects/ho-chi-minh/1945-nguoi-my-o-tan-trao/music/bgm.wav",
+ "musicStart": 0,
+ "musicVolume": 1,
+ "subtitles": false,
+ "titleStyle": {
+  "marginV": 190
+ },
+ "characters": {
+  "bac-1945": {
+   "name": "Hồ Chí Minh 1945 (rừng)",
+   "look": "very thin Vietnamese man about 55, thin sparse dark-grey goatee and thin mustache, short dark hair, dark indigo Vietnamese short shirt with cloth buttons down the middle of the chest, indigo trousers"
+  },
+  "bac-badinh": {
+   "name": "Hồ Chí Minh từ 2/9/1945",
+   "look": "very thin Vietnamese man about 55, thin sparse dark-grey goatee, pale khaki high-collar jacket with four pockets, khaki trousers, rubber-tyre sandals"
+  },
+  "vo-nguyen-giap": {
+   "name": "Võ Nguyên Giáp",
+   "look": "Vietnamese man about 34, wavy black hair parted to the side, off-white short cotton shirt, dark brown trousers"
+  },
+  "allison-thomas": {
+   "name": "Thiếu tá Allison Thomas",
+   "look": "tall lean American officer about 30, light-brown hair, khaki shirt with rolled sleeves, khaki side cap, pistol holster"
+  },
+  "paul-hoagland": {
+   "name": "Y tá Paul Hoagland",
+   "look": "young American medic about 22, sandy hair, freckles, olive-green uniform, white armband with a red cross, medic bag"
+  },
+  "rudolph-shaw": {
+   "name": "Trung úy phi công Rudolph Shaw",
+   "look": "American pilot about 25, square jaw, brown leather flight jacket with fur collar, leather flying helmet with goggles, yellow life vest"
+  },
+  "chennault": {
+   "name": "Tướng Claire Chennault",
+   "look": "American general about 55, craggy tanned face, heavy black eyebrows, khaki officer uniform with tie, peaked cap"
+  },
+  "cu-lang-tay": {
+   "name": "Cụ lang người Tày",
+   "look": "old Tay herbal healer about 70, sparse white beard, indigo tunic and turban, basket of roots on his back"
+  },
+  "y-ta-viet-cuong": {
+   "name": "Y tá Việt Cường",
+   "look": "young Vietnamese nurse about 20, short black hair, brown peasant shirt, small wooden medical box"
+  }
+ },
+ "scenes": [
+  {
+   "narration": "\"Hỡi đồng bào cả nước. Tất cả mọi người đều sinh ra có quyền bình đẳng.\" + dòng nhỏ góc dưới: \"Giọng Chủ tịch Hồ Chí Minh, ghi âm năm 1960\"",
+   "image": "Ba Dinh square in Hanoi on 2 September 1945, a sunny day: a simple wooden stage draped with red cloth, an old 1940s microphone on a stand, many Vietnamese red flags with one yellow star, a huge crowd in white shirts, brown clothes, conical hats and ao dai; wide view from behind the crowd toward the stage: the thin man with the dark-grey goatee in a pale khaki suit stands at the microphone reading a sheet of paper; flags waving over the sea of heads. Keep the top quarter of the frame simple (sky, plain wall, mist or darkness), room for a big title.",
+   "title": "LỜI NƯỚC MỸ,\\NTUYÊN NGÔN VIỆT NAM",
+   "characters": [
+    "bac-badinh"
+   ],
+   "video": "Animate this exact flat 2D cartoon illustration. The first frame must be identical to the attached image: same framing, same size and position of every character and object, no reframing, no crop, no zoom. Locked-off static camera the whole time, no zoom, no pan. Main motion: the huge crowd below the wooden stage waves their small red flags with yellow stars gently, people raise their hands a little; the thin man at the microphone holds his paper and reads, his head moves very slightly, mouth barely moving. Ambient layer: the big flags on poles ripple in the wind. Keep the exact flat cartoon style, thick outlines, flat colours, every face exactly as drawn. No new characters, no new objects, no text, no letters, no Chinese characters, no flowers, no petals. The sky contains only clouds and what is already drawn, no streaks. Ambient sound only, no music, no voices.",
+   "titleSize": 92
+  },
+  {
+   "narration": "Đó là câu mở đầu bản Tuyên ngôn Độc lập, ngày 2 tháng 9 năm 1945.",
+   "image": "Close-up on the stage at Ba Dinh: the thin man's hands hold a typed sheet of paper (only wavy grey lines) in front of an old 1940s microphone; his calm face above, red flags with a yellow star behind.",
+   "characters": [
+    "bac-badinh"
+   ]
+  },
+  {
+   "narration": "Nhưng câu ấy không phải của người Việt.",
+   "image": "A flat cartoon world map spread on an old wooden desk: a red dotted line runs from the small S-shaped Vietnam across the Pacific Ocean to the east coast of North America; at each end of the line lies a small sheet of paper. Nobody in the scene: no people, no figures, no faces."
+  },
+  {
+   "narration": "Nó trích từ bản Tuyên ngôn Độc lập năm 1776 của nước Mỹ.",
+   "image": "An 18th-century American hall with red brick walls and a tall white-framed window: on a wooden desk lies an old parchment scroll with a feather quill and an inkwell, candlelight. Keep the top quarter of the frame simple (sky, plain wall, mist or darkness), room for a big title. Nobody in the scene: no people, no figures, no faces.",
+   "title": "MỸ · 1776"
+  },
+  {
+   "narration": "Hai mươi năm sau, máy bay Mỹ ném bom miền Bắc Việt Nam.",
+   "image": "Wide view: dark grey jet bombers (no markings) fly low in a grey sky over green rice fields and a northern Vietnamese village; far away columns of black smoke rise; in the foreground a Vietnamese farmer in a conical hat looks up, frightened. Keep the top quarter of the frame simple (sky, plain wall, mist or darkness), room for a big title.",
+   "title": "20 NĂM SAU",
+   "video": "Animate this exact flat 2D cartoon illustration. The first frame must be identical to the attached image: same framing, same size and position of every character and object, no reframing, no crop, no zoom. Locked-off static camera the whole time, no zoom, no pan. Main motion: the dark bomber planes fly slowly across the grey sky from left to right. Ambient layer: the black smoke columns over the village rise and billow slowly, the rice fields stay still. Keep the exact flat cartoon style, thick outlines, flat colours, every face exactly as drawn. No new characters, no new objects, no text, no letters, no Chinese characters, no flowers, no petals. The sky contains only clouds and what is already drawn, no streaks. Ambient sound only, no music, no voices."
+  },
+  {
+   "narration": "Vậy mà mùa hè năm 1945, người Mỹ lại nhảy dù xuống rừng Tuyên Quang.",
+   "image": "Blue summer sky over green jungle mountains of Tuyen Quang: several white parachutes float down, each carrying a tiny American soldier in khaki; below, Vietnamese guerrillas dressed like the villagers they came from: loose faded indigo-dyed or plain brown peasant shirts and trousers, indigo head scarves or bare heads, a few conical palm-leaf hats, cloth belts with small ammo pouches, barefoot or in rubber sandals, old mixed rifles; NO matching uniforms, NO olive-green or khaki clothes, NO helmets, NO pith helmets, NO caps with visors, NO badges or stars on clothes point up at them in surprise.",
+   "video": "Animate this exact flat 2D cartoon illustration. The first frame must be identical to the attached image: same framing, same size and position of every character and object, no reframing, no crop, no zoom. Locked-off static camera the whole time, no zoom, no pan. Main motion: the parachutes drift slowly down through the blue sky, swaying gently. Ambient layer: the guerrillas on the ground look up and point, their heads follow the parachutes; leaves sway in the breeze. Keep the exact flat cartoon style, thick outlines, flat colours, every face exactly as drawn. No new characters, no new objects, no text, no letters, no Chinese characters, no flowers, no petals. The sky contains only clouds and what is already drawn, no streaks. Ambient sound only, no music, no voices."
+  },
+  {
+   "narration": "Một y tá Mỹ ngồi bên giường bệnh của Người, khi Người sốt mê man.",
+   "image": "Inside a small bamboo stilt hut with split-bamboo walls and a palm-leaf thatch roof in the jungle of Tan Trao, northern Vietnam, 1945: the thin man with the dark-grey goatee lies feverish on a low bamboo bed with a thin grey blanket, eyes closed; the young American medic with freckles kneels beside him, opening his medic bag and holding a small brown medicine bottle, worried.",
+   "characters": [
+    "bac-1945",
+    "paul-hoagland"
+   ],
+   "video": "Animate this exact flat 2D cartoon illustration. The first frame must be identical to the attached image: same framing, same size and position of every character and object, no reframing, no crop, no zoom. Locked-off static camera the whole time, no zoom, no pan. Main motion: the young American medic kneeling by the bamboo bed looks worried, blinks and holds the small medicine bottle still while watching the sick old man, whose chest rises and falls slowly as he breathes, eyes closed. Ambient layer: the oil-lamp flame flickers softly. Mouths closed the whole time. Keep the exact flat cartoon style, thick outlines, flat colours, every face exactly as drawn. No new characters, no new objects, no text, no letters, no Chinese characters, no flowers, no petals. The sky contains only clouds and what is already drawn, no streaks. Ambient sound only, no music, no voices."
+  },
+  {
+   "narration": "Họ còn mang súng cho Việt Minh, rồi đánh điện về: \"Hãy quên con ngáo ộp cộng sản đi.\"",
+   "image": "A jungle clearing: the tall American officer in a khaki side cap sits at a 1940s field radio set with headphones, tapping a morse key; beside him wooden crates are open, full of rifles; Vietnamese guerrillas carry rifles away.",
+   "characters": [
+    "allison-thomas"
+   ]
+  },
+  {
+   "narration": "Mà mọi chuyện bắt đầu chỉ từ một tấm ảnh có chữ ký.",
+   "image": "Close-up: a black-and-white portrait photograph of the American general (the man with the craggy face and peaked cap from his sheet), with one loose dark ink signature scribble across the bottom corner (a scribble, not letters) lies on a rough bamboo table, lit by a warm beam of light. Nobody in the scene: no people, no figures, only the face in the photograph.",
+   "title": "MỘT TẤM ẢNH",
+   "characters": [
+    "chennault"
+   ],
+   "camera": {
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1
+     },
+     {
+      "t": 0.45,
+      "x": 0.5,
+      "y": 0.55,
+      "z": 1.4
+     },
+     {
+      "t": 1,
+      "x": 0.5,
+      "y": 0.55,
+      "z": 1.442
+     }
+    ],
+    "ease": "out"
+   }
+  },
+  {
+   "narration": "Vì sao nước Mỹ lại tìm đến một ông già giữa rừng?",
+   "image": "Very wide high view: a vast dark-green jungle with misty mountains; deep inside, one tiny bamboo stilt hut; a big silver 1940s twin-engine transport plane (no markings) flies low over the treetops. Keep the top quarter of the frame simple (sky, plain wall, mist or darkness), room for a big title. Nobody in the scene: no people, no figures, no faces.",
+   "title": "VÌ SAO?"
+  },
+  {
+   "narration": "Và vì sao tình bạn ấy chỉ kéo dài vài tháng?",
+   "image": "Close-up: a handshake between a hand in a khaki sleeve and a thin hand in an indigo sleeve; behind them on a bamboo wall a paper calendar loses its pages, blank pages flying away. Nobody in the scene: no people, no figures, only hands."
+  },
+  {
+   "narration": "Hôm nay, hãy cùng Vy trở về mùa hè năm 1945 ấy nhé.",
+   "image": "Tan Trao village in summer 1945: bamboo stilt houses, a huge old banyan tree beside a small wooden communal house, green rice fields, a stream, misty green mountains, blue sky with white clouds. Keep the top quarter of the frame simple (sky, plain wall, mist or darkness), room for a big title. Nobody in the scene: no people, no figures, no faces."
+  },
+  {
+   "narration": "Đêm 9 tháng 3 năm 1945, Nhật đảo chính Pháp ở Đông Dương.",
+   "image": "Night, 9 March 1945, a French colonial town in Indochina with yellow villas: Japanese soldiers in khaki with bayonets storm the gate of a French barracks; a searchlight beam cuts the navy sky. Keep the top quarter of the frame simple (sky, plain wall, mist or darkness), room for a big title.",
+   "title": "9.3.1945",
+   "camera": {
+    "whip": {
+     "dir": "right",
+     "dur": 0.3
+    },
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1.07
+     },
+     {
+      "t": 1,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1
+     }
+    ]
+   }
+  },
+  {
+   "narration": "Chỉ một đêm, quân Pháp bị tước súng, bị bắt giam.",
+   "image": "Night in the barracks yard: French colonial soldiers in khaki with white kepis stand with hands up; their rifles lie in a pile on the ground; Japanese soldiers guard them with bayonets.",
+   "video": "Animate this exact flat 2D cartoon illustration. The first frame must be identical to the attached image: same framing, same size and position of every character and object, no reframing, no crop, no zoom. Locked-off static camera the whole time, no zoom, no pan. Main motion: the French soldiers keep their hands raised high and tremble slightly with fear, eyes darting. Ambient layer: the Japanese soldiers hold their rifles still; the yellow lamp light flickers; night stays dark. Keep the exact flat cartoon style, thick outlines, flat colours, every face exactly as drawn. No new characters, no new objects, no text, no letters, no Chinese characters, no flowers, no petals. The sky contains only clouds and what is already drawn, no streaks. Ambient sound only, no music, no voices."
+  },
+  {
+   "narration": "Thế nhưng người mất nhiều nhất đêm ấy lại là người Mỹ, ở bên kia biên giới.",
+   "image": "Kunming, China, 1945: an American intelligence office in an old wooden building; an American officer in khaki (not the tall officer of the sheets) sits in front of a silent radio set, holding the headphones, a puzzled worried face."
+  },
+  {
+   "narration": "Bao năm nay, tin tức về quân Nhật ở Đông Dương đến từ mạng lưới của người Pháp.",
+   "image": "A big wall map of Indochina drawn as plain shapes (no labels) covered with small pins connected by red strings to a 1940s telegraph set on a desk; a French officer's kepi lies on the desk. Nobody in the scene: no people, no figures, no faces."
+  },
+  {
+   "narration": "Mạng lưới ấy vỡ. Nước Mỹ như một người bị bịt mắt.",
+   "image": "Visual metaphor: an American officer in khaki stands in front of a big blank map of Indochina with a black blindfold over his eyes, arms reaching forward; the map pins have all fallen on the floor; the desk lamp is off. The thin man with the grey goatee is NOT in this scene: nobody here has a goatee."
+  },
+  {
+   "narration": "Phi công Mỹ bị bắn rơi trên đất Việt cũng không còn ai cứu.",
+   "image": "Dusk on a jungle mountainside: an empty white parachute hangs tangled high in a tree; a brown leather pilot helmet lies alone on the ground among ferns. Nobody in the scene: no people, no figures, no faces."
+  },
+  {
+   "narration": "Họ cần một người khác. Một người thuộc rừng, và đang đánh Nhật.",
+   "image": "Morning mist in the jungle of northern Vietnam: Viet Minh guerrillas in indigo and brown with old rifles move silently through the trees in a line; their leader points ahead."
+  },
+  {
+   "narration": "Thật ra người ấy đã gõ cửa từ trước. Tháng 11 năm 1944, ở Cao Bằng.",
+   "image": "November 1944 over Cao Bang: a silver propeller fighter plane (no markings) trails black smoke and glides low between green limestone peaks; blue sky. Keep the top quarter of the frame simple (sky, plain wall, mist or darkness), room for a big title.",
+   "title": "CAO BẰNG\\N11.1944",
+   "camera": {
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1.05
+     },
+     {
+      "t": 1,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1
+     }
+    ],
+    "shake": {
+     "at": 0.2,
+     "dur": 0.5,
+     "amp": 0.01
+    }
+   }
+  },
+  {
+   "narration": "Một máy bay tiêm kích Mỹ hỏng máy, rơi xuống núi.",
+   "image": "On a forested mountainside the crashed silver fighter plane lies broken among trees, grey smoke rising. Nobody in the scene: no people, no figures, no faces.",
+   "video": "Animate this exact flat 2D cartoon illustration. The first frame must be identical to the attached image: same framing, same size and position of every character and object, no reframing, no crop, no zoom. Locked-off static camera the whole time, no zoom, no pan. Main motion: thick grey smoke rises and billows slowly from the crashed silver plane in the jungle, a few small flames flicker on the wreck. Ambient layer: the trees and leaves sway slightly; the karst mountains stay still. Keep the exact flat cartoon style, thick outlines, flat colours, every face exactly as drawn. No new characters, no new objects, no text, no letters, no Chinese characters, no flowers, no petals. The sky contains only clouds and what is already drawn, no streaks. Ambient sound only, no music, no voices."
+  },
+  {
+   "narration": "Viên phi công là trung úy Rudolph Shaw. Anh nhảy dù thoát chết.",
+   "image": "The American pilot in the leather flight jacket and yellow life vest floats down under a white parachute over green limestone mountains, holding the straps, eyes wide with relief.",
+   "characters": [
+    "rudolph-shaw"
+   ],
+   "video": "Animate this exact flat 2D cartoon illustration. The first frame must be identical to the attached image: same framing, same size and position of every character and object, no reframing, no crop, no zoom. Locked-off static camera the whole time, no zoom, no pan. Main motion: the American pilot hangs under the parachute and drifts slowly downward, swaying gently, his legs dangling, eyes wide. Ambient layer: the parachute canopy breathes in the wind; the jungle and karst mountains below stay still. Keep the exact flat cartoon style, thick outlines, flat colours, every face exactly as drawn. No new characters, no new objects, no text, no letters, no Chinese characters, no flowers, no petals. The sky contains only clouds and what is already drawn, no streaks. Ambient sound only, no music, no voices."
+  },
+  {
+   "narration": "Lính Nhật lùng khắp vùng. Nhưng Việt Minh tìm thấy anh trước.",
+   "image": "The American pilot hides behind rocks in the jungle; far behind, a Japanese patrol with rifles searches the valley; in front, two Viet Minh guerrillas in indigo reach him first, one with a finger on his lips.",
+   "characters": [
+    "rudolph-shaw"
+   ]
+  },
+  {
+   "narration": "Họ giấu anh, rồi dẫn anh vượt núi về phía biên giới.",
+   "image": "Night on a narrow mountain path: Viet Minh guerrillas with a small lantern lead the American pilot uphill toward the border, the stars above.",
+   "characters": [
+    "rudolph-shaw"
+   ]
+  },
+  {
+   "narration": "Đầu năm 1945, Người cũng sang Côn Minh.",
+   "image": "Early 1945: the thin man with the dark-grey goatee walks with a bamboo stick along a road toward the old grey stone city gate of Kunming, China; above the gate hangs a big plain wooden plaque facing the viewer (completely BLANK).",
+   "characters": [
+    "bac-1945"
+   ]
+  },
+  {
+   "narration": "Phía Mỹ muốn trả ơn bằng tiền. Người không nhận.",
+   "image": "An office in Kunming: an American officer in khaki holds out a fat envelope of money across a wooden table; the thin man with the dark-grey goatee raises one hand politely to decline, smiling gently.",
+   "characters": [
+    "bac-1945"
+   ]
+  },
+  {
+   "narration": "Người chỉ xin được gặp tướng Chennault, chỉ huy không quân Mỹ ở Trung Quốc.",
+   "image": "The thin man with the dark-grey goatee speaks earnestly to an American officer in khaki; on the wall behind them hangs a black-and-white portrait photograph of the American general (the man with the craggy face and peaked cap from his sheet) in a frame.",
+   "characters": [
+    "bac-1945",
+    "chennault"
+   ]
+  },
+  {
+   "narration": "Ngày 29 tháng 3 năm 1945, hai người gặp nhau.",
+   "image": "The office of the American air force general in Kunming, 29 March 1945: the general with the craggy face stands up behind his big wooden desk with small model propeller planes on it, to greet the thin man with the dark-grey goatee who enters. Keep the top quarter of the frame simple (sky, plain wall, mist or darkness), room for a big title.",
+   "title": "29.3.1945",
+   "characters": [
+    "chennault",
+    "bac-1945"
+   ]
+  },
+  {
+   "narration": "Chennault cảm ơn vì viên phi công. Người hứa sẽ cứu thêm những phi công khác.",
+   "image": "The American general shakes hands warmly with the thin man with the dark-grey goatee, grateful; the thin man nods with a calm smile.",
+   "characters": [
+    "chennault",
+    "bac-1945"
+   ]
+  },
+  {
+   "narration": "Lúc chào ra về, Người chỉ xin một thứ: tấm ảnh của ông tướng, có chữ ký.",
+   "image": "At the office door, the thin man with the dark-grey goatee turns back and politely points at a framed portrait photo of the general on the wall; the general raises his heavy eyebrows, surprised and amused.",
+   "characters": [
+    "bac-1945",
+    "chennault"
+   ]
+  },
+  {
+   "narration": "Chennault ký tặng.",
+   "image": "Close-up: the general's hand signs the bottom corner of a black-and-white portrait photo of himself with a fountain pen, leaving a loose ink scribble (not letters).",
+   "characters": [
+    "chennault"
+   ],
+   "camera": {
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1
+     },
+     {
+      "t": 0.45,
+      "x": 0.5,
+      "y": 0.6,
+      "z": 1.45
+     },
+     {
+      "t": 1,
+      "x": 0.5,
+      "y": 0.6,
+      "z": 1.4935
+     }
+    ],
+    "ease": "out"
+   }
+  },
+  {
+   "narration": "Hãy để ý tấm ảnh này. Nó đáng giá hơn mọi khoản tiền Người đã từ chối.",
+   "image": "Still life: an old brass balance scale; on one pan the signed portrait photo of the general, on the other a pile of paper banknotes; the photo side is heavier and sits lower. Nobody in the scene: no people, no figures, only the face in the photograph.",
+   "characters": [
+    "chennault"
+   ]
+  },
+  {
+   "narration": "Về gần biên giới, Người đưa tấm ảnh cho các nhóm người Việt khác xem.",
+   "image": "Inside a village house near the border: the thin man with the dark-grey goatee shows the signed photo to a group of Vietnamese men in different clothes (one in a western suit, one in a long dark gown, one in a peasant shirt) who lean in, amazed.",
+   "characters": [
+    "bac-1945",
+    "chennault"
+   ]
+  },
+  {
+   "narration": "Một người đi tay không, nay có chữ ký của một vị tướng Mỹ.",
+   "image": "Close-up: two thin hands in indigo sleeves hold up the signed black-and-white portrait photo of the American general; the ink scribble at the bottom catches the light.",
+   "characters": [
+    "chennault"
+   ]
+  },
+  {
+   "narration": "Ai nhìn cũng hiểu: Việt Minh có một người bạn lớn.",
+   "image": "The Vietnamese men nod, impressed; one whispers into another's ear; the thin man with the dark-grey goatee stands calm in the middle holding the photo.",
+   "characters": [
+    "bac-1945"
+   ]
+  },
+  {
+   "narration": "Năm 1942, một tấm danh thiếp đưa Người vào ngục. Năm 1945, một tấm ảnh mở cửa cho Người.",
+   "image": "A split picture: the left half grey and dark, a small blank white business card in front of iron prison bars; the right half warm and bright, the signed portrait photo in front of a wooden door wide open to sunlight. Nobody in the scene: no people, no figures, only the face in the photograph.",
+   "characters": [
+    "chennault"
+   ]
+  },
+  {
+   "narration": "Tháng 5 năm 1945, Người về Tân Trào, Tuyên Quang.",
+   "image": "May 1945, Tan Trao: the thin man with the dark-grey goatee arrives with his bamboo stick under the huge banyan tree beside a small wooden communal house; Tay villagers in indigo welcome him; bamboo stilt houses and green mountains. Keep the top quarter of the frame simple (sky, plain wall, mist or darkness), room for a big title.",
+   "title": "TÂN TRÀO",
+   "characters": [
+    "bac-1945"
+   ],
+   "camera": {
+    "whip": {
+     "dir": "left",
+     "dur": 0.3
+    },
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1.07
+     },
+     {
+      "t": 1,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1
+     }
+    ]
+   }
+  },
+  {
+   "narration": "Ngày 16 tháng 7, ba người Mỹ nhảy dù xuống bãi đất trước làng.",
+   "image": "16 July 1945: three white parachutes float down over a jungle clearing; blue sky, green mountains. Keep the top quarter of the frame simple (sky, plain wall, mist or darkness), room for a big title.",
+   "title": "16.7.1945"
+  },
+  {
+   "narration": "Họ là toán đầu của một nhóm tình báo Mỹ, mật danh \"Con Nai\".",
+   "image": "In the clearing: the tall American officer in a khaki side cap lands and gathers his white parachute, two more Americans landing behind him; at the edge of the bushes a small brown deer peeks out curiously.",
+   "characters": [
+    "allison-thomas"
+   ],
+   "video": "Animate this exact flat 2D cartoon illustration. The first frame must be identical to the attached image: same framing, same size and position of every character and object, no reframing, no crop, no zoom. Locked-off static camera the whole time, no zoom, no pan. Main motion: the American officer slowly gathers and folds the white parachute cloth in his arms. Ambient layer: the small deer beside him twitches its ears and blinks; the other parachutes in the sky drift slowly down; leaves sway. Keep the exact flat cartoon style, thick outlines, flat colours, every face exactly as drawn. No new characters, no new objects, no text, no letters, no Chinese characters, no flowers, no petals. The sky contains only clouds and what is already drawn, no streaks. Ambient sound only, no music, no voices."
+  },
+  {
+   "narration": "Dưới đất, khoảng hai trăm du kích đứng chờ.",
+   "image": "Wide view: about two hundred Vietnamese guerrillas in brown and indigo with old rifles stand lined up at the edge of the clearing, waving; a long BLANK cloth banner hangs between two bamboo poles. Keep the top quarter of the frame simple (sky, plain wall, mist or darkness), room for a big title."
+  },
+  {
+   "narration": "Trưởng toán là thiếu tá Allison Thomas. Đi theo toán có cả một sĩ quan người Pháp.",
+   "image": "The tall American officer in a khaki side cap walks forward; beside him walks a French officer in khaki with a white kepi and a thin black mustache, looking around stiffly; guerrillas watch behind.",
+   "characters": [
+    "allison-thomas"
+   ]
+  },
+  {
+   "narration": "Người nhìn qua, rồi nói nhẹ: \"Ông này không phải người Mỹ.\"",
+   "image": "The thin man with the dark-grey goatee looks calmly at the French officer with the white kepi, a small knowing smile, one hand gesturing gently toward him; the Frenchman stiffens, nervous; the tall American officer turns, surprised.",
+   "characters": [
+    "bac-1945",
+    "allison-thomas"
+   ],
+   "camera": {
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1
+     },
+     {
+      "t": 0.45,
+      "x": 0.5,
+      "y": 0.4,
+      "z": 1.3
+     },
+     {
+      "t": 1,
+      "x": 0.5,
+      "y": 0.4,
+      "z": 1.3390000000000002
+     }
+    ],
+    "ease": "out"
+   }
+  },
+  {
+   "narration": "Viên sĩ quan Pháp bị đưa ngược về Trung Quốc.",
+   "image": "The French officer with the white kepi walks away down a jungle path between two Vietnamese guerrillas, looking back over his shoulder, sulky. The thin man with the grey goatee is NOT in this scene: nobody here has a goatee."
+  },
+  {
+   "narration": "Ít hôm sau, Thomas đánh điện về Côn Minh: \"Hãy quên con ngáo ộp cộng sản đi. Việt Minh không phải cộng sản.\"",
+   "image": "Inside a bamboo hut: the tall American officer sits at a field radio, tapping the morse key, a sheet of paper with wavy lines beside him, a confident smile.",
+   "characters": [
+    "allison-thomas"
+   ]
+  },
+  {
+   "narration": "Thomas còn ghi: Người sẵn lòng đón một triệu lính Mỹ. Nhưng không một lính Pháp nào.",
+   "image": "The thin man with the dark-grey goatee talks, opening his arms wide; the tall American officer writes in a small notebook; above the thin man a thought bubble shows many tiny khaki soldiers being welcomed and one white French kepi with a big red cross over it.",
+   "characters": [
+    "bac-1945",
+    "allison-thomas"
+   ]
+  },
+  {
+   "narration": "Cuối tháng 7, bốn người Mỹ nữa nhảy dù xuống. Trong đó có y tá Hoagland.",
+   "image": "Late July 1945: the young American medic with freckles lands under a white parachute, clutching his medic bag with a red cross; other parachutes behind him over the jungle.",
+   "characters": [
+    "paul-hoagland"
+   ]
+  },
+  {
+   "narration": "Rồi súng trường, súng ba-dô-ca, lựu đạn được thả dù theo.",
+   "image": "Supply drop: wooden crates under small parachutes fall into the clearing; Vietnamese guerrillas run to open them, lifting out rifles, a bazooka and grenades, delighted. Keep the top quarter of the frame simple (sky, plain wall, mist or darkness), room for a big title."
+  },
+  {
+   "narration": "Người Mỹ dạy, du kích học. Đơn vị ấy được gọi là Bộ đội Việt – Mỹ.",
+   "image": "A jungle clearing: the tall American officer demonstrates how to hold a carbine; a row of young Vietnamese guerrillas in brown copy him attentively with their own rifles.",
+   "characters": [
+    "allison-thomas"
+   ]
+  },
+  {
+   "narration": "Đúng lúc ấy, Người đổ bệnh.",
+   "image": "At the door of a small bamboo stilt hut with split-bamboo walls and a palm-leaf thatch roof in the jungle of Tan Trao, northern Vietnam, 1945: the thin man with the dark-grey goatee holds his forehead, swaying, dizzy and pale; a young cadre in brown rushes to hold his arm.",
+   "characters": [
+    "bac-1945"
+   ]
+  },
+  {
+   "narration": "Trong chiếc lán nhỏ ở Nà Lừa, Người sốt li bì, nhiều lúc mê man.",
+   "image": "a small bamboo stilt hut with split-bamboo walls and a palm-leaf thatch roof in the jungle of Tan Trao, northern Vietnam, 1945 beside a small stream deep in the forest, late afternoon; on a wooden post at the path stands a plain wooden signboard facing the viewer (completely BLANK); through the open door the thin man lies on a bamboo bed. Keep the top quarter of the frame simple (sky, plain wall, mist or darkness), room for a big title.",
+   "title": "NÀ LỪA",
+   "characters": [
+    "bac-1945"
+   ]
+  },
+  {
+   "narration": "Một người Mỹ trong toán kể lại: tưởng Người chỉ còn vài ngày, không phải vài tuần.",
+   "image": "Outside the hut: two American soldiers in plain 1945 khaki uniforms (not the faces of the sheets) whisper to each other with worried faces; one shakes his head slowly. The thin man with the grey goatee is NOT in this scene: nobody here has a goatee."
+  },
+  {
+   "narration": "Võ Nguyên Giáp ngồi bên giường.",
+   "image": "Inside the hut, lamp light: the man in the off-white shirt sits on a stool beside a low bamboo bed with a thin grey blanket, holding the hand of the thin man with the dark-grey goatee who lies with closed eyes, feverish.",
+   "characters": [
+    "vo-nguyen-giap",
+    "bac-1945"
+   ]
+  },
+  {
+   "narration": "Trong cơn sốt, Người dặn: \"Dù hy sinh tới đâu, dù phải đốt cháy cả dãy Trường Sơn, cũng phải kiên quyết giành cho được độc lập.\"",
+   "image": "Close-up: the thin man with the dark-grey goatee lies on the bed, eyes half open, speaking with quiet determination, one thin hand raised; the man in the off-white shirt leans close, listening hard.",
+   "characters": [
+    "bac-1945",
+    "vo-nguyen-giap"
+   ]
+  },
+  {
+   "narration": "Nghe như một lời dặn cuối cùng.",
+   "image": "Night: the small oil lamp beside the bed burns low; the man in the off-white shirt sits with his head bowed; rain falls outside the bamboo wall.",
+   "characters": [
+    "vo-nguyen-giap"
+   ]
+  },
+  {
+   "narration": "Vậy ai đã cứu Người?",
+   "image": "Three figures stand side by side in a dark jungle, each in his own beam of light: the young American medic with the red-cross bag, the old Tay healer with his basket, the young Vietnamese nurse with his wooden box; mysterious mood. Keep the top quarter of the frame simple (sky, plain wall, mist or darkness), room for a big title.",
+   "title": "AI CỨU NGƯỜI?",
+   "characters": [
+    "paul-hoagland",
+    "cu-lang-tay",
+    "y-ta-viet-cuong"
+   ]
+  },
+  {
+   "narration": "Người Mỹ chép: y tá Hoagland cho uống ký ninh và thuốc sun-pha.",
+   "image": "Inside the hut: the young American medic holds out two white pills and a cup of water; the thin man with the dark-grey goatee, propped up on the bed, takes them.",
+   "characters": [
+    "paul-hoagland",
+    "bac-1945"
+   ]
+  },
+  {
+   "narration": "Hồi ký Võ Nguyên Giáp chép: một cụ lang người Tày đốt một thứ củ trong rừng, hòa vào cháo loãng.",
+   "image": "Beside the hut: the old Tay healer burns a freshly dug root over a small fire, then crumbles the ash into a bowl of thin rice porridge.",
+   "characters": [
+    "cu-lang-tay"
+   ]
+  },
+  {
+   "narration": "Còn y tá Việt Cường của Giải phóng quân kể: anh tiêm cho Người mấy mũi ký ninh.",
+   "image": "Inside the hut: the young Vietnamese nurse carefully gives an injection in the arm of the thin man with the dark-grey goatee who lies on the bed; an open wooden medical box beside them.",
+   "characters": [
+    "y-ta-viet-cuong",
+    "bac-1945"
+   ]
+  },
+  {
+   "narration": "Ba người, ba câu chuyện. Cái chắc là: ít hôm sau, Người đã ngồi dậy được.",
+   "image": "Morning sunlight through the bamboo wall: the thin man with the dark-grey goatee sits up on the bed, still thin, smiling weakly, holding a bowl.",
+   "characters": [
+    "bac-1945"
+   ],
+   "video": "Animate this exact flat 2D cartoon illustration. The first frame must be identical to the attached image: same framing, same size and position of every character and object, no reframing, no crop, no zoom. Locked-off static camera the whole time, no zoom, no pan. Main motion: the thin old man sitting on the bamboo bed slowly lifts the tea cup a little toward his lips and breathes calmly; mouth closed. Ambient layer: thin steam rises from the cup and the teapot, dust motes float in the beam of sunlight. Keep the exact flat cartoon style, thick outlines, flat colours, every face exactly as drawn. No new characters, no new objects, no text, no letters, no Chinese characters, no flowers, no petals. The sky contains only clouds and what is already drawn, no streaks. Ambient sound only, no music, no voices."
+  },
+  {
+   "narration": "Thuốc Mỹ, củ rừng, mũi tiêm của một y tá Việt. Có lẽ mỗi thứ góp một phần.",
+   "image": "Still life on a bamboo table in warm light: a small brown medicine bottle, a bowl of rice porridge with a burnt root beside it, and a glass syringe. Nobody in the scene: no people, no figures, no faces."
+  },
+  {
+   "narration": "Ngày 15 tháng 8, Nhật đầu hàng Đồng minh.",
+   "image": "15 August 1945: a Japanese officer bows and hands over his sword with both hands; behind him Japanese soldiers lower their rifles, heads bowed. Keep the top quarter of the frame simple (sky, plain wall, mist or darkness), room for a big title. The thin man with the grey goatee is NOT in this scene: nobody here has a goatee.",
+   "title": "15.8.1945",
+   "camera": {
+    "whip": {
+     "dir": "right",
+     "dur": 0.3
+    },
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1.07
+     },
+     {
+      "t": 1,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1
+     }
+    ]
+   }
+  },
+  {
+   "narration": "Hôm sau, dưới mái đình Tân Trào, Quốc dân Đại hội khai mạc.",
+   "image": "Inside the wooden communal house of Tan Trao: rows of Vietnamese delegates sit on wooden benches; at the front the thin man with the dark-grey goatee speaks, calm and firm.",
+   "characters": [
+    "bac-1945"
+   ]
+  },
+  {
+   "narration": "Cũng hôm ấy, dưới gốc đa, Võ Nguyên Giáp đọc quân lệnh tiến về Thái Nguyên.",
+   "image": "Under the huge banyan tree of Tan Trao: the man in the off-white shirt reads an order from a sheet of paper to rows of young Vietnamese Liberation Army fighters with rifles, dressed like the villagers they came from: loose faded indigo-dyed or plain brown peasant shirts and trousers, indigo head scarves or bare heads, a few conical palm-leaf hats, cloth belts with small ammo pouches, barefoot or in rubber sandals, old mixed rifles; NO matching uniforms, NO olive-green or khaki clothes, NO helmets, NO pith helmets, NO caps with visors, NO badges or stars on clothes; a Vietnamese red flag with a yellow star on a bamboo pole. Only the man in the off-white shirt and the young fighters, no old man, no elders. Keep the top quarter of the frame simple (sky, plain wall, mist or darkness), room for a big title. The thin man with the grey goatee is NOT in this scene: nobody here has a goatee.",
+   "characters": [
+    "vo-nguyen-giap"
+   ]
+  },
+  {
+   "narration": "Đi cùng đoàn quân có thiếu tá Thomas và những người lính Mỹ.",
+   "image": "A column of Vietnamese Liberation Army soldiers marches along a jungle road; walking among them, the tall American officer in a khaki side cap and two more American soldiers in plain 1945 khaki uniforms.",
+   "characters": [
+    "allison-thomas"
+   ]
+  },
+  {
+   "narration": "Ba ngày sau, Hà Nội khởi nghĩa. Cờ đỏ sao vàng rợp phố.",
+   "image": "19 August 1945, Hanoi: a huge joyful crowd fills a wide street of old French buildings near the Opera House, many Vietnamese red flags with one yellow star waving. Keep the top quarter of the frame simple (sky, plain wall, mist or darkness), room for a big title. The thin man with the grey goatee is NOT in this scene: nobody here has a goatee.",
+   "video": "Animate this exact flat 2D cartoon illustration. The first frame must be identical to the attached image: same framing, same size and position of every character and object, no reframing, no crop, no zoom. Locked-off static camera the whole time, no zoom, no pan. Main motion: the crowd in the Hanoi street waves red flags with yellow stars and cheers, arms moving up and down gently. Ambient layer: the big flags ripple in the wind; the old buildings and the theatre stay still. Keep the exact flat cartoon style, thick outlines, flat colours, every face exactly as drawn. No new characters, no new objects, no text, no letters, no Chinese characters, no flowers, no petals. The sky contains only clouds and what is already drawn, no streaks. Ambient sound only, no music, no voices."
+  },
+  {
+   "narration": "Người về Hà Nội, ở trên gác một ngôi nhà phố Hàng Ngang.",
+   "image": "Hanoi, an old narrow tube house in a shop street: the thin man with the dark-grey goatee climbs a steep narrow wooden staircase to the upper floor; by the street door a plain plaque on the wall (completely BLANK).",
+   "characters": [
+    "bac-1945"
+   ]
+  },
+  {
+   "narration": "Ở đó, Người ngồi viết bản Tuyên ngôn Độc lập.",
+   "image": "An upper room of the old Hanoi house: the thin man with the dark-grey goatee sits at a small wooden table by a window, typing on an old 1940s typewriter, a sheet of paper in it with wavy lines.",
+   "characters": [
+    "bac-1945"
+   ]
+  },
+  {
+   "narration": "Giờ thì ta hiểu vì sao câu đầu tiên Người chọn lại là lời của nước Mỹ.",
+   "image": "Close-up on the small wooden table: the old typewriter with its sheet of paper; beside it, propped against a cup, the signed black-and-white portrait photo of the American general. Nobody in the scene: no people, no figures, only the face in the photograph.",
+   "characters": [
+    "chennault"
+   ]
+  },
+  {
+   "narration": "\"Tất cả mọi người đều sinh ra có quyền bình đẳng. Tạo hóa cho họ những quyền không ai có thể xâm phạm được; trong những quyền ấy, có quyền được sống, quyền tự do và quyền mưu cầu hạnh phúc.\"",
+   "image": "Ba Dinh square in Hanoi on 2 September 1945, a sunny day: a simple wooden stage draped with red cloth, an old 1940s microphone on a stand, many Vietnamese red flags with one yellow star, a huge crowd in white shirts, brown clothes, conical hats and ao dai; low angle from the front of the stage: the thin man with the dark-grey goatee in the pale khaki suit reads at the microphone, holding the paper, his voice carrying over the crowd; red flags against a blue sky. Keep the top quarter of the frame simple (sky, plain wall, mist or darkness), room for a big title.",
+   "title": "MỌI NGƯỜI\\NSINH RA BÌNH ĐẲNG",
+   "characters": [
+    "bac-badinh"
+   ],
+   "titleSize": 92
+  },
+  {
+   "narration": "Người mượn chính lời nước Mỹ, để nói với những người bạn Mỹ vừa đứng cạnh mình.",
+   "image": "Ba Dinh square in Hanoi on 2 September 1945, a sunny day: a simple wooden stage draped with red cloth, an old 1940s microphone on a stand, many Vietnamese red flags with one yellow star, a huge crowd in white shirts, brown clothes, conical hats and ao dai; in the foreground two American soldiers in plain 1945 khaki uniforms (not the faces of the sheets) stand among the Vietnamese crowd, looking up at the stage and listening; the thin man in khaki is small at the microphone far behind.",
+   "characters": [
+    "bac-badinh"
+   ]
+  },
+  {
+   "narration": "Ngày 2 tháng 9, quảng trường Ba Đình chật kín người.",
+   "image": "Very wide high view of Ba Dinh square in Hanoi on 2 September 1945, a sunny day: a simple wooden stage draped with red cloth, an old 1940s microphone on a stand, many Vietnamese red flags with one yellow star, a huge crowd in white shirts, brown clothes, conical hats and ao dai: the square packed with people to the edges, flags everywhere, the wooden stage small in the middle. Keep the top quarter of the frame simple (sky, plain wall, mist or darkness), room for a big title.",
+   "title": "2.9.1945",
+   "video": "Animate this exact flat 2D cartoon illustration. The first frame must be identical to the attached image: same framing, same size and position of every character and object, no reframing, no crop, no zoom. Locked-off static camera the whole time, no zoom, no pan. Main motion: the huge crowd on the square, seen from high above, waves thousands of small red flags, a gentle ripple running through the crowd. Ambient layer: the flags ripple, a few birds fly across the sky; buildings stay still. Keep the exact flat cartoon style, thick outlines, flat colours, every face exactly as drawn. No new characters, no new objects, no text, no letters, no Chinese characters, no flowers, no petals. The sky contains only clouds and what is already drawn, no streaks. Ambient sound only, no music, no voices."
+  },
+  {
+   "narration": "Trên phố có cả những băng rôn chào mừng Đồng minh.",
+   "image": "A Hanoi street on 2 September 1945: long BLANK cloth banners strung across the street between old buildings; people in their best clothes walk under them toward the square."
+  },
+  {
+   "narration": "Mấy người lính Mỹ đứng lẫn trong đám đông, giơ máy ảnh lên chụp.",
+   "image": "In the crowd at Ba Dinh: two American soldiers in plain 1945 khaki uniforms (not the faces of the sheets) raise 1940s cameras to take photos; Vietnamese people around them smile. Background: only old two-storey French colonial villas with shutters, tall trees and red flags; NO mausoleum, NO grey monument with columns, NO modern buildings."
+  },
+  {
+   "narration": "Đọc đến giữa chừng, Người dừng lại hỏi: \"Tôi nói đồng bào nghe rõ không?\"",
+   "image": "On the stage: the thin man with the dark-grey goatee in the pale khaki suit pauses at the microphone, leans forward a little and looks out at the crowd with a warm questioning face, one hand open.",
+   "characters": [
+    "bac-badinh"
+   ]
+  },
+  {
+   "narration": "Cả quảng trường đáp lại như sấm.",
+   "image": "The huge crowd at Ba Dinh roars back: arms raised, conical hats and hats waved in the air, red flags with a yellow star high. Keep the top quarter of the frame simple (sky, plain wall, mist or darkness), room for a big title."
+  },
+  {
+   "narration": "\"Nước Việt Nam có quyền hưởng tự do và độc lập, và sự thật đã thành một nước tự do, độc lập.\"",
+   "image": "Close-up from below: the thin man with the dark-grey goatee in the pale khaki suit reads the last lines at the microphone, firm and proud; a big Vietnamese red flag with a yellow star waves behind him against the blue sky.",
+   "characters": [
+    "bac-badinh"
+   ]
+  },
+  {
+   "narration": "Ngày 15 tháng 9, ở Hà Nội, có một bữa tối tiễn toán Con Nai về nước.",
+   "image": "15 September 1945, a simple dining room in a Hanoi villa with tall green shutters: a dinner table with plain dishes; the thin man in the pale khaki suit, the man in the off-white shirt and the tall American officer sit together. Keep the top quarter of the frame simple (sky, plain wall, mist or darkness), room for a big title.",
+   "title": "15.9.1945",
+   "characters": [
+    "bac-badinh",
+    "vo-nguyen-giap",
+    "allison-thomas"
+   ]
+  },
+  {
+   "narration": "Thomas hỏi thẳng: \"Ông có phải là người cộng sản không?\"",
+   "image": "At the dinner table: the tall American officer leans forward, a serious curious face, asking a direct question; across from him the thin man in the pale khaki suit listens.",
+   "characters": [
+    "allison-thomas",
+    "bac-badinh"
+   ]
+  },
+  {
+   "narration": "Người đáp: \"Phải. Nhưng chúng ta vẫn là bạn được, phải không?\"",
+   "image": "At the dinner table: the thin man in the pale khaki suit smiles warmly and holds out his hand across the table; the tall American officer, surprised, takes it.",
+   "characters": [
+    "bac-badinh",
+    "allison-thomas"
+   ]
+  },
+  {
+   "narration": "Ít ngày sau, Washington ra lệnh giải tán cơ quan tình báo của toán Con Nai.",
+   "image": "An office in Washington, 1945, a white dome visible through the window: a hand in a dark suit sleeve brings a red rubber stamp down on a document (BLANK). Nobody in the scene: no people, no figures, only the hand."
+  },
+  {
+   "narration": "Từ cuối năm 1945, Người gửi nhiều thư, nhiều bức điện cho Tổng thống Mỹ Truman.",
+   "image": "An office in Hanoi, late 1945: the thin man in the pale khaki suit sits at a desk writing a letter by lamp light, a stack of sealed envelopes beside him.",
+   "characters": [
+    "bac-badinh"
+   ]
+  },
+  {
+   "narration": "Thư xin nước Mỹ ủng hộ nền độc lập vừa giành được.",
+   "image": "Close-up: two thin hands fold a letter (wavy lines only) and slide it into a plain envelope; a few envelopes ready on the desk."
+  },
+  {
+   "narration": "Không có lá thư nào được trả lời.",
+   "image": "A grand empty office desk in Washington: a pile of unopened plain envelopes gathers dust under a desk lamp that is switched off; a clock on the wall. Keep the top quarter of the frame simple (sky, plain wall, mist or darkness), room for a big title. Nobody in the scene: no people, no figures, no faces.",
+   "title": "KHÔNG HỒI ÂM"
+  },
+  {
+   "narration": "Người từng xin được chữ ký của một vị tướng Mỹ. Nhưng không xin được một dòng hồi âm của Tổng thống Mỹ.",
+   "image": "A split picture on a wooden table: on the left the signed portrait photo of the American general; on the right an empty sheet of paper with nothing on it. Nobody in the scene: no people, no figures, only the face in the photograph.",
+   "characters": [
+    "chennault"
+   ],
+   "camera": {
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1
+     },
+     {
+      "t": 0.45,
+      "x": 0.3,
+      "y": 0.5,
+      "z": 1.35
+     },
+     {
+      "t": 1,
+      "x": 0.3,
+      "y": 0.5,
+      "z": 1.3905
+     }
+    ],
+    "ease": "out"
+   }
+  },
+  {
+   "narration": "Vậy vì sao nước Mỹ tìm đến ông già giữa rừng?",
+   "image": "The thin man with the dark-grey goatee in indigo stands at the edge of the jungle looking up at a white parachute caught in the tall trees, thoughtful.",
+   "characters": [
+    "bac-1945"
+   ]
+  },
+  {
+   "narration": "Vì họ cần người cứu phi công, báo tin về quân Nhật. Và ở đó, chỉ Việt Minh đang đánh Nhật.",
+   "image": "Two Viet Minh guerrillas dressed like the villagers they came from: loose faded indigo-dyed or plain brown peasant shirts and trousers, indigo head scarves or bare heads, a few conical palm-leaf hats, cloth belts with small ammo pouches, barefoot or in rubber sandals, old mixed rifles; NO matching uniforms, NO olive-green or khaki clothes, NO helmets, NO pith helmets, NO caps with visors, NO badges or stars on clothes help the limping American pilot in the leather jacket along a path; behind them another guerrilla in an indigo shirt on a hill watches a Japanese convoy far away and writes notes.",
+   "characters": [
+    "rudolph-shaw"
+   ]
+  },
+  {
+   "narration": "Còn Người đón họ, vì một nước chưa ai công nhận cần một người bạn lớn.",
+   "image": "On a hilltop at sunset: the thin man with the dark-grey goatee in indigo and the tall American officer stand side by side looking out over endless green mountains.",
+   "characters": [
+    "bac-1945",
+    "allison-thomas"
+   ],
+   "video": "Animate this exact flat 2D cartoon illustration. The first frame must be identical to the attached image: same framing, same size and position of every character and object, no reframing, no crop, no zoom. Locked-off static camera the whole time, no zoom, no pan. Main motion: the thin old man in indigo and the young American officer stand side by side and look at the sunset over the mountains; their clothes and hair move slightly in the wind; they blink, mouths closed. Ambient layer: the clouds drift slowly, the sun glows, the grass sways. Keep the exact flat cartoon style, thick outlines, flat colours, every face exactly as drawn. No new characters, no new objects, no text, no letters, no Chinese characters, no flowers, no petals. The sky contains only clouds and what is already drawn, no streaks. Ambient sound only, no music, no voices."
+  },
+  {
+   "narration": "Tháng 8, Nhật đầu hàng. Một bên hết cần. Một bên vẫn viết thư.",
+   "image": "A split picture: on the left, American soldiers in plain 1945 khaki uniforms climb into a 1940s transport plane on a dirt airfield, waving goodbye; on the right, the thin man in the pale khaki suit sits alone at a desk writing a letter by lamp light.",
+   "characters": [
+    "bac-badinh"
+   ]
+  },
+  {
+   "narration": "Tình bạn ấy chỉ dài bằng cuộc chiến với quân Nhật.",
+   "image": "An old black-and-white group photograph lying on a table: American soldiers in plain 1945 khaki uniforms and Vietnamese guerrillas posing together in a jungle clearing, smiling; the edges of the photo yellowed and fading. The thin man with the grey goatee is NOT in this scene: nobody here has a goatee."
+  },
+  {
+   "narration": "Ba mươi tư năm đi tìm đường, Người mang về cho dân tộc hai chữ: độc lập.",
+   "image": "Symbolic wide view: a long winding road starts at the bottom at an old steamship by a river wharf and climbs through mountains and jungle to the top, where a Vietnamese red flag with a yellow star flies above a wooden stage at sunrise. Keep the top quarter of the frame simple (sky, plain wall, mist or darkness), room for a big title. Nobody in the scene: no people, no figures, no faces."
+  },
+  {
+   "narration": "Mấy tháng sau ngày đọc Tuyên ngôn, Người nói với các nhà báo về mong muốn của mình.",
+   "image": "Hanoi, January 1946: the thin man in the pale khaki suit sits at a table answering foreign journalists in suits who hold notebooks and an old camera.",
+   "characters": [
+    "bac-badinh"
+   ]
+  },
+  {
+   "narration": "\"Tôi chỉ có một sự ham muốn, ham muốn tột bậc, là làm sao cho nước ta được hoàn toàn độc lập, dân ta được hoàn toàn tự do…\"",
+   "image": "Close-up: the thin man in the pale khaki suit speaks earnestly, one hand on his chest, eyes bright and warm.",
+   "characters": [
+    "bac-badinh"
+   ]
+  },
+  {
+   "narration": "\"…đồng bào ai cũng có cơm ăn áo mặc, ai cũng được học hành.\"",
+   "image": "A 1946 evening literacy class in a Vietnamese village: farmers young and old sit on benches learning letters by an oil lamp, a teacher at a small blackboard (blank); outside, a family eats rice from full bowls. The thin man with the grey goatee is NOT in this scene: nobody here has a goatee."
+  },
+  {
+   "narration": "Cả cuộc đời, Người sống cho mong muốn ấy.",
+   "image": "Hanoi 1960s: the same thin man, now old, about 75, with white hair and a white goatee, in a plain khaki suit, works at a simple desk on the veranda of a small wooden stilt house beside a fish pond, green trees around.",
+   "characters": [
+    "bac-badinh"
+   ]
+  },
+  {
+   "narration": "Hai mươi bốn năm sau, cũng đúng ngày 2 tháng 9, Người ra đi.",
+   "image": "Dawn: the veranda of the small wooden stilt house by the fish pond; an empty rattan chair beside the simple desk, a closed book and a pair of glasses on it; mist over the water. Keep the top quarter of the frame simple (sky, plain wall, mist or darkness), room for a big title. Nobody in the scene: no people, no figures, no faces.",
+   "title": "2.9.1969",
+   "camera": {
+    "black": 0.4,
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1
+     },
+     {
+      "t": 1,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1.06
+     }
+    ]
+   }
+  },
+  {
+   "narration": "Khi ấy, đất nước vẫn còn chia cắt. Người chưa kịp nhìn thấy miền Nam giải phóng.",
+   "image": "A beautiful old parchment map of Vietnam with many details, the S shape (wide north, very narrow middle, the Ca Mau tip in the south), two small groups of islands in the sea (Hoang Sa and Truong Sa), no Hainan island; a thick dark line cuts the country in two at the narrow middle along a river; a candle burns beside the map. Nobody in the scene: no people, no figures, no faces."
+  },
+  {
+   "narration": "Người để lại đôi dép cao su, bộ quần áo ka-ki đã sờn, và một bản Di chúc.",
+   "image": "Still life on a plain wooden table in soft light: a pair of worn rubber-tyre sandals, a folded worn pale khaki suit, and a few handwritten pages (wavy lines only). Nobody in the scene: no people, no figures, no faces."
+  },
+  {
+   "narration": "Trong đó, Người viết: \"Tổ quốc ta nhất định sẽ thống nhất. Đồng bào Nam Bắc nhất định sẽ sum họp một nhà.\"",
+   "image": "Close-up: old thin hands hold handwritten pages (wavy lines only) in warm light; a fountain pen lies beside them. Nobody in the scene: no people, no figures, only hands."
+  },
+  {
+   "narration": "Sáu năm sau, mùa xuân năm 1975, lời ấy thành sự thật.",
+   "image": "Spring 1975: a huge joyful crowd of northern and southern Vietnamese people hug each other and wave Vietnamese red flags with a yellow star in a wide boulevard; soldiers in green pith helmets embrace civilians. Keep the top quarter of the frame simple (sky, plain wall, mist or darkness), room for a big title. The thin man with the grey goatee is NOT in this scene: nobody here has a goatee.",
+   "title": "30.4.1975"
+  },
+  {
+   "narration": "Hôm nay, trẻ em khắp ba miền được đến trường, được học hành, như Người từng mong.",
+   "image": "Today, a sunny morning: Vietnamese schoolchildren in white shirts and red scarves walk happily through the gate of a modern school; a Vietnamese red flag with a yellow star flies in the schoolyard. Keep the top quarter of the frame simple (sky, plain wall, mist or darkness), room for a big title. The thin man with the grey goatee is NOT in this scene: nobody here has a goatee."
+  },
+  {
+   "narration": "Có lẽ trong lòng mỗi người dân Việt Nam, ai cũng tự hào vì đất nước mình từng có một con người như thế.",
+   "image": "Today, inside a Vietnamese family home: on the wall hangs a framed portrait drawing of the thin old man with the white goatee; a grandfather points to it while two children look up at it with proud shining eyes.",
+   "characters": [
+    "bac-badinh"
+   ]
+  },
+  {
+   "narration": "Và công ơn của Người, chúng ta đời đời ghi nhớ, để thế hệ hôm nay và mai sau tiếp tục giữ gìn non sông mà Người đã trao lại.",
+   "image": "Sunrise over Vietnam, very wide view: green rice terraces, mountains and the sea in the distance; on a hilltop a group of young Vietnamese people raise a big red flag with a yellow star together. Keep the top quarter of the frame simple (sky, plain wall, mist or darkness), room for a big title. The thin man with the grey goatee is NOT in this scene: nobody here has a goatee."
+  },
+  {
+   "narration": "Cảm ơn bạn đã đồng hành cùng Vy suốt hành trình hy vọng này.",
+   "image": "Sunset at Tan Trao: the huge old banyan tree, the small wooden communal house and a bamboo stilt hut in golden light, quiet and peaceful, mountains behind. Keep the top quarter of the frame simple (sky, plain wall, mist or darkness), room for a big title. Nobody in the scene: no people, no figures, no faces."
+  }
+ ]
+}

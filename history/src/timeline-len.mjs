@@ -1,4 +1,4 @@
-// usage: node src/timeline-len.mjs projects/<slug>  -> prints the video length (s) the render will have (for build-bgm.sh)
+// usage: node src/timeline-len.mjs projects/<series>/<slug>  -> prints the video length (s) the render will have (for build-bgm.sh)
 import fs from "node:fs"; import path from "node:path";
 import { synthesizeScenes } from "./tts.mjs"; import { applyPreset } from "./presets.mjs"; import { buildTimeline } from "./render.mjs";
 const dir = process.argv[2]; const p = JSON.parse(fs.readFileSync(path.join(dir, "project.json"), "utf8"));

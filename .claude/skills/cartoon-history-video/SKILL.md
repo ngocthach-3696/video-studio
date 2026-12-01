@@ -10,14 +10,14 @@ description: Tạo video lịch sử Việt dạng HOẠT HÌNH 2D phẳng (pres
 Chạy trên engine `<ROOT>\history` với `"preset": "cartoon-flat"` (tập mới; `cartoon-solemn` chỉ còn cho các tập cũ).
 **Đọc trước nhất:** `<ROOT>\history\styles\quy-chuan-dao-dien.md` = file quy chuẩn DUY NHẤT (gộp 2026-11-21), xếp theo chủ đề: mục 0 luật đang dùng (một trang), 1 kịch bản (1.1 hook, 1.2 khung toàn bài, 1.3 câu hỏi và trả lời, 1.4 danh mục kỹ thuật kể), 2 hình (2.1 style 2026-11-18 + quy trình gắn `anh-mau-style.jpg` và giảm bão hòa 15%), 3 diễn và chuyển động (chuỗi ảnh đổi tư thế, clip AI 10–13), 4 camera và nhịp cắt, 6 checklist, 7 phụ lục (video mẫu, những thứ người dùng đã bỏ, đề xuất chưa duyệt). Quy tắc riêng của người dùng (memory) thắng file này. Chạy checklist mục 6 trước khi đưa dàn ý và kịch bản.
 
-> **Quy tắc người dùng thắng mặc định của skill.** Xem `.claude/memory/history-video-style-prefs.md` (nạp qua CLAUDE.md). Project mẫu đã duyệt: `projects/1858-tieng-sung-dau-tien/project.json` (series "Ngược dòng trăm năm", ghi chú series ở `history/series/`) và `projects/mua-do-thanh-co-1972/`. Mỗi tập **độc lập**: không dùng lại ảnh/asset của tập trước. Tiến độ từng tập ghi ở `<project>/TIEN-DO.md`.
+> **Quy tắc người dùng thắng mặc định của skill.** Xem `.claude/memory/history-video-style-prefs.md` (nạp qua CLAUDE.md). Project mẫu đã duyệt: `projects/nguoc-dong-tram-nam/1858-tieng-sung-dau-tien/project.json` (series "Ngược dòng trăm năm", ghi chú series ở `history/projects/<series>/SERIES.md`) và `projects/tap-le/mua-do-thanh-co-1972/`. Mỗi tập **độc lập**: không dùng lại ảnh/asset của tập trước. Tiến độ từng tập ghi ở `<project>/TIEN-DO.md`.
 
 **Lệnh** (cwd = `<ROOT>\history`; PowerShell 5.1, không `&&`):
 ```
-node src/make.mjs projects/<slug> --characters-only     # B1: ảnh tham chiếu nhân vật
-node src/make.mjs projects/<slug> --images-only         # B2: ảnh toàn bộ cảnh
-node src/make.mjs projects/<slug> --no-animate          # B3: bản xem trước (miễn phí)
-node src/make.mjs projects/<slug>                       # B4: bản có clip AI (tốn tiền)
+node src/make.mjs projects/<series>/<slug> --characters-only     # B1: ảnh tham chiếu nhân vật
+node src/make.mjs projects/<series>/<slug> --images-only         # B2: ảnh toàn bộ cảnh
+node src/make.mjs projects/<series>/<slug> --no-animate          # B3: bản xem trước (miễn phí)
+node src/make.mjs projects/<series>/<slug>                       # B4: bản có clip AI (tốn tiền)
 --redo s004,phung-hung   # tạo lại ảnh cảnh / nhân vật với seed mới
 ```
 Không thấy `node`/`ffmpeg`: `$env:Path = "<ROOT>\tools\node;<ROOT>\tools\ffmpeg\bin;" + $env:Path`.
@@ -30,7 +30,7 @@ Mặc định: 9:16, 3-4 phút. **Số cảnh ≈ số giây / 2,7** (3 phút �
 Logo kênh: `history/assets/brand/logo.png` (PNG nền trong, tròn). Chưa có → hỏi người dùng; không có thì chạy không logo. **Không bao giờ dùng logo/mascot/tên kênh của người khác.**
 
 ### 2. Nghiên cứu — bắt buộc
-WebSearch/WebFetch: Wikipedia vi + en, và tìm đoạn tương ứng trong Đại Việt sử ký toàn thư / Khâm định Việt sử thông giám cương mục / sử Trung Quốc nếu có. Ghi `projects/<slug>/sources.md`: từng chi tiết + nguồn + chỗ các nguồn **lệch nhau** (đây là chất liệu kể chuyện, không phải thứ cần giấu).
+WebSearch/WebFetch: Wikipedia vi + en, và tìm đoạn tương ứng trong Đại Việt sử ký toàn thư / Khâm định Việt sử thông giám cương mục / sử Trung Quốc nếu có. Ghi `projects/<series>/<slug>/sources.md`: từng chi tiết + nguồn + chỗ các nguồn **lệch nhau** (đây là chất liệu kể chuyện, không phải thứ cần giấu).
 
 ### 3. Kịch bản — theo quy-chuan-dao-dien.md mục 1
 - Dựng dàn ý theo mục 1.2, viết hook theo mục 1.1, chọn kỹ thuật kể theo từng nhịp ở mục 1.4 (ghi rõ lấy từ mẫu nào), chạy checklist mục 6 trước khi đưa người dùng.
@@ -43,7 +43,7 @@ WebSearch/WebFetch: Wikipedia vi + en, và tìm đoạn tương ứng trong Đ�
 ### 4. Nhân vật
 Liệt kê nhân vật xuất hiện ≥ 2 cảnh. Mỗi người 1 `look` tiếng Anh cố định, cụ thể: tuổi, dáng, mặt, râu tóc, mũ, áo + màu, đạo cụ đặc trưng. Phân biệt rõ phe bằng trang phục (VD quan nhà Đường: black futou hat with two long flaps, purple robe; hào trưởng Việt: bare-chested, blue headband, tiger-skin cape; dân: brown tunic, conical hat).
 
-### 5. Viết `projects/<slug>/project.json`
+### 5. Viết `projects/<series>/<slug>/project.json`
 ```json
 {
   "title": "Phùng Hưng — vị vua tên Bố Cái",
@@ -57,7 +57,7 @@ Liệt kê nhân vật xuất hiện ≥ 2 cảnh. Mỗi người 1 `look` tiế
   "motion": "alternate",
   "loudnorm": -16,
   "brand": { "logo": "auto", "watermark": null, "logoWidth": 0.18, "logoOpacity": 0.7, "logoBlur": 0.8, "logoMarginX": 0.06 },
-  "music": "projects/<slug>/music/bgm.wav", "musicStart": 0, "musicVolume": 1.0,
+  "music": "projects/<series>/<slug>/music/bgm.wav", "musicStart": 0, "musicVolume": 1.0,
   "characters": {
     "phung-hung": { "name": "Phùng Hưng", "look": "a strong Vietnamese village chief in his 40s, square face, short black beard, blue headband, bare muscular chest, tiger-skin cape, dark brown trousers" }
   },
@@ -75,7 +75,7 @@ Trường mỗi cảnh:
 Ghi đè được ở cấp project: `rate`, `pace`, `subtitleStyle`, `titleStyle`, `transition`, `fadeIn`, `loudnorm` — xem `src/presets.mjs`.
 
 **Âm thanh nền — chọn MỘT trong hai:**
-- **Nhạc (chốt 2026-11-12): LUÔN dùng cùng một bài** `history/assets/music/historical-documentary.mp3` (Pixabay "Historical History Documentary Music" – ViacheslavStarostin, nguồn ở `assets/music/NGUON.txt`) cho mọi video, kể cả tập mới (ngoại lệ của quy tắc "mỗi tập độc lập"). Dựng theo độ dài video: `bash src/build-bgm.sh <giây video> projects/<slug>/music/bgm.wav` (dựng lại mỗi khi độ dài đổi), project.json `"music": "projects/<slug>/music/bgm.wav", "musicStart": 0, "musicVolume": 1.0` (người dùng tăng từ 0.7 ngày 2026-11-15); đo nhạc thấp hơn giọng ~13–14 dB. Không tìm nhạc khác trừ khi người dùng yêu cầu.
+- **Nhạc (chốt 2026-11-12): LUÔN dùng cùng một bài** `history/assets/music/historical-documentary.mp3` (Pixabay "Historical History Documentary Music" – ViacheslavStarostin, nguồn ở `assets/music/NGUON.txt`) cho mọi video, kể cả tập mới (ngoại lệ của quy tắc "mỗi tập độc lập"). Dựng theo độ dài video: `bash src/build-bgm.sh <giây video> projects/<series>/<slug>/music/bgm.wav` (dựng lại mỗi khi độ dài đổi), project.json `"music": "projects/<series>/<slug>/music/bgm.wav", "musicStart": 0, "musicVolume": 1.0` (người dùng tăng từ 0.7 ngày 2026-11-15); đo nhạc thấp hơn giọng ~13–14 dB. Không tìm nhạc khác trừ khi người dùng yêu cầu.
 - **KHÔNG** đổi nhạc theo đoạn (êm/căng), **KHÔNG** tiếng "bùm"/SFX theo cảnh, không chiêng (người dùng đã bỏ hết, 2026-11-12). Soundscape SFX (`src/soundscape.mjs`) chỉ còn cho tập 1858.
 
 Cảnh tĩnh (phong cảnh, bản đồ, làng) có thể thêm `"fx": {drift, ripple, fog, rain, ash, embers, dust, flicker}` (`src/fx.py`, chạy local); cảnh có nhân vật cần chuyển động thì dùng clip AI.
@@ -83,13 +83,13 @@ Cảnh tĩnh (phong cảnh, bản đồ, làng) có thể thêm `"fx": {drift, r
 ### 5b. Giọng đọc (Tuấn Anh, vibi.pro) — chốt 2026-11-12
 Giọng **Tuấn Anh** (ElevenLabs `HG0MlJIknmaXREpTckfK`) với model **`eleven_v3`**, `--stability 0.5`, speed 1 (~1 credit/ký tự → báo số ký tự trước khi chạy). Key `VIBI_API_KEY` trong `history/.env`. KHÔNG làm chậm giọng (atempo), KHÔNG dùng turbo cho tập mới.
 
-**Bản lời đọc riêng có dấu ngắt nhịp** `<project>/tts-ngat-nhip.txt` (1 dòng/cảnh, CÙNG chữ với kịch bản, chỉ đổi dấu; kiểm bằng script so chữ đã chuẩn hoá): bỏ dấu phẩy chẻ đôi cụm ("Đánh, thì" → "Đánh thì"), "…" ngay trước chỗ hé lộ ("uống thuốc độc… tự vẫn", "người giữ thành… không hàng"), dấu chấm để tách câu chốt ("…tìm đến Võ Miếu. Và không trở ra."), "…" giữa câu trích dẫn. Mẫu: `projects/1867-tu-nam-ky-den-thanh-ha-noi/tts-ngat-nhip.txt`.
+**Bản lời đọc riêng có dấu ngắt nhịp** `<project>/tts-ngat-nhip.txt` (1 dòng/cảnh, CÙNG chữ với kịch bản, chỉ đổi dấu; kiểm bằng script so chữ đã chuẩn hoá): bỏ dấu phẩy chẻ đôi cụm ("Đánh, thì" → "Đánh thì"), "…" ngay trước chỗ hé lộ ("uống thuốc độc… tự vẫn", "người giữ thành… không hàng"), dấu chấm để tách câu chốt ("…tìm đến Võ Miếu. Và không trở ra."), "…" giữa câu trích dẫn. Mẫu: `projects/nguoc-dong-tram-nam/1867-tu-nam-ky-den-thanh-ha-noi/tts-ngat-nhip.txt`.
 
 Đọc từng câu, cho faster-whisper nghe lại (kiểm cả CHỮ CUỐI và khoảng lặng ngắn sau nó: s040 tập 1885 điểm 0,91 nhưng chữ "vua" bị nuốt thành "vô"; tên nước ngoài viết đủ âm như người dùng muốn đọc, vd "An-giê-ri", và để người dùng nghe chọn bản), câu điểm thấp thì đọc lại (tối đa 3 lần, giữ bản tốt nhất); điểm thấp do giọng Bắc (tr/ch, r/d/gi) hay tên Pháp thì bỏ qua. Giọng cũ Anh Nghĩa (MiniMax `Vietnamese_Serene_Man`) chỉ dùng khi sửa tập 1858; không dùng "Minh Khang".
 ```
 node src/vibi-tts.mjs <file.txt> <out.mp3> [--voice HG0MlJIknmaXREpTckfK] [--model eleven_turbo_v2_5]
 ```
-Mỗi cảnh → `audio/sNNN.mp3` (`"tts": "manual"` sẽ đọc file này và ước lượng thời điểm từ). Chạy hàng loạt: chép mẫu `projects/1858-tieng-sung-dau-tien/tts-all.mjs`. **Không** gửi tiếng Việt bằng curl từ Git Bash/PowerShell (mất dấu) — luôn dùng script Node đọc file UTF-8.
+Mỗi cảnh → `audio/sNNN.mp3` (`"tts": "manual"` sẽ đọc file này và ước lượng thời điểm từ). Chạy hàng loạt: chép mẫu `projects/nguoc-dong-tram-nam/1858-tieng-sung-dau-tien/tts-all.mjs`. **Không** gửi tiếng Việt bằng curl từ Git Bash/PowerShell (mất dấu) — luôn dùng script Node đọc file UTF-8.
 
 **Hình:** theo quy-chuan-dao-dien.md mục 2 (style, bố cục, cỡ cảnh, ghép câu với hình, chữ, thủ pháp vẽ, khung prompt).
 
@@ -99,7 +99,7 @@ Trình bày bảng: số cảnh · lời đọc · title · nhân vật, cộng 
 ### 7. Ảnh
 1. `--characters-only` → Read từng `characters/<key>.jpg`. Người dùng duyệt (đây là "gương mặt" cả series — lưu lại dùng cho tập sau bằng cách chép file sang project mới). Sửa `look` hoặc `--redo <key>`.
 2. `--images-only` (chạy nền nếu > 20 cảnh) → Read `sheets/sheet-XX.jpg`. Ảnh xấu (sai thời đại, có chữ, sai bản đồ) phải thay trước khi render. Soi: nhân vật lệch so với tham chiếu, sai thời đại, chữ lạ trong ảnh, dị dạng, 2 cảnh liền nhau giống nhau. Sửa prompt hoặc `--redo`. Tối đa 2 vòng.
-- **Google Flow qua Playwright MCP** (miễn phí, Nano Banana 2.1; MCP `playwright` chế độ `--extension`, dùng Chrome thật đã đăng nhập của người dùng): đặt `"imageProvider": "manual"`. **Mỗi chủ đề = 1 dự án Flow mới, tên trùng `title` của project.json**; mọi ảnh nhân vật + cảnh của chủ đề nằm trong dự án đó. Video đăng Facebook → **luôn 9:16**. Cài đặt tác nhân Flow lưu **theo từng dự án**: với dự án mới, mở nút Cài đặt (tune) cạnh ô prompt → ảnh 9:16, **x1**, 🍌 Nano Banana 2.1, video 9:16 → Lưu. Cuối mỗi prompt thêm "Generate exactly 1 image, vertical 9:16.". Trong Cài đặt cũng đặt "Xác nhận trước khi tạo" = "Không bao giờ" khi chạy hàng loạt; đợi một chút sau khi Lưu rồi mới gửi prompt đầu. Script mẫu chạy lô: `projects/1858-tieng-sung-dau-tien/flow-gen.mjs` (+ `flow-collect.ps1`, `sheet.sh`). Mỗi prompt ~45s → tải bản "1K Kích thước gốc" (768x1376) → file vào `Downloads` → chép thành `characters/<key>.jpg` / `images/sNNN.jpg`. Không dùng công cụ giải captcha/lách chặn bot; gặp captcha thì dừng, báo người dùng tự giải. Nhắc người dùng: không thao tác trong tab Flow, không đóng tab, không bấm Cancel trên thanh "đang gỡ lỗi".
+- **Google Flow qua Playwright MCP** (miễn phí, Nano Banana 2.1; MCP `playwright` chế độ `--extension`, dùng Chrome thật đã đăng nhập của người dùng): đặt `"imageProvider": "manual"`. **Mỗi chủ đề = 1 dự án Flow mới, tên trùng `title` của project.json**; mọi ảnh nhân vật + cảnh của chủ đề nằm trong dự án đó. Video đăng Facebook → **luôn 9:16**. Cài đặt tác nhân Flow lưu **theo từng dự án**: với dự án mới, mở nút Cài đặt (tune) cạnh ô prompt → ảnh 9:16, **x1**, 🍌 Nano Banana 2.1, video 9:16 → Lưu. Cuối mỗi prompt thêm "Generate exactly 1 image, vertical 9:16.". Trong Cài đặt cũng đặt "Xác nhận trước khi tạo" = "Không bao giờ" khi chạy hàng loạt; đợi một chút sau khi Lưu rồi mới gửi prompt đầu. Script mẫu chạy lô: `projects/nguoc-dong-tram-nam/1858-tieng-sung-dau-tien/flow-gen.mjs` (+ `flow-collect.ps1`, `sheet.sh`). Mỗi prompt ~45s → tải bản "1K Kích thước gốc" (768x1376) → file vào `Downloads` → chép thành `characters/<key>.jpg` / `images/sNNN.jpg`. Không dùng công cụ giải captcha/lách chặn bot; gặp captcha thì dừng, báo người dùng tự giải. Nhắc người dùng: không thao tác trong tab Flow, không đóng tab, không bấm Cancel trên thanh "đang gỡ lỗi".
 - `IMAGE_PROVIDER=manual`: hướng dẫn người dùng tạo ảnh theo `characters/prompts.txt` và `images/prompts.txt` (Gemini/ChatGPT web, đính kèm ảnh nhân vật khi tạo cảnh), lưu đúng tên rồi chạy lại.
 - Ảnh tham chiếu chỉ dùng được với `fal` (model `<FAL_IMAGE_MODEL>/edit`) và `gemini`. Lần đầu chạy fal edit: theo dõi log; nếu lỗi schema thì đọc `https://fal.ai/models/fal-ai/nano-banana/edit/llms.txt` và sửa `src/images.mjs`. Nếu ảnh ra sai tỉ lệ 9:16, báo người dùng.
 
@@ -111,13 +111,13 @@ Trình bày bảng: số cảnh · lời đọc · title · nhân vật, cộng 
 - **Soát bản render (bắt buộc, sau MỌI lần render, trước khi báo người dùng):** (1) độ dài hình = tiếng = timeline; (2) KHÔNG khoảng hở tiếng trên TOÀN file (`ffprobe -select_streams a:0 -show_entries packet=pts_time`, bước > 0,05 s là lỗi); (3) logo có ở TỪNG khung quanh mọi điểm vào/ra cảnh Veo (cắt vùng logo, xếp 10 khung/điểm cắt, xem bằng mắt; không tin thuật toán dò mờ); (4) khung giữa các cảnh Veo đúng cảnh, đúng thứ tự, chữ lớn đúng chỗ; (5) dung lượng file hợp lý (tụt mạnh = hình đứng); (6) -16 LUFS; (7) Whisper nghe vài đoạn có giọng. Lấy mẫu vài điểm là KHÔNG đủ (lỗi mất tiếng 1885 lọt qua vì chỉ nghe 3 đoạn).
 - Prompt `video` (quy tắc cũ, vẫn áp dụng): chuyển động nhỏ, cục bộ, 1 câu, bắt đầu bằng "Animate this exact illustration…": nước gợn, khói, nến lay, vải/lá đung đưa, nhân vật chớp mắt/thở/run/siết tay. Máy quay đứng yên hoặc đẩy cực chậm, không cắt trong clip, giữ nguyên nét 2D và gương mặt. **Không** hành động lớn (chèo, quay người, đi bộ) hay máy quay mạnh. Chỉ dùng ~2-4s mỗi clip, cắt thẳng; tiếng Veo chỉ giữ ambience (không thoại/nhạc). Luôn xác nhận chi phí với người dùng trước.
 - Thay fal bằng Google Flow (tự tay): `"animate": "flow"`, lưu `videos/<id>.mp4` cho các cảnh có `video`.
-- **Cảnh bản đồ / đường hành quân (miễn phí, người dùng THÍCH, 2026-11-11):** dùng `"layers": "layers/sNNN.json"` (src/layers.py). Nền = ảnh bản đồ cũ (`"cover": true`), cộng lớp `path` = đường đỏ gạch (màu `[45,45,185]` BGR, width 0.008, dash 0.016, chấm đầu) **vẽ dần** từ điểm xuất phát tới đích (`draw` ≈ [0.25, dur−0.5]), máy quay `push` ~0.06 + `pan` nhẹ theo hướng đường đi (vd. `[0, 0.05]` = lia lên). Mẫu: `history/projects/1858-tieng-sung-dau-tien/layers/s012.json`. Lấy toạ độ điểm: kẻ lưới lên ảnh (`ffmpeg -vf drawgrid=w=iw/10:h=ih/20`), đọc toạ độ 0..1 dọc theo con đường/sông trong ảnh, rồi xuất vài khung hình kiểm tra trước khi render cả video. Hợp cho: đường tiến quân, hải trình đoàn tàu, ranh giới đất bị chiếm lan ra. Mỗi tập nên có ít nhất 1–2 cảnh như vậy khi kịch bản nói về di chuyển/khoảng cách. **Áp dụng thêm (người dùng yêu cầu 2026-11-11):** (1) biểu tượng chạy ở đầu nét: tàu nhỏ cho đường biển, cờ trơn cho đường bộ (sticker gen trên Flow nền xanh `#00FF00`, không chữ/ký hiệu); (2) điểm đích nhấp nháy (vòng tròn lan ra) khi đường vẽ tới nơi; (3) nhiều đường cùng lúc có đầu mũi tên, đỏ gạch = quân xâm lược, xanh chàm = quân ta. `layers.py` CHƯA có 3 tuỳ chọn này (`icon`, `target`, `head: "arrow"`): viết thêm ở lần đầu cần, xuất khung hình cho người dùng duyệt.
+- **Cảnh bản đồ / đường hành quân (miễn phí, người dùng THÍCH, 2026-11-11):** dùng `"layers": "layers/sNNN.json"` (src/layers.py). Nền = ảnh bản đồ cũ (`"cover": true`), cộng lớp `path` = đường đỏ gạch (màu `[45,45,185]` BGR, width 0.008, dash 0.016, chấm đầu) **vẽ dần** từ điểm xuất phát tới đích (`draw` ≈ [0.25, dur−0.5]), máy quay `push` ~0.06 + `pan` nhẹ theo hướng đường đi (vd. `[0, 0.05]` = lia lên). Mẫu: `history/projects/nguoc-dong-tram-nam/1858-tieng-sung-dau-tien/layers/s012.json`. Lấy toạ độ điểm: kẻ lưới lên ảnh (`ffmpeg -vf drawgrid=w=iw/10:h=ih/20`), đọc toạ độ 0..1 dọc theo con đường/sông trong ảnh, rồi xuất vài khung hình kiểm tra trước khi render cả video. Hợp cho: đường tiến quân, hải trình đoàn tàu, ranh giới đất bị chiếm lan ra. Mỗi tập nên có ít nhất 1–2 cảnh như vậy khi kịch bản nói về di chuyển/khoảng cách. **Áp dụng thêm (người dùng yêu cầu 2026-11-11):** (1) biểu tượng chạy ở đầu nét: tàu nhỏ cho đường biển, cờ trơn cho đường bộ (sticker gen trên Flow nền xanh `#00FF00`, không chữ/ký hiệu); (2) điểm đích nhấp nháy (vòng tròn lan ra) khi đường vẽ tới nơi; (3) nhiều đường cùng lúc có đầu mũi tên, đỏ gạch = quân xâm lược, xanh chàm = quân ta. `layers.py` CHƯA có 3 tuỳ chọn này (`icon`, `target`, `head: "arrow"`): viết thêm ở lần đầu cần, xuất khung hình cho người dùng duyệt.
 
 ### 9. Kiểm tra & bàn giao
 - Khung hình: `ffmpeg -v error -y -i final.mp4 -vf "fps=1/6,scale=270:-1,tile=6x3" -frames:v 1 check.jpg` (cwd = thư mục dự án) → Read. Soi title tràn, logo che chi tiết, ảnh sai.
 - Loudness: `ffmpeg -i final.mp4 -af ebur128 -f null -` → I ≈ −16 LUFS (−14 bị chê "giọng hơi to").
 - Ảnh bìa: 1080x1920, tiêu đề ngắn chữ lớn ở khoảng giữa-trên (an toàn khi cắt 4:5/1:1, tránh 20% dưới), **không logo**; đưa ~3 phương án vào `thumbnail/`.
-- Viết `caption.txt` theo mẫu đã duyệt `projects/mua-do-thanh-co-1972/caption.txt`: 🔥 TIÊU ĐỀ 🔥 → vài câu thơ/lời của nhân chứng thật (ghi tác giả) → "Chắc hẳn trong chúng ta không ai quên được…" + đoạn ngắn trang trọng → 1 dòng tri ân 🕯️ → "Cùng Vy tìm hiểu về … để hiểu rõ hơn về lịch sử dân tộc mình nhé!" → 5 hashtag (#VyKeChuyenSu…). **Không** câu hỏi khán giả, **không** dòng credit. Ngắn. Nhắc người dùng bật nhãn "Thông tin AI" khi đăng Facebook (họ tự đăng qua Business Suite, tải ảnh bìa làm thumbnail).
+- Viết `caption.txt` theo mẫu đã duyệt `projects/tap-le/mua-do-thanh-co-1972/caption.txt`: 🔥 TIÊU ĐỀ 🔥 → vài câu thơ/lời của nhân chứng thật (ghi tác giả) → "Chắc hẳn trong chúng ta không ai quên được…" + đoạn ngắn trang trọng → 1 dòng tri ân 🕯️ → "Cùng Vy tìm hiểu về … để hiểu rõ hơn về lịch sử dân tộc mình nhé!" → 5 hashtag (#VyKeChuyenSu…). **Không** câu hỏi khán giả, **không** dòng credit. Ngắn. Nhắc người dùng bật nhãn "Thông tin AI" khi đăng Facebook (họ tự đăng qua Business Suite, tải ảnh bìa làm thumbnail).
 - Báo: đường dẫn `final.mp4`, thời lượng, số cảnh, chi phí đã dùng, cảnh còn chưa ưng, nhắc soát `sources.md`.
 
 ## Ghi chú

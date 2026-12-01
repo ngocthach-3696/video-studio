@@ -1,13 +1,13 @@
 #!/usr/bin/env node
-// Build a history video from projects/<slug>/project.json.
+// Build a history video from projects/<series>/<slug>/project.json.
 //
 // Usage:
-//   node src/make.mjs projects/<slug>                 # full run (cached steps are skipped)
-//   node src/make.mjs projects/<slug> --images-only   # stop after images + contact sheet (review step)
-//   node src/make.mjs projects/<slug> --redo s003,s007  # regenerate those images with a new seed
-//   node src/make.mjs projects/<slug> --no-subs       # no burned-in subtitles
-//   node src/make.mjs projects/<slug> --no-animate    # skip paid image-to-video, use Ken Burns
-//   node src/make.mjs projects/<slug> --characters-only  # only character reference images (review step)
+//   node src/make.mjs projects/<series>/<slug>                 # full run (cached steps are skipped)
+//   node src/make.mjs projects/<series>/<slug> --images-only   # stop after images + contact sheet (review step)
+//   node src/make.mjs projects/<series>/<slug> --redo s003,s007  # regenerate those images with a new seed
+//   node src/make.mjs projects/<series>/<slug> --no-subs       # no burned-in subtitles
+//   node src/make.mjs projects/<series>/<slug> --no-animate    # skip paid image-to-video, use Ken Burns
+//   node src/make.mjs projects/<series>/<slug> --characters-only  # only character reference images (review step)
 //   (--redo also takes character keys: --redo phung-hung,s004)
 import fs from "node:fs";
 import path from "node:path";
@@ -37,7 +37,7 @@ function parseArgs(argv) {
     else if (!a.startsWith("--")) opts.dir = path.resolve(a);
   }
   if (!opts.dir) {
-    console.error("Usage: node src/make.mjs projects/<slug> [--images-only] [--redo s003,s007] [--no-subs]");
+    console.error("Usage: node src/make.mjs projects/<series>/<slug> [--images-only] [--redo s003,s007] [--no-subs]");
     process.exit(1);
   }
   return opts;

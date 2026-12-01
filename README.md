@@ -10,7 +10,7 @@ Hệ thống tạo video ngắn 9:16 chạy local, gộp từ 3 repo của Cuong
 | `history/` (preset `cartoon-flat`) | (tự xây) | FFmpeg | Hoạt hình 2D phẳng kể chính sử, cắt nhanh, nhân vật cố định, tiêu đề cảnh, logo | `/cartoon-history-video <chủ đề>` |
 
 ### history/
-- `node src/make.mjs projects/<slug>` — đọc `projects/<slug>/project.json` → `final.mp4`. `--images-only` để duyệt ảnh trước, `--redo s003` để tạo lại 1 ảnh.
+- `node src/make.mjs projects/<series>/<slug>` — đọc `projects/<series>/<slug>/project.json` → `final.mp4`. `--images-only` để duyệt ảnh trước, `--redo s003` để tạo lại 1 ảnh.
 - Nguồn ảnh trong `history/.env` (`IMAGE_PROVIDER`): `fal` (mặc định, cần `FAL_KEY`), `pollinations` (miễn phí, chỉ đủ thử — ~1 ảnh/phút, bám prompt kém), `openai`, `gemini` (cần key), `manual` (tự tạo theo `images/prompts.txt`).
 - Mức 3 — ảnh → clip video AI: `ANIMATE=fal` (Kling 2.6 Pro qua fal.ai, ~$0.35/cảnh). `--no-animate` để xem trước miễn phí bằng hiệu ứng zoom/pan.
 - Nhạc nền: bỏ file nhạc miễn phí bản quyền vào `history/assets/music/`.

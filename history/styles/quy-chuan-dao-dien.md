@@ -309,7 +309,7 @@ Mouth closed the whole time. The sky contains ONLY <smoke / clouds>; no fire sha
 Lỗi hay gặp: thêm vật trên trời (rồng lửa, vệt gió), mở miệng, quay cả người khi chỉ bảo quay đầu; Omni đôi khi làm ngược hướng (kim đồng hồ quay xuôi), đổi cảm xúc (nước mắt vui thành mặt buồn), cho người phụ đi ra khỏi khung. Camera trong clip luôn đứng yên; đẩy/kéo/lia do engine làm ở ảnh tĩnh.
 
 ### 3.4 Bản đồ động (miễn phí, người dùng thích)
-`"layers"` + `path` (`src/layers.py`, mẫu `projects/1858-tieng-sung-dau-tien/layers/s012.json`): đường đỏ gạch vẽ dần, camera lia theo. Dùng cho đường tiến quân, hải trình, khoảng cách. Chưa làm: biểu tượng chạy ở đầu nét, điểm đích nhấp nháy, nhiều đường có mũi tên (đỏ gạch = quân xâm lược, xanh chàm = quân ta). Không dùng nhân vật cắt dán hay đồ vật cắt dán bay.
+`"layers"` + `path` (`src/layers.py`, mẫu `projects/nguoc-dong-tram-nam/1858-tieng-sung-dau-tien/layers/s012.json`): đường đỏ gạch vẽ dần, camera lia theo. Dùng cho đường tiến quân, hải trình, khoảng cách. Chưa làm: biểu tượng chạy ở đầu nét, điểm đích nhấp nháy, nhiều đường có mũi tên (đỏ gạch = quân xâm lược, xanh chàm = quân ta). Không dùng nhân vật cắt dán hay đồ vật cắt dán bay.
 
 ---
 
