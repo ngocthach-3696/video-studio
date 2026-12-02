@@ -18,7 +18,9 @@ tools/models/
 *.mov
 *.wav
 history/projects/*/*/clips/
+history/projects/*/*/*/clips/
 history/projects/*/*/old/
+history/projects/*/*/*/old/
 explainer/out/
 news/output/
 

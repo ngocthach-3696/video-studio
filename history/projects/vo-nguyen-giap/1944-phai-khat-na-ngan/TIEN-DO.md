@@ -1,0 +1,35 @@
+# Tiến độ – Series Võ Nguyên Giáp, Tập 1: Phai Khắt, Nà Ngần (12/1944)
+
+- [x] 2026-12-01 Người dùng chốt series 4 tập (1944 Phai Khắt – Nà Ngần, 1950 Biên giới, 1954 Điện Biên Phủ, 1975), làm tập 1 trước. Slug tạm: 1944-tran-dau-tien.
+- [x] sources.md bản 1 (VTC, SGGP, Tuổi Trẻ, Wikipedia en, VnExpress, VietnamNet, Báo Lào Cai, Tiền Phong).
+- [x] kich-ban.md: dàn ý + hook bản nháp 1. Chờ người dùng duyệt.
+- Chưa chọn: nhạc nền, tên tập, dùng lại nhân vật Giáp/Bác của tập 1945 hay không, cách vẽ bà Quang Thái.
+- [x] 2026-12-01 Người dùng: "sau khi xong kịch bản thì làm tiếp gen ảnh và giọng nói luôn". Kiểm nguồn bằng hồi ký "Từ nhân dân mà ra" (sources.md mục 9). kich-ban.md bản nháp 1: 104 câu (câu 104 = câu chào tạm "Chuyện ấy, mình để dành cho tập sau nhé.", 3 phương án). tts-ngat-nhip.txt 104 dòng, 7.245 ký tự (vibi trước khi chạy 24.274).
+- [~] 2026-12-01 Đọc giọng: bash tts-v3.sh (audio-v3/, log.txt) → xong thì chép audio-v3/s???.mp3 sang audio/.
+- [x] Flow project: https://flow.google.com/project/961a9476-085b-4ccd-b040-07dc60bf4188 ("1944 – Trận đầu"; 9:16, x1, Nano Banana 2.1). Script .playwright-mcp/batch-1944.js; server ảnh tham chiếu ở cổng 8766 (8765 đang bị server cũ chiếm): python -m http.server 8766 trong scratchpad/up.
+- [~] Nhân vật: vo-nguyen-giap + bac-1945 = bản sao tập 1945. Mới: giap-1940, thu-son, em-hong, don-truong, lao-toan xong (sheets/nv-1.jpg, đạt). Còn quang-thai, truong-chinh. Dừng vì tab Flow bị ẩn (cửa sổ Chrome thu nhỏ?).
+- [x] 2026-12-02 Người dùng chọn tên tập B: "PHAI KHẮT / NÀ NGẦN" (bìa: dòng 1 kem, dòng 2 vàng). Đã sửa title trong build-project.mjs, project.json, kich-ban.md. Thư mục đổi 1944-tran-dau-tien → 1944-phai-khat-na-ngan. Flow project chưa đổi tên.
+- [x] 2026-12-02 Thư mục đổi thành 1944-phai-khat-na-ngan. Nhân vật giap-1940 vẽ lại (người dùng: "áo thời dân mình cho gần gũi", chọn A): áo cánh trắng ngắn cài khuy giữa, cổ đứng nhỏ, quần dài nâu sẫm, đầu trần, giày vải đen, cặp da + sách. Bản loại: characters/_loai/giap-1940-vest.jpg, giap-1940-aodai.jpg. Ảnh tham chiếu Flow: ref-giap-1940-aocanh.jpg. Prompt cảnh Hồi 1 đã sửa theo.
+- Lưu ý: batch-1944.js có lần tải NHẦM ảnh cũ (ô "mới" nó nhận ra không phải ảnh vừa tạo) → luôn xem ảnh sau khi gom. Trên Flow có vài ảnh lạ từ lượt bị ngắt (lớp học vest kem, đạn, lính mũ cối): không dùng.
+- 2026-12-02 01:15 Lô 1 xong: s003–s014 (sheets/lo-01.jpg, đúng thứ tự). s014 biển trường trống cần chèn chữ. Người dùng dặn: chạy hết ảnh rồi TẮT MÁY; nếu Flow dừng giữa chừng thì tắt, mai làm tiếp. Mỗi lô 12, nghỉ ~10 phút. Soát lô: bash sheet.sh lo-NN.jpg <ids>.
+- 01:44 Lô 2 xong: s015–s026 (sheets/lo-02.jpg).
+- 02:12 Lô 3 xong: s027–s038 (sheets/lo-03.jpg). Ghi chú duyệt: s035 lịch có chữ tiếng Anh nhỏ (Sun Mon…); s037 biển gỗ trống cần chữ; s027 bản đồ Flow tự vẽ (để người dùng quyết).
+- 02:40 Lô 4 xong: s039–s050 (sheets/lo-04.jpg). Ghi chú: s043 một người mặc áo xanh ô liu như quân phục (trái luật áo nông dân) → đề xuất vẽ lại.
+- 03:07 Lô 5 xong: s051–s062 (sheets/lo-05.jpg).
+- 03:19 Lô 6: s063 xong; s064 Flow báo "Không thành công – hoạt động bất thường" (chặn bot, sau 61 ảnh trong ~2,5 giờ, dù nghỉ 10 phút giữa các lô). Theo dặn của người dùng: DỪNG, tắt máy, mai làm tiếp.
+- TIẾP THEO (2026-12-02 sáng): còn 41 ảnh s064–s104. Bật lại: (1) python -m http.server 8766 --bind 127.0.0.1 trong scratchpad cũ .../5c4da413-.../scratchpad/up (nếu mất thư mục: chép characters/*.jpg thành ref-<key>.jpg, ref-giap-1940-aocanh.jpg, ref-style-2.jpg = history/styles/style-2026-11-18/anh-mau-style-khong-hoa.jpg); (2) mở Flow project, để cửa sổ Chrome hiện; (3) bash lot.sh next 12 → chạy .playwright-mcp/batch-1944.js → bash lot.sh collect <ids> → bash sheet.sh lo-NN.jpg <ids> và XEM bảng. Lô nhỏ hơn (8–10) + nghỉ lâu hơn (20–30 phút) để tránh bị chặn lại.
+- Chưa làm: đổi tên Flow project thành "1944 – Phai Khắt, Nà Ngần"; duyệt s027/s035/s043; chèn chữ biển trống s014, s037.
+- 2026-12-02 17:39 Lô 7 xong: s064–s073 (sheets/lo-07.jpg, đạt). quang-thai + truong-chinh đã có từ 00:11 (ghi chú "còn thiếu" ở trên là cũ). Lô 10 ảnh, nghỉ 25 phút.
+- 18:16 Lô 8: s074–s081 xong (sheets/lo-08.jpg, đạt). s078 cột mốc gỗ trống → chèn chữ "NÀ NGẦN". Dừng ở s082 vì tab Flow bị ẩn (cửa sổ Chrome thu nhỏ/che). Còn s082–s104 (23 ảnh).
+- 18:39 Lô 9 xong: s082–s091 (sheets/lo-09.jpg). Cửa sổ Flow bị che → dùng PowerShell SetForegroundWindow đưa lên trước là chạy lại được. Ghi chú duyệt: s085 lính đồn mặc áo sẫm như dân (đáng ra kaki + đai đỏ); s087 mũ rơi trông như mũ kê-pi xanh hiện đại.
+- 19:05 Lô 10 xong: s092–s104 (sheets/lo-10.jpg). ĐỦ 104/104 ẢNH. Không bị Flow chặn (lô 10–13 ảnh, nghỉ 0–25 phút).
+  Ghi chú duyệt: s100 con dấu củ khoai in ký tự giống chữ Hán (nên xóa/vẽ lại); s101 tấm biển gỗ trống phía trên cần chèn chữ; nhiều ảnh mới có dấu "AI" nhỏ góc dưới phải (logo che được?).
+- Chèn chữ biển trống: s014, s037, s078 ("NÀ NGẦN"), s101.
+- Chờ người dùng quyết: s027, s035, s043, s085, s087, s100.
+- 2026-12-02 Người dùng: "ko cần" → GIỮ NGUYÊN s027, s035, s043, s085, s087, s100 (không vẽ lại).
+- 2026-12-02 19:15 Chèn chữ (chu.sh, Alegreya SC vàng): s014 "TRƯỜNG TƯ THỤC / THĂNG LONG", s037 + s101 "ĐỘI VIỆT NAM TUYÊN TRUYỀN / GIẢI PHÓNG QUÂN", s078 "NÀ NGẦN". Gốc ở images/_goc-chua-chu. bgm 467,9 s (video 458,9 + 9), nhạc mặc định. Render bản 1 ảnh tĩnh (chưa có clip Omni), câu chào tạm A.
+- 2026-12-02 19:50 Clip Omni (Omni 1.2 Flash, 168 tín dụng): s001 (2 clip nối), s003, s004, s006, s009, s011, s015, s020 (2 clip nối), s021, s067, s086, s092 → videos/v2/. Người dùng: "tập trung vào đoạn đầu", "làm hết video luôn, tôi ko review lại đâu". Hook chớp trước cảnh đánh: s007 = s067 + s086 (shots), s008 = s092; ảnh gốc s007/s008 ở images/_thay/. Chèn thêm chữ s048 "PHAI KHẮT" (bị sót). Flow đã trả về chế độ Hình ảnh, nhường cho phiên tập 1950. Đang render final.mp4.
+- 19:57 final.mp4 xong: 458,9 s, 185 MB, 14 clip Omni. Đã soát: hình = tiếng (458,90/458,84), không hở tiếng, -16,1 LUFS, logo đủ ở mọi điểm cắt clip, hook đúng thứ tự (s007 = s067 → s086, s008 = s092), cuối video nhạc còn rồi tắt dần. Clip chạy tốc độ gốc nên cắt sớm (J-cut): s067 -1,5 s, s004 -0,37 s, s092 -0,3 s.
+- Còn: ảnh bìa, caption, chọn câu chào (đang dùng A), dọn file tạm (clips/, video.mp4, *.wav) khi người dùng duyệt.
+- 21:47 Bìa xong: thumbnail/BIA-CHON.png (nền s001, PHAI KHẮT / NÀ NGẦN, phụ đề series cố định). Còn: caption, câu chào, dọn file tạm.
+- 21:48 Caption chốt (câu 1) → caption.txt. Còn: câu chào, dọn file tạm.

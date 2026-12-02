@@ -1,0 +1,29 @@
+{
+ "vo-nguyen-giap": {
+  "provider": "manual"
+ },
+ "giap-1940": {
+  "provider": "manual"
+ },
+ "bac-1945": {
+  "provider": "manual"
+ },
+ "thu-son": {
+  "provider": "manual"
+ },
+ "em-hong": {
+  "provider": "manual"
+ },
+ "don-truong": {
+  "provider": "manual"
+ },
+ "lao-toan": {
+  "provider": "manual"
+ },
+ "quang-thai": {
+  "provider": "manual"
+ },
+ "truong-chinh": {
+  "provider": "manual"
+ }
+}
