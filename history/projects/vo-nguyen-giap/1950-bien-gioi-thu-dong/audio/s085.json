@@ -1,0 +1,46 @@
+{
+ "key": "a6fde9230d00",
+ "duration": 2.50775,
+ "words": [
+  {
+   "start": 0.154,
+   "end": 0.429,
+   "text": "Nhưng"
+  },
+  {
+   "start": 0.429,
+   "end": 0.704,
+   "text": "chính"
+  },
+  {
+   "start": 0.704,
+   "end": 0.9,
+   "text": "lúc"
+  },
+  {
+   "start": 0.9,
+   "end": 1.13,
+   "text": "ấy,"
+  },
+  {
+   "start": 1.253,
+   "end": 1.489,
+   "text": "quân"
+  },
+  {
+   "start": 1.489,
+   "end": 1.646,
+   "text": "ta"
+  },
+  {
+   "start": 1.646,
+   "end": 1.882,
+   "text": "suýt"
+  },
+  {
+   "start": 1.882,
+   "end": 2.188,
+   "text": "hụt."
+  }
+ ]
+}

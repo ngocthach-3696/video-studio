@@ -1,0 +1,20 @@
+{
+ "giap-1950": {
+  "provider": "manual"
+ },
+ "bac-1950": {
+  "provider": "manual"
+ },
+ "la-van-cau": {
+  "provider": "manual"
+ },
+ "lepage": {
+  "provider": "manual"
+ },
+ "charton": {
+  "provider": "manual"
+ },
+ "carpentier": {
+  "provider": "manual"
+ }
+}

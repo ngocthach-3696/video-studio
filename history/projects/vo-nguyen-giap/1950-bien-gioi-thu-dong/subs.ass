@@ -1,0 +1,38 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans Condensed,82,&H00FFFFFF,&H000000FF,&H00000000,&H78000000,-1,0,0,0,100,100,0,0,1,6,3,2,110,110,420,1
+Style: Title,Noto Sans Condensed,120,&H00C8E6F5,&H000000FF,&H0014243A,&H64000000,-1,0,0,0,100,100,0,0,1,7,4,8,60,60,190,1
+Style: Watermark,Noto Sans Condensed,37,&H50E0E0E0,&H000000FF,&H70000000,&H00000000,-1,-1,0,0,100,100,0,0,1,2,0,6,0,162,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:03.57,Title,,0,0,0,,{\fad(120,0)\fs92}ĐÁNH ĐÔNG KHÊ,\NCAO BẰNG BỎ CHẠY
+Dialogue: 1,0:00:06.33,0:00:10.30,Title,,0,0,0,,{\fad(120,0)}ĐÔNG KHÊ
+Dialogue: 1,0:00:10.30,0:00:14.33,Title,,0,0,0,,{\fad(120,0)\fs92}CAO BẰNG\NBỎ NGỎ
+Dialogue: 1,0:00:17.73,0:00:21.73,Title,,0,0,0,,{\fad(120,0)}8.300\NQUÂN PHÁP
+Dialogue: 1,0:00:26.93,0:00:30.27,Title,,0,0,0,,{\fad(120,0)}4 NGÓN TAY
+Dialogue: 1,0:00:33.03,0:00:35.97,Title,,0,0,0,,{\fad(120,0)\fs92}VÌ SAO\NĐÔNG KHÊ?
+Dialogue: 1,0:00:41.70,0:00:45.83,Title,,0,0,0,,{\fad(120,0)}ĐƯỜNG SỐ 4
+Dialogue: 1,0:00:59.63,0:01:03.60,Title,,0,0,0,,{\fad(120,0)}THÁNG 5 · 1950
+Dialogue: 1,0:01:15.57,0:01:19.93,Title,,0,0,0,,{\fad(120,0)}5 · 8 · 1950
+Dialogue: 1,0:02:11.23,0:02:14.63,Title,,0,0,0,,{\fad(120,0)}15 · 8
+Dialogue: 1,0:02:14.63,0:02:18.50,Title,,0,0,0,,{\fad(120,0)}CÁI CHỐT
+Dialogue: 1,0:02:36.83,0:02:41.20,Title,,0,0,0,,{\fad(120,0)}BÁC RA TRẬN
+Dialogue: 1,0:03:15.70,0:03:19.73,Title,,0,0,0,,{\fad(120,0)}16 · 9 · 1950
+Dialogue: 1,0:03:19.73,0:03:24.67,Title,,0,0,0,,{\fad(120,0)}9 ĐÁNH 1
+Dialogue: 1,0:03:58.60,0:04:03.90,Title,,0,0,0,,{\fad(120,0)}LA VĂN CẦU
+Dialogue: 1,0:04:33.07,0:04:39.57,Title,,0,0,0,,{\fad(120,0)}18 · 9
+Dialogue: 1,0:05:03.83,0:05:08.13,Title,,0,0,0,,{\fad(120,0)}HÀ NỘI
+Dialogue: 1,0:05:29.23,0:05:35.20,Title,,0,0,0,,{\fad(120,0)}ĐẦU THÁNG 10
+Dialogue: 1,0:06:03.20,0:06:07.00,Title,,0,0,0,,{\fad(120,0)}CỐC XÁ
+Dialogue: 1,0:06:15.87,0:06:19.60,Title,,0,0,0,,{\fad(120,0)}7 · 10
+Dialogue: 1,0:06:30.77,0:06:35.23,Title,,0,0,0,,{\fad(120,0)}750 KM
+Dialogue: 1,0:06:56.97,0:07:05.80,Title,,0,0,0,,{\fad(120,0)}2026
+Dialogue: 1,0:07:05.80,0:07:15.13,Title,,0,0,0,,{\fad(120,0)}1954

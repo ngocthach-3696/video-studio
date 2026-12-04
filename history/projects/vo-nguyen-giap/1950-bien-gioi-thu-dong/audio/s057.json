@@ -1,0 +1,46 @@
+{
+ "key": "314eae54e7ce",
+ "duration": 3.004063,
+ "words": [
+  {
+   "start": 0.177,
+   "end": 0.416,
+   "text": "Ông"
+  },
+  {
+   "start": 0.416,
+   "end": 0.757,
+   "text": "viết,"
+  },
+  {
+   "start": 0.941,
+   "end": 1.18,
+   "text": "rất"
+  },
+  {
+   "start": 1.18,
+   "end": 1.521,
+   "text": "ngắn:"
+  },
+  {
+   "start": 1.704,
+   "end": 1.991,
+   "text": "\"Tôi"
+  },
+  {
+   "start": 1.991,
+   "end": 2.229,
+   "text": "bắt"
+  },
+  {
+   "start": 2.229,
+   "end": 2.468,
+   "text": "đầu"
+  },
+  {
+   "start": 2.468,
+   "end": 2.754,
+   "text": "lo.\""
+  }
+ ]
+}
