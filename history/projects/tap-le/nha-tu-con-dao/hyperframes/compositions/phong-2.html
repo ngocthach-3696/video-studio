@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="UTF-8" /></head><body>
+<template>
+<style>
+@font-face{font-family:"AlegreyaSC";src:url("assets/fonts/AlegreyaSC-Bold.ttf");font-weight:700}
+@font-face{font-family:"NotoB";src:url("assets/fonts/NotoSans-Bold.ttf");font-weight:700}
+#root{position:absolute;inset:0;overflow:hidden;background:#F3E6C8}
+#root svg{position:absolute;left:0;top:0;width:100%;height:100%}
+#root .w{text-transform:uppercase;font-family:"AlegreyaSC";font-weight:700;text-anchor:middle}
+#root .n{font-family:"NotoB";font-weight:700;text-anchor:middle}
+#root .o{stroke:#141414;stroke-width:8;stroke-linejoin:round;stroke-linecap:round}
+</style>
+<div id="root" data-composition-id="phong-2" data-width="1080" data-height="1920" data-duration="6.6">
+<svg id="phong-2-svg" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+<defs></defs>
+<g id="phong-2-to"><rect x="520" y="700" width="450" height="810" fill="#E8B84F" class="o" style="stroke-width:14"/><path d="M745 700V1510M520 1105H970" fill="none" stroke="#141414" stroke-width="6" stroke-dasharray="18 16"/></g>
+<g id="phong-2-nho"><rect x="150" y="1105" width="225" height="405" fill="#A7ADAB" class="o" style="stroke-width:14"/></g>
+<g id="phong-2-l1"><text x="262" y="965" class="w" font-size="56" fill="#141414">Đoàn khách</text><text x="262" y="1040" class="w" font-size="56" fill="#B5391F">đo được</text></g>
+<g id="phong-2-l2"><text x="745" y="560" class="w" font-size="56" fill="#141414">Quan chức Mỹ</text><text x="745" y="635" class="w" font-size="56" fill="#B5391F">nói</text></g>
+<g id="phong-2-x4"><circle cx="745" cy="1105" r="90" fill="#B5391F" class="o"/><text x="745" y="1131" class="n" font-size="73" fill="#fff">×4</text></g>
+<g id="phong-2-hoi"><text x="540" y="300" class="w" font-size="80" fill="#141414">Cùng một căn phòng,</text><text x="540" y="400" class="w" font-size="80" fill="#B5391F">hai con số</text></g>
+</svg>
+</div>
+<script>
+{
+const tl = gsap.timeline({ paused: true });
+const P = "#phong-2-";
+const pop = (s, t, d = 0.35) => tl.fromTo(P + s, { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: d, ease: "back.out(1.6)" }, t);
+const fade = (s, t, d = 0.3) => tl.fromTo(P + s, { opacity: 0 }, { opacity: 1, duration: d }, t);
+const draw = (s, t, d, ease = "power1.inOut") => { const e = document.querySelector(P + s), L = e.getTotalLength(); e.style.strokeDasharray = L; tl.fromTo(e, { strokeDashoffset: L }, { strokeDashoffset: 0, duration: d, ease }, t); };
+
+pop("nho", 0.1); fade("l1", 0.2);
+fade("l2", 0.6);
+tl.fromTo(P + "to", { scale: 0.5, opacity: 0, svgOrigin: "520 1510" }, { scale: 0.5, opacity: 1, duration: 0.2 }, 0.7);
+tl.to(P + "to", { scale: 1, duration: 0.9, ease: "back.out(1.2)" }, 1.3);
+pop("x4", 2.2);
+tl.fromTo(P + "hoi", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.4, ease: "power2.out" }, 3.3);
+tl.fromTo(P + "nho", { x: 0 }, { x: 8, duration: 0.07, yoyo: true, repeat: 5 }, 4.7);
+window.__timelines = window.__timelines || {};
+window.__timelines["phong-2"] = tl;
+}
+</script>
+</template>
+</body></html>

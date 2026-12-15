@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="UTF-8" /></head><body>
+<template>
+<style>
+@font-face{font-family:"AlegreyaSC";src:url("assets/fonts/AlegreyaSC-Bold.ttf");font-weight:700}
+@font-face{font-family:"NotoB";src:url("assets/fonts/NotoSans-Bold.ttf");font-weight:700}
+#root{position:absolute;inset:0;overflow:hidden;background:#7A4A2E}
+#root svg{position:absolute;left:0;top:0;width:100%;height:100%}
+#root .w{text-transform:uppercase;font-family:"AlegreyaSC";font-weight:700;text-anchor:middle}
+#root .n{font-family:"NotoB";font-weight:700;text-anchor:middle}
+#root .o{stroke:#141414;stroke-width:8;stroke-linejoin:round;stroke-linecap:round}
+</style>
+<div id="root" data-composition-id="hop-dong" data-width="1080" data-height="1920" data-duration="5">
+<svg id="hop-dong-svg" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+<defs></defs>
+<path d="M0 420H1080M0 900H1080M0 1400H1080" stroke="#5F3720" stroke-width="10"/>
+<g id="hop-dong-giay"><rect x="150" y="440" width="780" height="1180" fill="#FFF6DF" class="o"/>
+<text x="540" y="585" class="w" font-size="56" fill="#141414">Hợp đồng</text><path d="M330 630H750" stroke="#B5391F" stroke-width="8"/><path d="M230 720H850" stroke="#B9AE93" stroke-width="12" stroke-linecap="round"/><path d="M230 780H850" stroke="#B9AE93" stroke-width="12" stroke-linecap="round"/><path d="M230 840H700" stroke="#B9AE93" stroke-width="12" stroke-linecap="round"/><path d="M230 1180H850" stroke="#B9AE93" stroke-width="12" stroke-linecap="round"/><path d="M230 1240H850" stroke="#B9AE93" stroke-width="12" stroke-linecap="round"/><path d="M230 1300H620" stroke="#B9AE93" stroke-width="12" stroke-linecap="round"/>
+<text id="hop-dong-so" x="540" y="1000" class="n" font-size="73" fill="#B5391F">0</text><text x="540" y="1090" class="w" font-size="56" fill="#141414">đô la Mỹ</text>
+<path d="M480 1500H850" stroke="#141414" stroke-width="6"/><path id="hop-dong-ky" d="M510 1480C540 1370 590 1380 570 1460C560 1510 610 1440 640 1430C670 1425 630 1490 670 1475C710 1455 700 1420 735 1425C760 1435 735 1480 830 1440" fill="none" stroke="#23408E" stroke-width="13" stroke-linecap="round"/></g>
+<g id="hop-dong-nam"><text x="540" y="300" class="w" font-size="80" fill="#FFF6DF" stroke="#141414" stroke-width="14" stroke-linejoin="round" paint-order="stroke">Đầu năm <tspan font-family="NotoB" font-size="73">1971</tspan></text></g>
+</svg>
+</div>
+<script>
+{
+const tl = gsap.timeline({ paused: true });
+const P = "#hop-dong-";
+const pop = (s, t, d = 0.35) => tl.fromTo(P + s, { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: d, ease: "back.out(1.6)" }, t);
+const fade = (s, t, d = 0.3) => tl.fromTo(P + s, { opacity: 0 }, { opacity: 1, duration: d }, t);
+const draw = (s, t, d, ease = "power1.inOut") => { const e = document.querySelector(P + s), L = e.getTotalLength(); e.style.strokeDasharray = L; tl.fromTo(e, { strokeDashoffset: L }, { strokeDashoffset: 0, duration: d, ease }, t); };
+
+tl.fromTo(P + "giay", { y: 1500, rotation: 5, svgOrigin: "540 1030" }, { y: 0, rotation: -1.5, duration: 0.5, ease: "power3.out" }, 0);
+pop("nam", 0.15);
+const so = document.querySelector(P + "so"), st = { v: 0 };
+tl.fromTo(st, { v: 0 }, { v: 400, duration: 1.5, ease: "power2.out", onUpdate: () => { const v = Math.round(st.v); so.textContent = v ? v + ".000" : "0"; } }, 1.2);
+draw("ky", 3.0, 0.9);
+window.__timelines = window.__timelines || {};
+window.__timelines["hop-dong"] = tl;
+}
+</script>
+</template>
+</body></html>

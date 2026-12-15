@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="UTF-8" /></head><body>
+<template>
+<style>
+@font-face{font-family:"AlegreyaSC";src:url("assets/fonts/AlegreyaSC-Bold.ttf");font-weight:700}
+@font-face{font-family:"NotoB";src:url("assets/fonts/NotoSans-Bold.ttf");font-weight:700}
+#root{position:absolute;inset:0;overflow:hidden;background:#2F3B57}
+#root svg{position:absolute;left:0;top:0;width:100%;height:100%}
+#root .w{text-transform:uppercase;font-family:"AlegreyaSC";font-weight:700;text-anchor:middle}
+#root .n{font-family:"NotoB";font-weight:700;text-anchor:middle}
+#root .o{stroke:#141414;stroke-width:8;stroke-linejoin:round;stroke-linecap:round}
+</style>
+<div id="root" data-composition-id="so-do-2" data-width="1080" data-height="1920" data-duration="5">
+<svg id="so-do-2-svg" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+<defs></defs>
+<rect x="150" y="850" width="780" height="700" fill="#A7ADAB"/>
+<path d="M150 1550H930" class="o"/><g transform="translate(540 1440)"><path d="M-120 100 Q-130 -40 -60 -80 H60 Q130 -40 120 100Z" fill="#8C8474" class="o"/><path d="M-110 100 Q-60 20 0 60 Q60 20 110 100Z" fill="#6E675A" class="o"/><g id="so-do-2-dau"><ellipse cx="0" cy="-160" rx="84" ry="92" fill="#E3AE7C" class="o"/><path d="M-84 -176 Q-80 -262 0 -262 Q80 -262 84 -176 Q40 -216 0 -212 Q-44 -216 -84 -176Z" fill="#1B1B1B" class="o"/><circle cx="-30" cy="-168" r="21" fill="#fff" class="o" style="stroke-width:5"/><circle cx="30" cy="-168" r="21" fill="#fff" class="o" style="stroke-width:5"/><circle cx="-30" cy="-178" r="9" fill="#141414"/><circle cx="30" cy="-178" r="9" fill="#141414"/><path d="M-20 -108H20" fill="none" class="o" style="stroke-width:6"/></g></g>
+<rect x="90" y="770" width="70" height="820" fill="#C9A24A" class="o"/><rect x="920" y="770" width="70" height="820" fill="#C9A24A" class="o"/><rect x="60" y="1550" width="960" height="60" fill="#7C6A55" class="o"/>
+<g id="so-do-2-bars"><rect x="160" y="752" width="760" height="26" fill="#7A4A2E" class="o"/><rect x="190" y="770" width="18" height="84" fill="#7A4A2E" stroke="#141414" stroke-width="5"/><rect x="260" y="770" width="18" height="84" fill="#7A4A2E" stroke="#141414" stroke-width="5"/><rect x="330" y="770" width="18" height="84" fill="#7A4A2E" stroke="#141414" stroke-width="5"/><rect x="400" y="770" width="18" height="84" fill="#7A4A2E" stroke="#141414" stroke-width="5"/><rect x="470" y="770" width="18" height="84" fill="#7A4A2E" stroke="#141414" stroke-width="5"/><rect x="540" y="770" width="18" height="84" fill="#7A4A2E" stroke="#141414" stroke-width="5"/><rect x="610" y="770" width="18" height="84" fill="#7A4A2E" stroke="#141414" stroke-width="5"/><rect x="680" y="770" width="18" height="84" fill="#7A4A2E" stroke="#141414" stroke-width="5"/><rect x="750" y="770" width="18" height="84" fill="#7A4A2E" stroke="#141414" stroke-width="5"/><rect x="820" y="770" width="18" height="84" fill="#7A4A2E" stroke="#141414" stroke-width="5"/><rect x="890" y="770" width="18" height="84" fill="#7A4A2E" stroke="#141414" stroke-width="5"/><rect x="160" y="840" width="760" height="26" fill="#7A4A2E" class="o"/></g>
+<g id="so-do-2-tran"><rect x="80" y="730" width="920" height="80" fill="#D9D2BF" class="o"/><text x="250" y="789" class="w" font-size="56" fill="#141414">trần</text></g>
+<g id="so-do-2-x"><path d="M440 470L640 650M640 470L440 650" fill="none" stroke="#141414" stroke-width="46" stroke-linecap="round"/><path d="M440 470L640 650M640 470L440 650" fill="none" stroke="#D3401F" stroke-width="28" stroke-linecap="round"/></g>
+<g id="so-do-2-chu"><text x="540" y="300" class="w" font-size="80" fill="#FFF6DF" stroke="#141414" stroke-width="14" stroke-linejoin="round" paint-order="stroke">song sắt</text></g>
+</svg>
+</div>
+<script>
+{
+const tl = gsap.timeline({ paused: true });
+const P = "#so-do-2-";
+const pop = (s, t, d = 0.35) => tl.fromTo(P + s, { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: d, ease: "back.out(1.6)" }, t);
+const fade = (s, t, d = 0.3) => tl.fromTo(P + s, { opacity: 0 }, { opacity: 1, duration: d }, t);
+const draw = (s, t, d, ease = "power1.inOut") => { const e = document.querySelector(P + s), L = e.getTotalLength(); e.style.strokeDasharray = L; tl.fromTo(e, { strokeDashoffset: L }, { strokeDashoffset: 0, duration: d, ease }, t); };
+
+tl.fromTo(P + "tran", { y: 0, rotation: 0, opacity: 1, svgOrigin: "540 770" }, { y: -190, rotation: -4, duration: 0.5, ease: "back.out(1.3)" }, 0.45);
+pop("x", 0.85, 0.25);
+tl.to([P + "tran", P + "x"], { opacity: 0, duration: 0.25 }, 1.65);
+tl.fromTo(P + "bars", { x: -1000 }, { x: 0, duration: 0.55, ease: "power3.out" }, 2.0);
+pop("chu", 2.6);
+tl.fromTo(P + "dau", { y: 0 }, { y: -10, duration: 0.5, ease: "power2.out" }, 2.5);
+window.__timelines = window.__timelines || {};
+window.__timelines["so-do-2"] = tl;
+}
+</script>
+</template>
+</body></html>

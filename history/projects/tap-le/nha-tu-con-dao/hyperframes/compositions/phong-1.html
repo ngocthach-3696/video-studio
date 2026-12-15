@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="UTF-8" /></head><body>
+<template>
+<style>
+@font-face{font-family:"AlegreyaSC";src:url("assets/fonts/AlegreyaSC-Bold.ttf");font-weight:700}
+@font-face{font-family:"NotoB";src:url("assets/fonts/NotoSans-Bold.ttf");font-weight:700}
+#root{position:absolute;inset:0;overflow:hidden;background:#F3E6C8}
+#root svg{position:absolute;left:0;top:0;width:100%;height:100%}
+#root .w{text-transform:uppercase;font-family:"AlegreyaSC";font-weight:700;text-anchor:middle}
+#root .n{font-family:"NotoB";font-weight:700;text-anchor:middle}
+#root .o{stroke:#141414;stroke-width:8;stroke-linejoin:round;stroke-linecap:round}
+</style>
+<div id="root" data-composition-id="phong-1" data-width="1080" data-height="1920" data-duration="4.2">
+<svg id="phong-1-svg" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+<defs></defs>
+<rect x="277" y="560" width="525" height="945" fill="#A7ADAB" class="o" style="stroke-width:20"/>
+<g id="phong-1-ng" transform="translate(540 1070)"><path d="M-78 -150H78L64 60H-64Z" fill="#8C8474" class="o"/><path d="M-64 60H64L56 190H6L0 110L-6 190H-56Z" fill="#6E675A" class="o"/><path d="M-46 190V330M46 190V330" stroke="#141414" stroke-width="44" stroke-linecap="round"/><path d="M-46 190V330M46 190V330" stroke="#E3AE7C" stroke-width="28" stroke-linecap="round"/><path d="M-88 -130V40M88 -130V40" stroke="#141414" stroke-width="42" stroke-linecap="round"/><path d="M-88 -130V40M88 -130V40" stroke="#E3AE7C" stroke-width="26" stroke-linecap="round"/><ellipse cx="0" cy="-215" rx="58" ry="66" fill="#E3AE7C" class="o"/><path d="M-58 -226Q-54 -286 0 -286Q54 -286 58 -226Q0 -256 -58 -226Z" fill="#1B1B1B" class="o"/></g>
+<path id="phong-1-h" d="M277 490H802" fill="none" stroke="#B5391F" stroke-width="14"/><g id="phong-1-hm"><path d="M277 458V522M802 458V522" stroke="#B5391F" stroke-width="14"/><text x="540" y="430" class="n" font-size="51" fill="#B5391F">1,5 m</text></g>
+<path id="phong-1-v" d="M225 560V1505" fill="none" stroke="#B5391F" stroke-width="14"/><g id="phong-1-vm"><path d="M193 560H257M193 1505H257" stroke="#B5391F" stroke-width="14"/><text transform="translate(168 1032) rotate(-90)" class="n" font-size="51" fill="#B5391F">2,7 m</text></g>
+<text x="540" y="300" class="w" font-size="80" fill="#141414">một phòng giam</text>
+</svg>
+</div>
+<script>
+{
+const tl = gsap.timeline({ paused: true });
+const P = "#phong-1-";
+const pop = (s, t, d = 0.35) => tl.fromTo(P + s, { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: d, ease: "back.out(1.6)" }, t);
+const fade = (s, t, d = 0.3) => tl.fromTo(P + s, { opacity: 0 }, { opacity: 1, duration: d }, t);
+const draw = (s, t, d, ease = "power1.inOut") => { const e = document.querySelector(P + s), L = e.getTotalLength(); e.style.strokeDasharray = L; tl.fromTo(e, { strokeDashoffset: L }, { strokeDashoffset: 0, duration: d, ease }, t); };
+
+draw("h", 0.7, 0.6); pop("hm", 1.2);
+draw("v", 1.8, 0.7); pop("vm", 2.4);
+
+window.__timelines = window.__timelines || {};
+window.__timelines["phong-1"] = tl;
+}
+</script>
+</template>
+</body></html>

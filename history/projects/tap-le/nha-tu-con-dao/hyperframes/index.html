@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <!-- Đồ họa HyperFrames cho tập "Nhà tù Côn Đảo". 6 cảnh nối tiếp, render 1 lần rồi cắt theo mốc
+         (xem cat-canh.sh) thành videos/v2/sNNN-hf.mp4. Style phẳng của kênh: viền đen dày, màu phẳng,
+         chữ Alegreya SC Bold (số dùng Noto Sans Bold vì số của Alegreya SC kiểu cổ, "1" giống "I"). -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #f3e6c8; }
+      #root { position: relative; width: 100%; height: 100%; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="28.8" data-width="1080" data-height="1920">
+      <div id="ban-do" data-composition-id="ban-do" data-composition-src="compositions/ban-do.html" data-start="0" data-duration="4" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="so-do-1" data-composition-id="so-do-1" data-composition-src="compositions/so-do-1.html" data-start="4" data-duration="4" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="so-do-2" data-composition-id="so-do-2" data-composition-src="compositions/so-do-2.html" data-start="8" data-duration="5" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="phong-1" data-composition-id="phong-1" data-composition-src="compositions/phong-1.html" data-start="13" data-duration="4.2" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="phong-2" data-composition-id="phong-2" data-composition-src="compositions/phong-2.html" data-start="17.2" data-duration="6.6" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="hop-dong" data-composition-id="hop-dong" data-composition-src="compositions/hop-dong.html" data-start="23.8" data-duration="5" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+    </div>
+    <script>
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>
