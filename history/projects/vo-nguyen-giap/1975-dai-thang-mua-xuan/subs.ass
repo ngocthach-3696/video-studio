@@ -1,0 +1,42 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans Condensed,82,&H00FFFFFF,&H000000FF,&H00000000,&H78000000,-1,0,0,0,100,100,0,0,1,6,3,2,110,110,420,1
+Style: Title,Noto Sans Condensed,120,&H00C8E6F5,&H000000FF,&H0014243A,&H64000000,-1,0,0,0,100,100,0,0,1,7,4,8,60,60,190,1
+Style: Watermark,Noto Sans Condensed,37,&H50E0E0E0,&H000000FF,&H70000000,&H00000000,-1,-1,0,0,100,100,0,0,1,2,0,6,0,162,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:04.00,Title,,0,0,0,,{\fad(120,0)\fs92}TỪNG BẢO CHẬM,\NNAY GIỤC NHANH
+Dialogue: 1,0:00:09.70,0:00:12.63,Title,,0,0,0,,{\fad(120,0)}THẦN TỐC
+Dialogue: 1,0:00:19.83,0:00:23.83,Title,,0,0,0,,{\fad(120,0)}1954 · KÉO PHÁO RA
+Dialogue: 1,0:00:30.20,0:00:33.93,Title,,0,0,0,,{\fad(120,0)}TRƯỜNG SA
+Dialogue: 1,0:00:33.93,0:00:37.93,Title,,0,0,0,,{\fad(120,0)\fs92}VÌ SAO\NTHẦN TỐC?
+Dialogue: 1,0:00:44.03,0:00:47.83,Title,,0,0,0,,{\fad(120,0)}D67
+Dialogue: 1,0:01:09.10,0:01:12.90,Title,,0,0,0,,{\fad(120,0)}CUỐI 1974
+Dialogue: 1,0:01:12.90,0:01:18.87,Title,,0,0,0,,{\fad(120,0)}1975 – 1976
+Dialogue: 1,0:01:27.27,0:01:31.13,Title,,0,0,0,,{\fad(120,0)}BUÔN MA THUỘT
+Dialogue: 1,0:01:35.13,0:01:38.83,Title,,0,0,0,,{\fad(120,0)}NGHI BINH
+Dialogue: 1,0:02:00.20,0:02:04.20,Title,,0,0,0,,{\fad(120,0)}10 · 3 · 1975
+Dialogue: 1,0:02:24.63,0:02:29.23,Title,,0,0,0,,{\fad(120,0)}18 · 3
+Dialogue: 1,0:02:29.23,0:02:34.07,Title,,0,0,0,,{\fad(120,0)}TRƯỚC\NMÙA MƯA
+Dialogue: 1,0:02:38.03,0:02:42.33,Title,,0,0,0,,{\fad(120,0)}HUẾ · ĐÀ NẴNG
+Dialogue: 1,0:03:01.70,0:03:06.07,Title,,0,0,0,,{\fad(120,0)}4 · 4 · 1975
+Dialogue: 1,0:03:17.60,0:03:21.60,Title,,0,0,0,,{\fad(120,0)}SONG TỬ TÂY
+Dialogue: 1,0:03:28.87,0:03:34.60,Title,,0,0,0,,{\fad(120,0)}29 · 4
+Dialogue: 1,0:03:34.60,0:03:40.17,Title,,0,0,0,,{\fad(120,0)}7 · 4
+Dialogue: 1,0:03:54.03,0:04:00.47,Title,,0,0,0,,{\fad(120,0)}32.000 NGƯỜI
+Dialogue: 1,0:04:03.87,0:04:08.87,Title,,0,0,0,,{\fad(120,0)\fs92}CHIẾN DỊCH\NHỒ CHÍ MINH
+Dialogue: 1,0:04:08.87,0:04:12.43,Title,,0,0,0,,{\fad(120,0)}26 · 4
+Dialogue: 1,0:04:12.43,0:04:16.80,Title,,0,0,0,,{\fad(120,0)}30 · 4 · 1975
+Dialogue: 1,0:04:29.47,0:04:35.13,Title,,0,0,0,,{\fad(120,0)}11 GIỜ 30
+Dialogue: 1,0:05:23.60,0:05:25.73,Title,,0,0,0,,{\fad(120,0)\fs92}GIÁ NHƯ\NCÒN BÁC
+Dialogue: 1,0:06:12.37,0:06:18.10,Title,,0,0,0,,{\fad(120,0)}34 NGƯỜI
+Dialogue: 1,0:06:22.57,0:06:28.53,Title,,0,0,0,,{\fad(120,0)}4 · 10 · 2013
+Dialogue: 1,0:06:28.53,0:06:32.40,Title,,0,0,0,,{\fad(120,0)}VŨNG CHÙA

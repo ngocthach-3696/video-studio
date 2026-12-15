@@ -1,0 +1,26 @@
+{
+ "giap-1975": {
+  "provider": "manual"
+ },
+ "bac-1969": {
+  "provider": "manual"
+ },
+ "van-tien-dung": {
+  "provider": "manual"
+ },
+ "pham-van-phu": {
+  "provider": "manual"
+ },
+ "duong-van-minh": {
+  "provider": "manual"
+ },
+ "giap-1950": {
+  "provider": "manual"
+ },
+ "vo-nguyen-giap": {
+  "provider": "manual"
+ },
+ "bac-1945": {
+  "provider": "manual"
+ }
+}

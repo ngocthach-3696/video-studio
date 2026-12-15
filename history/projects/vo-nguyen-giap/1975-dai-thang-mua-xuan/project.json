@@ -1,0 +1,745 @@
+{
+ "title": "1975 – Đại thắng mùa Xuân",
+ "series": "Series Võ Nguyên Giáp – Tập 4 (cuối)",
+ "draft": "kịch bản chốt 2026-12-04, giọng 2026-12-15",
+ "preset": "cartoon-flat",
+ "format": "9:16",
+ "imageProvider": "manual",
+ "animate": "flow",
+ "animateScope": "marked",
+ "clipSpeed": "original",
+ "veoAudio": {
+  "volume": 1,
+  "lufs": -24
+ },
+ "motion": "alternate",
+ "pace": {
+  "tail": 2.5
+ },
+ "tts": "manual",
+ "voiceNote": "vibi.pro, giọng Tuấn Anh = ElevenLabs HG0MlJIknmaXREpTckfK, eleven_v3, stability 0.5, speed 1, lời từ tts-ngat-nhip.txt",
+ "brand": {
+  "logo": "auto",
+  "watermark": null,
+  "logoWidth": 0.18,
+  "logoOpacity": 0.7,
+  "logoBlur": 0.8,
+  "logoMarginX": 0.06
+ },
+ "loudnorm": -16,
+ "music": "projects/vo-nguyen-giap/1975-dai-thang-mua-xuan/music/bgm.wav",
+ "musicStart": 0,
+ "musicVolume": 1,
+ "subtitles": false,
+ "titleStyle": {
+  "marginV": 190
+ },
+ "characters": {
+  "giap-1975": {
+   "name": "Võ Nguyên Giáp 1975 (Tổng hành dinh D67)",
+   "look": "Vietnamese man of 63, the same face as in 1950, slightly fuller, wavy hair combed back with grey streaks at the temples, light olive-green general's uniform jacket with four pockets, small plain red collar tabs, no stars"
+  },
+  "giap-1950": {
+   "name": "Võ Nguyên Giáp 1954 (hồi tưởng; dùng lại tờ nhân vật tập 2)",
+   "look": "Vietnamese man about 43, wavy black hair parted to the side, plain olive-green army jacket with four pockets, binoculars"
+  },
+  "vo-nguyen-giap": {
+   "name": "Võ Nguyên Giáp 1944 (thầy giáo trẻ; tờ nhân vật tập 1)",
+   "look": "young Vietnamese man, wavy black hair, off-white jacket, dark brown trousers, conical hat on his back, cloth shoulder bag"
+  },
+  "bac-1945": {
+   "name": "Hồ Chí Minh 1944 (hồi tưởng; tờ nhân vật tập 1)",
+   "look": "thin Vietnamese man about 54, thin black goatee, plain brown peasant clothes"
+  },
+  "bac-1969": {
+   "name": "Hồ Chí Minh – chân dung treo tường",
+   "look": "very thin old Vietnamese man, white hair, white goatee, kind smile, plain khaki jacket; only as a framed portrait"
+  },
+  "van-tien-dung": {
+   "name": "Đại tướng Văn Tiến Dũng (Tư lệnh chiến dịch)",
+   "look": "Vietnamese man of 58, broad round face, thick dark hair combed straight back, thick eyebrows, green field uniform, green pith helmet"
+  },
+  "pham-van-phu": {
+   "name": "Tướng Phạm Văn Phú (quân đội Sài Gòn)",
+   "look": "thin South Vietnamese general about 46, narrow face, short black hair, US-style olive fatigues, dark green field cap"
+  },
+  "duong-van-minh": {
+   "name": "Dương Văn Minh",
+   "look": "tall heavy South Vietnamese man about 59, big round face, receding grey hair, light grey suit, white shirt, dark tie"
+  }
+ },
+ "scenes": [
+  {
+   "narration": "Chín giờ rưỡi sáng ngày 7 tháng 4 năm 1975, ở Hà Nội, một bức điện được viết tay.",
+   "image": "Morning, General Giap's small office in the D67 building in Hanoi, 1975: a plain cream-painted room, tall wooden windows with green shutters, a long dark wooden desk whose GLASS TOP covers a big military map of southern Vietnam (only coloured areas, rivers and lines, no letters), two black dial telephones, a green desk lamp, wooden chairs, a ceiling fan: the general with grey-streaked wavy hair combed back (General Giap, light olive uniform) sits at the desk writing a telegram by hand with a fountain pen, focused; on the wall behind him a round clock whose hands show half past nine; sunlight through the shutters. Keep the top quarter of the frame simple (sky, plain wall, mist or darkness), room for a big title.",
+   "title": "TỪNG BẢO CHẬM,\\NNAY GIỤC NHANH",
+   "characters": [
+    "giap-1975"
+   ],
+   "titleSize": 92,
+   "video": "omni"
+  },
+  {
+   "narration": "Người viết sáu mươi ba tuổi, ngồi trong một căn phòng ba mươi lăm mét vuông.",
+   "image": "Medium-wide view of the whole small office: General Giap's small office in the D67 building in Hanoi, 1975: a plain cream-painted room, tall wooden windows with green shutters, a long dark wooden desk whose GLASS TOP covers a big military map of southern Vietnam (only coloured areas, rivers and lines, no letters), two black dial telephones, a green desk lamp, wooden chairs, a ceiling fan, a narrow iron camp bed with a folded green blanket against the wall; the general with grey-streaked wavy hair combed back (General Giap, light olive uniform) sits alone at the desk in the middle, the room feels small and modest.",
+   "characters": [
+    "giap-1975"
+   ]
+  },
+  {
+   "narration": "Bức điện mở đầu bằng hai chữ: \"Thần tốc\".",
+   "image": "Insert close-up: a telegram form lying on the glass desk top (the map visible under the glass), a hand with a fountain pen has just written two big bold words at the top (drawn only as two thick wavy strokes, no letters). Only hands visible, no faces. Keep the top quarter of the frame simple (sky, plain wall, mist or darkness), room for a big title.",
+   "title": "THẦN TỐC",
+   "camera": {
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1
+     },
+     {
+      "t": 0.45,
+      "x": 0.5,
+      "y": 0.35,
+      "z": 1.35
+     },
+     {
+      "t": 1,
+      "x": 0.5,
+      "y": 0.35,
+      "z": 1.3905
+     }
+    ],
+    "ease": "out"
+   }
+  },
+  {
+   "narration": "\"Thần tốc, thần tốc hơn nữa. Táo bạo, táo bạo hơn nữa.\"",
+   "image": "Close-up: the general with grey-streaked wavy hair combed back (General Giap, light olive uniform) writes fast, leaning forward, eyes bright and determined; flat red speed lines and small red arrows fly off the paper toward the map of the south on the wall behind him.",
+   "characters": [
+    "giap-1975"
+   ],
+   "video": "omni"
+  },
+  {
+   "narration": "Cuối điện, ông ký đúng một chữ: \"Văn\".",
+   "image": "Extreme close-up: the bottom corner of the telegram on the glass desk; the pen tip has just finished a short handwritten signature: leave a clear EMPTY space where the signature goes (no letters); a small red pencil next to it. Only hands visible, no faces.",
+   "camera": {
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1
+     },
+     {
+      "t": 0.45,
+      "x": 0.6,
+      "y": 0.6,
+      "z": 1.4
+     },
+     {
+      "t": 1,
+      "x": 0.6,
+      "y": 0.6,
+      "z": 1.442
+     }
+    ],
+    "ease": "out"
+   }
+  },
+  {
+   "narration": "Hai mươi mốt năm trước, cũng chính người ấy ra lệnh kéo pháo ra, chịu chậm bốn mươi sáu ngày cho chắc.",
+   "image": "Flashback, night in 1954, a steep jungle slope above the Dien Bien Phu valley: Vietnamese soldiers in olive uniforms and leaf-covered helmets pull a big cannon back DOWN and away with long ropes; the man with wavy hair parted to the side (General Giap in 1954) watches with a hard, calm face. Keep the top quarter of the frame simple (sky, plain wall, mist or darkness), room for a big title.",
+   "title": "1954 · KÉO PHÁO RA",
+   "characters": [
+    "giap-1950"
+   ],
+   "video": "omni"
+  },
+  {
+   "narration": "Ba ngày trước bức điện, ông còn ký một mật lệnh khác, về những hòn đảo ngoài khơi xa.",
+   "image": "General Giap's small office in the D67 building in Hanoi, 1975: a plain cream-painted room, tall wooden windows with green shutters, a long dark wooden desk whose GLASS TOP covers a big military map of southern Vietnam (only coloured areas, rivers and lines, no letters), two black dial telephones, a green desk lamp, wooden chairs, a ceiling fan: the general with grey-streaked wavy hair combed back (General Giap, light olive uniform) signs a paper taken from a red cardboard folder; behind him the wall map shows the blue sea with small island dots far off the coast circled in red.",
+   "characters": [
+    "giap-1975"
+   ]
+  },
+  {
+   "narration": "Lá cờ ở Trường Sa sẽ lên trước Sài Gòn đúng một ngày.",
+   "image": "Dawn over a small flat coral island of the Spratly (Truong Sa) archipelago: white sand beach, low green bushes and a few coconut palms, a couple of low concrete huts, turquoise and deep blue sea all around: on a tall bamboo flagpole the Liberation flag (red top half, light blue bottom half, yellow star) is rising; in the foreground the backs of a few Vietnamese People's Army soldiers of 1975: green uniforms, round green pith helmets or soft green floppy bush hats, rubber-tyre sandals, AK-47 rifles, green canvas packs looking up at it. Keep the top quarter of the frame simple (sky, plain wall, mist or darkness), room for a big title.",
+   "title": "TRƯỜNG SA",
+   "video": "omni"
+  },
+  {
+   "narration": "Người từng dặn đánh chắc, tiến chắc, vì sao lần này lại giục thần tốc?",
+   "image": "Close-up, face filling half the frame: the general with grey-streaked wavy hair combed back (General Giap, light olive uniform), thoughtful; above his head two small thought bubbles: on the left soldiers slowly pulling a heavy cannon with ropes, on the right a column of trucks racing on a road. Keep the top quarter of the frame simple (sky, plain wall, mist or darkness), room for a big title.",
+   "title": "VÌ SAO\\NTHẦN TỐC?",
+   "characters": [
+    "giap-1975"
+   ],
+   "titleSize": 92,
+   "video": "omni"
+  },
+  {
+   "narration": "Hôm nay, ở tập cuối của series, hãy cùng Vy vào căn phòng ấy, mùa xuân năm 1975 nhé.",
+   "image": "View through a half-open wooden door into General Giap's small office in the D67 building in Hanoi, 1975: a plain cream-painted room, tall wooden windows with green shutters, a long dark wooden desk whose GLASS TOP covers a big military map of southern Vietnam (only coloured areas, rivers and lines, no letters), two black dial telephones, a green desk lamp, wooden chairs, a ceiling fan: the desk with the glass top and the map waiting in soft morning light, a chair pulled back, an inviting calm room. Nobody in the scene: no people, no figures, no faces."
+  },
+  {
+   "narration": "Căn phòng nằm trong tòa nhà D67, giữa Hoàng thành Thăng Long.",
+   "image": "The D67 building inside the old Thang Long Imperial Citadel in Hanoi: a long low building painted pale yellow with green wooden shutters, tall khaya trees around it, in the background an old stone citadel gate tower with a tiled roof; beside the entrance a small COMPLETELY BLANK plaque on the wall. Keep the top quarter of the frame simple (sky, plain wall, mist or darkness), room for a big title. Nobody in the scene: no people, no figures, no faces.",
+   "title": "D67",
+   "camera": {
+    "whip": {
+     "dir": "right",
+     "dur": 0.3
+    },
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1.07
+     },
+     {
+      "t": 1,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1
+     }
+    ]
+   }
+  },
+  {
+   "narration": "Lần này ông không ra mặt trận. Chỉ huy ngoài chiến trường là Đại tướng Văn Tiến Dũng.",
+   "image": "A jungle command post in the south, 1975: the general with a broad round face and hair combed back (General Van Tien Dung) in a green pith helmet leans over a big map on a wooden table under a leaf roof, two officers beside him, a field telephone.",
+   "characters": [
+    "van-tien-dung"
+   ]
+  },
+  {
+   "narration": "Ông ở Tổng hành dinh, cách Sài Gòn hơn một nghìn cây số.",
+   "image": "a flat cartoon map of Vietnam: the S-shaped country (wide north, very narrow centre, the south ending in the Ca Mau cape), neighbouring countries plain beige, the sea blue, the two small island groups Hoang Sa (Paracel) and Truong Sa (Spratly) drawn as clusters of tiny dots in the sea; NO Hainan island; no letters: one glowing dot in the far north (Hanoi) with a tiny desk icon, one glowing dot near the southern end (Saigon), and a long red dotted line between them stretching across the whole country. Nobody in the scene: no people, no figures, no faces."
+  },
+  {
+   "narration": "Trên bàn, dưới tấm kính, là tấm bản đồ quân sự miền Nam.",
+   "image": "Insert close-up from above: the glass desk top, under the glass a big coloured military map of southern Vietnam (no letters); the window is reflected on the glass; two hands of an older man rest on the glass, a red pencil between the fingers. Only hands visible, no faces."
+  },
+  {
+   "narration": "Dưới tòa nhà là một căn hầm sâu chín mét, cửa thép dày mười hai phân.",
+   "image": "Cutaway cross-section: the low pale-yellow D67 building above ground, and deep below it (nine metres) a concrete bunker with a meeting room and a thick round-edged steel door painted green, stairs going down; earth layers drawn as flat bands. Nobody in the scene: no people, no figures, no faces."
+  },
+  {
+   "narration": "Những ngày ấy, ông không về nhà. Anh em kê cho ông một chiếc giường nhỏ ngay trong phòng.",
+   "image": "Night, General Giap's small office in the D67 building in Hanoi, 1975: a plain cream-painted room, tall wooden windows with green shutters, a long dark wooden desk whose GLASS TOP covers a big military map of southern Vietnam (only coloured areas, rivers and lines, no letters), two black dial telephones, a green desk lamp, wooden chairs, a ceiling fan lit by the green desk lamp: the general with grey-streaked wavy hair combed back (General Giap, light olive uniform) still working at the desk; a young aide in olive uniform sets up a narrow iron camp bed with a folded green blanket against the wall in the corner and lays a pillow on it.",
+   "characters": [
+    "giap-1975"
+   ]
+  },
+  {
+   "narration": "Cuối năm 1974, Bộ Chính trị họp ngay trong tòa nhà ấy.",
+   "image": "Winter, the Politburo meeting room in the D67 building in Hanoi: a long table covered with green cloth, rows of wooden chairs, cream walls, tall windows, teacups, a big wall map of Vietnam (no letters): about ten middle-aged cadres in plain jackets and olive uniforms sit around the table, most seen from the side or back; the general with grey-streaked wavy hair combed back (General Giap, light olive uniform) stands at the wall map, speaking. Keep the top quarter of the frame simple (sky, plain wall, mist or darkness), room for a big title.",
+   "title": "CUỐI 1974",
+   "characters": [
+    "giap-1975"
+   ]
+  },
+  {
+   "narration": "Kế hoạch được duyệt: giải phóng miền Nam trong hai năm, 1975 và 1976.",
+   "image": "On the meeting room wall two big tear-off calendar blocks hang side by side, both COMPLETELY BLANK; a hand pins a thick plan document (wavy lines only) between them. Only hands visible, no faces. Keep the top quarter of the frame simple (sky, plain wall, mist or darkness), room for a big title.",
+   "title": "1975 – 1976"
+  },
+  {
+   "narration": "Kèm một câu để ngỏ: nếu thời cơ đến, thì giải phóng ngay trong năm 1975.",
+   "image": "Insert close-up: the last page of the plan document (wavy grey lines only) on the green table cloth; a red pencil draws a circle around ONE line at the bottom of the page. Only hands visible, no faces."
+  },
+  {
+   "narration": "Câu để ngỏ ấy, về sau, quyết định tất cả.",
+   "image": "Visual metaphor: on the plan document lies a small brass key; next to it a heavy wooden door stands slightly ajar, a thin beam of bright light coming through the gap. Nobody in the scene: no people, no figures, no faces."
+  },
+  {
+   "narration": "Trận mở màn được chọn: Buôn Ma Thuột, ở Nam Tây Nguyên.",
+   "image": "Wide view of Buon Ma Thuot town in the Central Highlands in 1975, seen from a hill: red basalt earth, green coffee plantations and rubber trees, a low town of tiled roofs and a water tower, wide blue sky. Keep the top quarter of the frame simple (sky, plain wall, mist or darkness), room for a big title. Nobody in the scene: no people, no figures, no faces.",
+   "title": "BUÔN MA THUỘT"
+  },
+  {
+   "narration": "Ở đó địch yếu và sơ hở, vì họ tin ta sẽ đánh Pleiku, Kon Tum ở phía bắc.",
+   "image": "A sandbag post at the edge of Buon Ma Thuot: a few South Vietnamese (Saigon) army soldiers of 1975: US-style olive-green fatigues, US M1 steel helmets with net covers, M16 rifles sit relaxed, one yawning, one drinking from a canteen; their binoculars and the barrel of a cannon all point the other way, toward distant mountains in the north.",
+   "video": "omni"
+  },
+  {
+   "narration": "Muốn đối phương tin chắc, phải diễn cho thật.",
+   "image": "Visual metaphor: a jungle clearing turned into a theatre stage, red curtains hung between two big trees; on the stage Vietnamese People's Army soldiers of 1975: green uniforms, round green pith helmets or soft green floppy bush hats, rubber-tyre sandals, AK-47 rifles, green canvas packs drive trucks noisily, raising a lot of dust, acting big; at the side an officer directs with a raised hand, smiling. Keep the top quarter of the frame simple (sky, plain wall, mist or darkness), room for a big title.",
+   "title": "NGHI BINH"
+  },
+  {
+   "narration": "Một sư đoàn kéo sang Pleiku, Kon Tum, làm như sắp đánh lớn.",
+   "image": "A highland dirt road: a long noisy column of Soviet ZIL army trucks with green canvas covers and Vietnamese People's Army soldiers of 1975: green uniforms, round green pith helmets or soft green floppy bush hats, rubber-tyre sandals, AK-47 rifles, green canvas packs heading NORTH toward misty mountains, big dust clouds, cooking fires lit openly by the roadside."
+  },
+  {
+   "narration": "Điện đài phát đi những mệnh lệnh giả, như sắp tấn công phía bắc.",
+   "image": "Split frame: top half, a Vietnamese radio operator in a jungle hut speaks loudly into a microphone with a sly grin, a tall wire antenna; bottom half, a South Vietnamese radio listener in headphones in a bunker writes it down eagerly."
+  },
+  {
+   "narration": "Còn hai sư đoàn khác lặng lẽ đi xuống phía nam.",
+   "image": "Night, flat navy sky: a long single file of Vietnamese People's Army soldiers of 1975: green uniforms, round green pith helmets or soft green floppy bush hats, rubber-tyre sandals, AK-47 rifles, green canvas packs walks silently along a jungle trail heading south, covered with leaves, seen from the back; the leader at the front holds one finger to his lips. The columns move toward the RIGHT side of the frame (south).",
+   "video": "omni"
+  },
+  {
+   "narration": "Tướng Phạm Văn Phú, tư lệnh quân đội Sài Gòn ở Tây Nguyên, tin chắc: \"Họ sẽ đánh Pleiku.\"",
+   "image": "A South Vietnamese army headquarters office in Pleiku: the thin general with a narrow face and a dark green field cap (General Pham Van Phu) taps a wall map (no letters) on its northern part with a stick, smug confident smile; a COMPLETELY BLANK white speech bubble above him.",
+   "characters": [
+    "pham-van-phu"
+   ]
+  },
+  {
+   "narration": "Xe tăng ta nấp trong rừng. Những thân cây trước mặt đã được cưa sẵn một nửa.",
+   "image": "Deep jungle before dawn: dark green T-54 tanks with leafy branches tied on for camouflage hidden under the trees; in front of them a row of tall tree trunks each with a deep saw cut halfway through; two tank crewmen in padded leather tank helmets put away a long two-man saw."
+  },
+  {
+   "narration": "Rạng sáng ngày 10 tháng 3, xe tăng húc đổ những thân cây ấy, lao vào Buôn Ma Thuột.",
+   "image": "Dawn: a dark green T-54 tank with leafy branches tied on for camouflage pushes over a half-sawn tree with a crash and bursts out of the jungle toward the town in front of it; Vietnamese People's Army soldiers of 1975: green uniforms, round green pith helmets or soft green floppy bush hats, rubber-tyre sandals, AK-47 rifles, green canvas packs run behind it, all seen from the back, the town's roofs ahead. Keep the top quarter of the frame simple (sky, plain wall, mist or darkness), room for a big title.",
+   "title": "10 · 3 · 1975",
+   "video": "omni"
+  },
+  {
+   "narration": "Bốn giờ sáng hôm ấy, phía bên kia mới biết mục tiêu thật là ở đâu.",
+   "image": "Night, a bedroom in a South Vietnamese villa: the thin general with a narrow face (General Pham Van Phu), in a white undershirt, sits up in bed with a telephone receiver at his ear, eyes wide in shock, a sweat drop; a round clock on the wall shows four o'clock.",
+   "characters": [
+    "pham-van-phu"
+   ],
+   "video": "omni"
+  },
+  {
+   "narration": "Hôm sau, Sở chỉ huy sư đoàn 23 của họ bị đánh chiếm.",
+   "image": "A captured South Vietnamese command compound with sandbags, barbed wire and a radio mast: Vietnamese People's Army soldiers of 1975: green uniforms, round green pith helmets or soft green floppy bush hats, rubber-tyre sandals, AK-47 rifles, green canvas packs run through the opened gate, seen from the back; abandoned US steel helmets and a dropped field telephone on the ground; no flag."
+  },
+  {
+   "narration": "Chỉ một đòn ấy, cả Tây Nguyên rung chuyển.",
+   "image": "Visual metaphor: a flat map of the Central Highlands drawn like a stone tile floor (green and red-brown, no letters); from one small town dot a big crack spreads in all directions across the tiles. Nobody in the scene: no people, no figures, no faces."
+  },
+  {
+   "narration": "Quân đội Sài Gòn bỏ Tây Nguyên, rút chạy hỗn loạn xuống đồng bằng.",
+   "image": "A mountain road winding down toward the coastal plain, jammed with South Vietnamese army trucks, jeeps and M113 armoured carriers all driving downhill in disorder, some vehicles abandoned at the roadside, dust everywhere (no people hurt)."
+  },
+  {
+   "narration": "Ở D67, những mũi tên đỏ trên tấm bản đồ dưới mặt kính dày lên từng ngày.",
+   "image": "Insert, top view: the glass desk top in D67, red grease-pencil arrows drawn on the glass over the map, many thick arrows pushing south and toward the coast; a hand adds one more arrow; a tear-off desk calendar (blank) beside it. Only hands visible, no faces."
+  },
+  {
+   "narration": "Ngày 18 tháng 3, ông đề nghị: giải phóng miền Nam ngay trong năm nay.",
+   "image": "the Politburo meeting room in the D67 building in Hanoi: a long table covered with green cloth, rows of wooden chairs, cream walls, tall windows, teacups, a big wall map of Vietnam (no letters): the general with grey-streaked wavy hair combed back (General Giap, light olive uniform) stands with one hand flat on the table, leaning forward, making a firm proposal; the cadres around the table look up at him, some nodding.",
+   "title": "18 · 3",
+   "characters": [
+    "giap-1975"
+   ]
+  },
+  {
+   "narration": "Ngày 25 tháng 3, Bộ Chính trị chốt: giải phóng miền Nam trước mùa mưa.",
+   "image": "the Politburo meeting room in the D67 building in Hanoi: a long table covered with green cloth, rows of wooden chairs, cream walls, tall windows, teacups, a big wall map of Vietnam (no letters): on the wall a big tear-off calendar with a COMPLETELY BLANK page, a flat grey raincloud drawn in pencil on it; outside the tall window dark rainclouds gather in the distance; the general with grey-streaked wavy hair combed back (General Giap, light olive uniform) and two cadres look at the calendar. Keep the top quarter of the frame simple (sky, plain wall, mist or darkness), room for a big title.",
+   "title": "TRƯỚC\\NMÙA MƯA",
+   "characters": [
+    "giap-1975"
+   ]
+  },
+  {
+   "narration": "Câu để ngỏ năm trước đã thành thật: thời cơ đã đến.",
+   "image": "Callback: the same plan document on the green table cloth; the red circled line at the bottom now has a big red check mark; the small brass key turns in the heavy wooden door, which swings wide open, bright light flooding in. Nobody in the scene: no people, no figures, no faces."
+  },
+  {
+   "narration": "Hôm sau, Huế được giải phóng. Ba ngày sau nữa, Đà Nẵng.",
+   "image": "Split frame: top half, the Hue Citadel flag tower (a three-tier brick terrace with a tall flagpole) with the Liberation flag (red top, light blue bottom, yellow star) flying, the Perfume River in front; bottom half, the port of Da Nang on the Han River with ships, Vietnamese People's Army soldiers of 1975: green uniforms, round green pith helmets or soft green floppy bush hats, rubber-tyre sandals, AK-47 rifles, green canvas packs seen from the back walking into the city. Keep the top quarter of the frame simple (sky, plain wall, mist or darkness), room for a big title.",
+   "title": "HUẾ · ĐÀ NẴNG"
+  },
+  {
+   "narration": "Mùa mưa ở miền Nam bắt đầu từ tháng 5. Chỉ còn hơn một tháng.",
+   "image": "Visual metaphor: in the foreground a big wooden hourglass with sand running fast; behind it a southern landscape of rice fields and a road where Soviet ZIL army trucks with green canvas covers race, and on the horizon heavy dark monsoon clouds rolling in.",
+   "video": "omni"
+  },
+  {
+   "narration": "Các bạn để ý chỗ này. Năm 1954, địch mạnh lên từng ngày. Năm 1975, địch yếu đi từng ngày.",
+   "image": "Split frame, two halves: left, a French fortress of 1954 in a valley growing bigger, parachutes of supplies falling on it, a big red arrow pointing UP; right, a Saigon army outpost of 1975 crumbling, sandbags falling apart, a big red arrow pointing DOWN. Nobody in the scene: no people, no figures, no faces."
+  },
+  {
+   "narration": "Mỗi ngày chờ bây giờ, là thêm một ngày cho họ gom quân, dựng lại phòng tuyến.",
+   "image": "Outside a southern town: South Vietnamese (Saigon) army soldiers of 1975: US-style olive-green fatigues, US M1 steel helmets with net covers, M16 rifles hurriedly fill sandbags and pile them into a new defence wall, looking over their shoulders; an hourglass stands on an ammunition crate in front."
+  },
+  {
+   "narration": "Nhưng giữa lúc mọi con mắt hướng về Sài Gòn, ông nhìn ra biển.",
+   "image": "General Giap's small office in the D67 building in Hanoi, 1975: a plain cream-painted room, tall wooden windows with green shutters, a long dark wooden desk whose GLASS TOP covers a big military map of southern Vietnam (only coloured areas, rivers and lines, no letters), two black dial telephones, a green desk lamp, wooden chairs, a ceiling fan: several officers crowd around the glass desk, all pointing at Saigon on the map; the general with grey-streaked wavy hair combed back (General Giap, light olive uniform) stands apart at the wall map, turned toward the blue sea, looking at small island dots far off the coast.",
+   "characters": [
+    "giap-1975"
+   ],
+   "camera": {
+    "whip": {
+     "dir": "left",
+     "dur": 0.3
+    },
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1.07
+     },
+     {
+      "t": 1,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1
+     }
+    ]
+   }
+  },
+  {
+   "narration": "Năm giờ rưỡi chiều ngày 4 tháng 4, ông ký một mật lệnh gửi Quân khu 5.",
+   "image": "Evening, General Giap's small office in the D67 building in Hanoi, 1975: a plain cream-painted room, tall wooden windows with green shutters, a long dark wooden desk whose GLASS TOP covers a big military map of southern Vietnam (only coloured areas, rivers and lines, no letters), two black dial telephones, a green desk lamp, wooden chairs, a ceiling fan: the general with grey-streaked wavy hair combed back (General Giap, light olive uniform) signs a document inside a red cardboard folder, serious; on the wall the round clock shows half past five, warm orange light through the shutters.",
+   "title": "4 · 4 · 1975",
+   "characters": [
+    "giap-1975"
+   ]
+  },
+  {
+   "narration": "Lệnh viết: đánh chiếm các đảo quân đội Sài Gòn đang giữ ở quần đảo Trường Sa, \"nhằm thời cơ thuận lợi nhanh nhất\".",
+   "image": "Insert: on the glass desk an order paper (wavy lines only) lies next to a sea chart of the Spratly islands (small atolls and reefs drawn as rings, no letters), a red pencil circle around the island group. Only hands visible, no faces."
+  },
+  {
+   "narration": "Một bài báo dẫn lời ông: nếu không hành động sớm, các đảo sẽ bị nước khác đánh chiếm.",
+   "image": "A flat cartoon map of the East Sea (blue sea, small island dots, the coast of Vietnam on the left, no letters); from the far edge of the map grey shadowy warships with no flags creep toward the islands. Nobody in the scene: no people, no figures, no faces."
+  },
+  {
+   "narration": "Rạng sáng 14 tháng 4, bộ đội ta đổ bộ lên đảo Song Tử Tây. Khoảng năm giờ, lá cờ được kéo lên.",
+   "image": "Dawn: small motorboats reach a small flat coral island of the Spratly (Truong Sa) archipelago: white sand beach, low green bushes and a few coconut palms, a couple of low concrete huts, turquoise and deep blue sea all around; Vietnamese People's Army soldiers of 1975: green uniforms, round green pith helmets or soft green floppy bush hats, rubber-tyre sandals, AK-47 rifles, green canvas packs wade ashore through the shallow water toward the beach, all seen from the back; on the island in front of them a soldier raises the Liberation flag (red top, light blue bottom, yellow star) on a pole. Keep the top quarter of the frame simple (sky, plain wall, mist or darkness), room for a big title.",
+   "title": "SONG TỬ TÂY",
+   "video": "omni"
+  },
+  {
+   "narration": "Rồi Sơn Ca, Nam Yết, Sinh Tồn, An Bang lần lượt được giải phóng.",
+   "image": "A flat cartoon sea chart of the Spratly archipelago (blue sea, five small islands drawn as green-and-white dots, reefs as rings, no letters): small Liberation flags (red top, light blue bottom, yellow star) pop up on the islands one after another. Nobody in the scene: no people, no figures, no faces."
+  },
+  {
+   "narration": "Sáng 29 tháng 4, đến lượt đảo Trường Sa Lớn. Trước Sài Gòn đúng một ngày.",
+   "image": "Morning on the largest Spratly island (Truong Sa Lon): a flat island with coconut palms and a few low buildings; Vietnamese People's Army soldiers of 1975: green uniforms, round green pith helmets or soft green floppy bush hats, rubber-tyre sandals, AK-47 rifles, green canvas packs stand in a line, seen from the back, saluting the Liberation flag (red top, light blue bottom, yellow star) on a tall pole; calm blue sea. Keep the top quarter of the frame simple (sky, plain wall, mist or darkness), room for a big title.",
+   "title": "29 · 4"
+  },
+  {
+   "narration": "Ba ngày sau mật lệnh ấy, sáng 7 tháng 4, ông tự tay thảo bức điện số 157.",
+   "image": "Morning, General Giap's small office in the D67 building in Hanoi, 1975: a plain cream-painted room, tall wooden windows with green shutters, a long dark wooden desk whose GLASS TOP covers a big military map of southern Vietnam (only coloured areas, rivers and lines, no letters), two black dial telephones, a green desk lamp, wooden chairs, a ceiling fan, seen from a different angle (from beside the window): the general with grey-streaked wavy hair combed back (General Giap, light olive uniform) drafts a telegram himself at the desk, pen moving fast; a young cipher officer in olive uniform waits by the door. Keep the top quarter of the frame simple (sky, plain wall, mist or darkness), room for a big title.",
+   "title": "7 · 4",
+   "characters": [
+    "giap-1975"
+   ]
+  },
+  {
+   "narration": "\"Thần tốc, thần tốc hơn nữa, táo bạo, táo bạo hơn nữa, tranh thủ từng giờ từng phút, xốc tới mặt trận, giải phóng miền Nam. Quyết chiến và toàn thắng.\"",
+   "image": "Close-up: the general with grey-streaked wavy hair combed back (General Giap, light olive uniform) reads his draft aloud to the cipher officer, holding the telegram in one hand and raising the index finger of the other, eyes burning with energy, mouth open speaking.",
+   "characters": [
+    "giap-1975"
+   ]
+  },
+  {
+   "narration": "Điểm thứ hai chỉ một câu: \"Truyền đạt tức khắc đến đảng viên, chiến sĩ.\"",
+   "image": "Insert: the telegram (wavy lines only) with a short second paragraph underlined twice in red; the cipher officer's two hands take it carefully from the glass desk. Only hands visible, no faces."
+  },
+  {
+   "narration": "Cùng ngày, từ Đà Nẵng, hơn hai nghìn năm trăm xe chở hơn ba mươi hai nghìn người lên đường vào Nam theo đường số 1.",
+   "image": "Wide high view: an endless column of Soviet ZIL army trucks with green canvas covers and dark green T-54 tanks with leafy branches tied on for camouflage full of Vietnamese People's Army soldiers of 1975: green uniforms, round green pith helmets or soft green floppy bush hats, rubber-tyre sandals, AK-47 rifles, green canvas packs on the coastal National Road 1 near Da Nang, sand dunes and blue sea on one side, green mountains on the other, dust rising. The columns move toward the RIGHT side of the frame (south). Keep the top quarter of the frame simple (sky, plain wall, mist or darkness), room for a big title.",
+   "title": "32.000 NGƯỜI"
+  },
+  {
+   "narration": "Họ phải có mặt gần Xuân Lộc chậm nhất ngày 25 tháng 4.",
+   "image": "A flat cartoon map of the southern half of Vietnam's coast (no letters): a red line runs along the coast road from Da Nang in the north down to a red pin near Saigon, tiny truck icons along the line moving down. Nobody in the scene: no people, no figures, no faces."
+  },
+  {
+   "narration": "Ngày 14 tháng 4, Bộ Chính trị đồng ý đặt tên trận cuối: Chiến dịch Hồ Chí Minh.",
+   "image": "General Giap's small office in the D67 building in Hanoi, 1975: a plain cream-painted room, tall wooden windows with green shutters, a long dark wooden desk whose GLASS TOP covers a big military map of southern Vietnam (only coloured areas, rivers and lines, no letters), two black dial telephones, a green desk lamp, wooden chairs, a ceiling fan: on the wall above the desk hangs a framed portrait of President Ho Chi Minh (the old man with white hair and white goatee from his sheet, kind smile); below it on the glass desk lies a telegram (wavy lines only) circled in red pencil. Nobody in the scene: no living people. Keep the top quarter of the frame simple (sky, plain wall, mist or darkness), room for a big title.",
+   "title": "CHIẾN DỊCH\\NHỒ CHÍ MINH",
+   "characters": [
+    "bac-1969"
+   ],
+   "titleSize": 92
+  },
+  {
+   "narration": "Năm giờ chiều ngày 26 tháng 4, chiến dịch nổ súng.",
+   "image": "Dusk on the outskirts of Saigon: Vietnamese artillery fires from behind a rubber plantation, flat yellow flashes and white smoke; the gunners seen from the back; far ahead the low skyline of the city under an orange sky.",
+   "title": "26 · 4",
+   "camera": {
+    "whip": {
+     "dir": "right",
+     "dur": 0.3
+    },
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1.07
+     },
+     {
+      "t": 1,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1
+     }
+    ]
+   }
+  },
+  {
+   "narration": "Năm giờ rưỡi sáng 30 tháng 4, các cánh quân đồng loạt tiến công vào Sài Gòn.",
+   "image": "Dawn, wide high view: several columns of dark green T-54 tanks with leafy branches tied on for camouflage and Soviet ZIL army trucks with green canvas covers with Vietnamese People's Army soldiers of 1975: green uniforms, round green pith helmets or soft green floppy bush hats, rubber-tyre sandals, AK-47 rifles, green canvas packs riding on them converge on the Saigon skyline from different directions along wide roads, seen from behind. Keep the top quarter of the frame simple (sky, plain wall, mist or darkness), room for a big title.",
+   "title": "30 · 4 · 1975"
+  },
+  {
+   "narration": "Ở Hà Nội, ông theo dõi qua từng bức điện, và tấm bản đồ dưới mặt kính.",
+   "image": "General Giap's small office in the D67 building in Hanoi, 1975: a plain cream-painted room, tall wooden windows with green shutters, a long dark wooden desk whose GLASS TOP covers a big military map of southern Vietnam (only coloured areas, rivers and lines, no letters), two black dial telephones, a green desk lamp, wooden chairs, a ceiling fan: the general with grey-streaked wavy hair combed back (General Giap, light olive uniform) bends over the glass desk map, a black telephone receiver at his ear, the other hand moving a red pencil; a stack of telegrams beside him.",
+   "characters": [
+    "giap-1975"
+   ]
+  },
+  {
+   "narration": "Mười giờ sáng, có tin: Dương Văn Minh đề nghị ngừng bắn, để thương lượng.",
+   "image": "A radio studio in Saigon, 30 April 1975: the tall heavy man with a big round face and receding grey hair (Duong Van Minh) in a light grey suit reads a paper (wavy lines only) into an old metal radio microphone, tired serious face.",
+   "characters": [
+    "duong-van-minh"
+   ]
+  },
+  {
+   "narration": "Ông viết ngay một điện lệnh: các cánh quân tiếp tục tiến công.",
+   "image": "Close-up: the general with grey-streaked wavy hair combed back (General Giap, light olive uniform) writes an order fast, firm frown, pressing the pen hard, his other hand flat on the desk.",
+   "characters": [
+    "giap-1975"
+   ]
+  },
+  {
+   "narration": "Mười một giờ rưỡi, một cán bộ cơ yếu mang điện vào: lá cờ đã cắm trên nóc Dinh Độc Lập.",
+   "image": "General Giap's small office in the D67 building in Hanoi, 1975: a plain cream-painted room, tall wooden windows with green shutters, a long dark wooden desk whose GLASS TOP covers a big military map of southern Vietnam (only coloured areas, rivers and lines, no letters), two black dial telephones, a green desk lamp, wooden chairs, a ceiling fan: a middle-aged cipher officer in olive uniform with glasses bursts through the door holding up a telegram, beaming; the general with grey-streaked wavy hair combed back (General Giap, light olive uniform) turns from the desk toward him. In a round inset bubble in the upper corner: the roof of the Independence Palace in Saigon (a modernist 1966 building: a long white four-storey facade covered by a grid of thin vertical concrete columns like bamboo screens, a flat roof with a flagpole, a wide green lawn and a round fountain in front, a tall wrought-iron main gate) with the Liberation flag (red top, light blue bottom, yellow star) flying on it.",
+   "title": "11 GIỜ 30",
+   "characters": [
+    "giap-1975"
+   ],
+   "camera": {
+    "black": 0.4,
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1
+     },
+     {
+      "t": 1,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1.06
+     }
+    ]
+   }
+  },
+  {
+   "narration": "Mọi người ùa ra hành lang. Có người cười, có người rơi nước mắt.",
+   "image": "A long corridor of the D67 building (one-point perspective, cream walls, tall windows): officers in olive uniforms and cadres in white shirts pour out of their rooms, laughing, hugging, some wiping tears; the general with grey-streaked wavy hair combed back (General Giap, light olive uniform) among them smiling with moist eyes.",
+   "characters": [
+    "giap-1975"
+   ]
+  },
+  {
+   "narration": "Một sĩ quan bảo vệ cầm máy ảnh, chụp liền ba kiểu quanh tấm bản đồ Sài Gòn.",
+   "image": "A young security officer in olive uniform raises a 1970s Soviet film camera and takes a photo (a flat white flash) of a group of officers and cadres standing around a big wall map of Saigon (no letters); the general with grey-streaked wavy hair combed back (General Giap, light olive uniform) in the middle of the group.",
+   "characters": [
+    "giap-1975"
+   ]
+  },
+  {
+   "narration": "Mười hai giờ hai mươi lăm, ông điện: có thể để Dương Văn Minh kêu gọi hạ vũ khí, \"nhưng không phải với tư cách Tổng thống\".",
+   "image": "The tall heavy man with a big round face (Duong Van Minh) stands at a microphone in a palace room; behind him a big ornate empty chair with a COMPLETELY BLANK small plaque on its back, the chair pushed away from him.",
+   "characters": [
+    "duong-van-minh"
+   ]
+  },
+  {
+   "narration": "Trong điện có một câu rất đời: \"Các anh trong Bộ Chính trị rất vui, rất vui.\"",
+   "image": "General Giap's small office in the D67 building in Hanoi, 1975: a plain cream-painted room, tall wooden windows with green shutters, a long dark wooden desk whose GLASS TOP covers a big military map of southern Vietnam (only coloured areas, rivers and lines, no letters), two black dial telephones, a green desk lamp, wooden chairs, a ceiling fan: the general with grey-streaked wavy hair combed back (General Giap, light olive uniform) smiles warmly while writing a telegram; through the open door behind him, cadres laughing together in the corridor.",
+   "characters": [
+    "giap-1975"
+   ]
+  },
+  {
+   "narration": "Chiều tối, ông điện cho tướng Lê Trọng Tấn: \"Anh Tấn ơi! Làm ăn tốt quá! Phấn khởi quá!\"",
+   "image": "Evening, General Giap's small office in the D67 building in Hanoi, 1975: a plain cream-painted room, tall wooden windows with green shutters, a long dark wooden desk whose GLASS TOP covers a big military map of southern Vietnam (only coloured areas, rivers and lines, no letters), two black dial telephones, a green desk lamp, wooden chairs, a ceiling fan with the lamp on: the general with grey-streaked wavy hair combed back (General Giap, light olive uniform) laughs heartily, writing a short telegram, the window behind him showing a pink-orange evening sky.",
+   "characters": [
+    "giap-1975"
+   ]
+  },
+  {
+   "narration": "Gửi Văn Tiến Dũng ngoài mặt trận, ông viết: \"Chắc các anh đã nhiều đêm không ngủ.\"",
+   "image": "Split frame: top half, General Giap's small office in the D67 building in Hanoi, 1975: a plain cream-painted room, tall wooden windows with green shutters, a long dark wooden desk whose GLASS TOP covers a big military map of southern Vietnam (only coloured areas, rivers and lines, no letters), two black dial telephones, a green desk lamp, wooden chairs, a ceiling fan at night, the general with grey-streaked wavy hair combed back (General Giap, light olive uniform) writing a telegram gently, a soft smile; bottom half, a jungle command post in the south, the general with a broad round face and hair combed back (General Van Tien Dung) holds that telegram, tired red eyes, smiling.",
+   "characters": [
+    "giap-1975",
+    "van-tien-dung"
+   ]
+  },
+  {
+   "narration": "Người viết câu ấy, hai mươi mốt năm trước, cũng từng thức trắng với một nắm ngải cứu trên trán.",
+   "image": "Flashback, a 1954 bamboo command hut at night: leaf roof, a bamboo table with a hand-drawn map (no letters), an oil lamp: the man with wavy hair parted to the side (General Giap in 1954) sits awake over the map, a bundle of green mugwort leaves tied to his forehead with a white cloth strip, tired but calm eyes.",
+   "characters": [
+    "giap-1950"
+   ]
+  },
+  {
+   "narration": "Chiều 30 tháng 4, mặt trời khuất sau hàng xà cừ đường Hoàng Diệu.",
+   "image": "Late afternoon, Hoang Dieu street in Hanoi: a quiet street lined with tall khaya trees, a long old yellow citadel wall, the orange sun setting behind the trees, long flat shadows; at the corner a COMPLETELY BLANK street name sign on a post. Nobody in the scene: no people, no figures, no faces."
+  },
+  {
+   "narration": "Ông ở lại một mình trong phòng.",
+   "image": "General Giap's small office in the D67 building in Hanoi, 1975: a plain cream-painted room, tall wooden windows with green shutters, a long dark wooden desk whose GLASS TOP covers a big military map of southern Vietnam (only coloured areas, rivers and lines, no letters), two black dial telephones, a green desk lamp, wooden chairs, a ceiling fan in orange evening light: the general with grey-streaked wavy hair combed back (General Giap, light olive uniform) sits alone at the desk, seen partly from behind, the other chairs empty, the room quiet.",
+   "characters": [
+    "giap-1975"
+   ]
+  },
+  {
+   "narration": "Ông viết: \"Còn lại một mình trong phòng làm việc với niềm vui náo nức, mà sao nước mắt tôi cứ trào ra.\"",
+   "image": "Close-up, face filling half the frame: the general with grey-streaked wavy hair combed back (General Giap, light olive uniform), a gentle smile and eyes glistening, one single tear on his cheek, joy and emotion together (dignified).",
+   "characters": [
+    "giap-1975"
+   ]
+  },
+  {
+   "narration": "\"Giá như còn Bác.\"",
+   "image": "Over-the-shoulder view from behind the general with grey-streaked wavy hair combed back (General Giap, light olive uniform): he looks up at the framed portrait of President Ho Chi Minh on the cream wall (the old man with white hair and white goatee from his sheet, kind smile); evening light. Keep the top quarter of the frame simple (sky, plain wall, mist or darkness), room for a big title.",
+   "title": "GIÁ NHƯ\\NCÒN BÁC",
+   "characters": [
+    "giap-1975",
+    "bac-1969"
+   ],
+   "titleSize": 92,
+   "camera": {
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.55,
+      "z": 1
+     },
+     {
+      "t": 1,
+      "x": 0.55,
+      "y": 0.35,
+      "z": 1.25
+     }
+    ],
+    "ease": "inout"
+   }
+  },
+  {
+   "narration": "Bác mất năm 1969, không kịp thấy ngày này.",
+   "image": "Absence as objects: inside a simple wooden stilt house, an empty rattan chair at a plain wooden desk, a folded old khaki jacket on the chair, a pair of rubber-tyre sandals under it, a cup of tea; soft morning light through the open shutters. Nobody in the scene: no people, no figures, no faces."
+  },
+  {
+   "narration": "Ba mươi mốt năm trước, chính Bác giao cho anh giáo trẻ lập một đội ba mươi tư người.",
+   "image": "Flashback, December 1944, a forest in Cao Bang: the thin man with a black goatee in brown peasant clothes hands a folded paper to the young man with wavy hair in an off-white jacket; both serious and warm; green jungle and limestone behind.",
+   "characters": [
+    "bac-1945",
+    "vo-nguyen-giap"
+   ]
+  },
+  {
+   "narration": "Đêm ấy, ông lên xe đi một vòng Hà Nội. Cả thành phố rợp cờ hoa.",
+   "image": "Night in Hanoi: a black 1970s Soviet Volga car drives slowly down a street of old houses hung with red flags with one yellow star; people in the street cheering; flat fireworks in the navy sky; through the car window the general with grey-streaked wavy hair combed back (General Giap, light olive uniform) looks out, smiling.",
+   "characters": [
+    "giap-1975"
+   ]
+  },
+  {
+   "narration": "Vậy vì sao người từng dặn đánh chắc, tiến chắc, lần này lại giục thần tốc?",
+   "image": "Callback of the opening question: close-up of the general with grey-streaked wavy hair combed back (General Giap, light olive uniform) in evening light, thoughtful; the same two thought bubbles above his head (soldiers slowly pulling a cannon with ropes, trucks racing on a road). Keep the top quarter of the frame simple (sky, plain wall, mist or darkness), room for a big title.",
+   "characters": [
+    "giap-1975"
+   ]
+  },
+  {
+   "narration": "Vì năm 1954, địch mạnh lên từng ngày. Chờ thêm là thêm phần thắng.",
+   "image": "Flashback 1954, the Dien Bien Phu valley: Vietnamese soldiers in olive uniforms patiently dig zigzag trenches closer and closer to a French fortress whose stacks of supplies grow; the man with wavy hair parted to the side watches from a hill, patient.",
+   "characters": [
+    "giap-1950"
+   ]
+  },
+  {
+   "narration": "Năm 1975, địch yếu đi từng ngày. Chờ thêm là trả lại thời gian cho họ.",
+   "image": "Visual metaphor: a long sandbag wall of a Saigon army defence line leaking sand from more and more holes, an hourglass standing on top of it, the sand almost gone. Nobody in the scene: no people, no figures, no faces."
+  },
+  {
+   "narration": "Vì mùa mưa sắp tới, và những hòn đảo ngoài khơi không thể chờ.",
+   "image": "Split frame: top half, dark monsoon clouds rolling over a green southern plain; bottom half, small islands in the blue sea with grey shadowy ships with no flags on the horizon. Nobody in the scene: no people, no figures, no faces."
+  },
+  {
+   "narration": "Chậm hay nhanh, ông chỉ theo một câu Bác dặn: chắc thắng mới đánh.",
+   "image": "General Giap's small office in the D67 building in Hanoi, 1975: a plain cream-painted room, tall wooden windows with green shutters, a long dark wooden desk whose GLASS TOP covers a big military map of southern Vietnam (only coloured areas, rivers and lines, no letters), two black dial telephones, a green desk lamp, wooden chairs, a ceiling fan: the general with grey-streaked wavy hair combed back (General Giap, light olive uniform) sits calmly at the desk, one hand flat on the glass map; above him on the wall the framed portrait of President Ho Chi Minh (the old man with white hair and white goatee from his sheet).",
+   "characters": [
+    "giap-1975",
+    "bac-1969"
+   ]
+  },
+  {
+   "narration": "Năm 1954, chắc thắng nghĩa là chậm lại. Năm 1975, chắc thắng nghĩa là đừng chậm một giờ.",
+   "image": "Split frame, two halves: left, at night in 1954, soldiers slowly pulling a cannon away with ropes on a jungle slope; right, in bright day 1975, a column of tanks and trucks racing on a road. Nobody in the scene: the soldiers small and seen from the back, no faces."
+  },
+  {
+   "narration": "Vy nghĩ, khó nhất không phải là nhanh hay chậm, mà là biết lúc nào phải đổi.",
+   "image": "Visual metaphor: a hand grips the lever of a big old railway switch beside the tracks; ahead the track splits into a slow winding path through hills and a fast straight path to the horizon. Only hands visible, no faces."
+  },
+  {
+   "narration": "Từ ba mươi tư người với mười bốn khẩu súng kíp trong rừng Cao Bằng, đến năm cánh quân tiến vào Sài Gòn.",
+   "image": "Split frame: top half, December 1944 in the Cao Bang forest, a small group of Vietnamese guerrillas in indigo and brown peasant clothes with old flintlock guns lined up in front of a red flag with one yellow star; bottom half, 1975, five long columns of dark green T-54 tanks with leafy branches tied on for camouflage and Soviet ZIL army trucks with green canvas covers converging on a big city. Nobody in the scene: all people small, no close-up faces.",
+   "title": "34 NGƯỜI"
+  },
+  {
+   "narration": "Người thầy giáo dạy sử năm nào đã thành một trang trong chính môn sử ông từng dạy.",
+   "image": "Present day: an open history textbook on a school desk; on one page a small drawing of the general with grey-streaked hair (no letters, the text drawn as wavy lines); two Vietnamese schoolchildren in white shirts and red scarves read it, curious.",
+   "characters": [
+    "giap-1975"
+   ]
+  },
+  {
+   "narration": "Ngày 4 tháng 10 năm 2013, Đại tướng Võ Nguyên Giáp ra đi, thọ một trăm lẻ ba tuổi.",
+   "image": "Present day, 2013, a quiet memorial room: a white cloth on a table, a folded olive general's peaked cap, a vase of yellow chrysanthemums, incense smoke rising; on the wall a framed portrait of the very old general (white hair, the face from his sheet, kind smile). Nobody in the scene: no living people. Keep the top quarter of the frame simple (sky, plain wall, mist or darkness), room for a big title.",
+   "title": "4 · 10 · 2013",
+   "characters": [
+    "giap-1975"
+   ],
+   "camera": {
+    "black": 0.5,
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1
+     },
+     {
+      "t": 1,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1.06
+     }
+    ]
+   }
+  },
+  {
+   "narration": "Theo di nguyện, ông yên nghỉ ở Vũng Chùa, quê nhà Quảng Bình.",
+   "image": "Vung Chua, Quang Binh: a green hillside above the sea, a simple low granite grave with a plain stone stele (no text) among green pine trees and grass; offshore the small rocky Yen island; blue sky. Keep the top quarter of the frame simple (sky, plain wall, mist or darkness), room for a big title. Nobody in the scene: no people, no figures, no faces.",
+   "title": "VŨNG CHÙA"
+  },
+  {
+   "narration": "Nơi ấy nhìn ra Biển Đông, phía những hòn đảo ông từng ký lệnh giải phóng.",
+   "image": "Wide view from the hillside behind the grave out over the vast blue East Sea at sunrise, the horizon wide open, tiny islands faintly far away, sea birds. Nobody in the scene: no people, no figures, no faces."
+  },
+  {
+   "narration": "Bốn tập, bốn trận: một con dấu củ khoai, bốn ngón tay của Bác, một nắm ngải cứu, và một bức điện ký chữ \"Văn\".",
+   "image": "Comic-style summary sheet: four panels stacked vertically, each a small flat picture: (1) a carved potato seal stamping a red mark on a paper; (2) an old thin hand raised with four fingers; (3) a bundle of green mugwort leaves tied with a white cloth strip; (4) a telegram with a short signature space at the bottom (no letters). Nobody in the scene: only the one hand in panel 2, no faces."
+  },
+  {
+   "narration": "Cảm ơn bạn đã cùng Vy đi hết bốn chặng đường của Đại tướng.",
+   "image": "Dawn, General Giap's small office in the D67 building in Hanoi, 1975: a plain cream-painted room, tall wooden windows with green shutters, a long dark wooden desk whose GLASS TOP covers a big military map of southern Vietnam (only coloured areas, rivers and lines, no letters), two black dial telephones, a green desk lamp, wooden chairs, a ceiling fan, empty and peaceful: on the glass desk lie a telegram, a red pencil and a pair of reading glasses; soft first light through the green shutters; on the wall the round clock. Nobody in the scene: no people, no figures, no faces."
+  }
+ ]
+}
