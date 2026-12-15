@@ -1,0 +1,20 @@
+{
+ "giap-1954": {
+  "provider": "manual"
+ },
+ "bac-1950": {
+  "provider": "manual"
+ },
+ "vi-quoc-thanh": {
+  "provider": "manual"
+ },
+ "to-vinh-dien": {
+  "provider": "manual"
+ },
+ "piroth": {
+  "provider": "manual"
+ },
+ "de-castries": {
+  "provider": "manual"
+ }
+}
