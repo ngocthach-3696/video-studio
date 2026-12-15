@@ -311,6 +311,8 @@ Lỗi hay gặp: thêm vật trên trời (rồng lửa, vệt gió), mở miệ
 ### 3.4 Bản đồ động (miễn phí, người dùng thích)
 `"layers"` + `path` (`src/layers.py`, mẫu `projects/nguoc-dong-tram-nam/1858-tieng-sung-dau-tien/layers/s012.json`): đường đỏ gạch vẽ dần, camera lia theo. Dùng cho đường tiến quân, hải trình, khoảng cách. Chưa làm: biểu tượng chạy ở đầu nét, điểm đích nhấp nháy, nhiều đường có mũi tên (đỏ gạch = quân xâm lược, xanh chàm = quân ta). Không dùng nhân vật cắt dán hay đồ vật cắt dán bay.
 
+**HyperFrames (từ tập Địa đạo Củ Chi trở đi, người dùng 2026-12-15):** cảnh đồ họa dựng bằng skill `/hyperframes` (+ `/hyperframes-registry`), render trên máy ra mp4 dọc 1080×1920 rồi gắn vào cảnh như clip (`video`). Dùng cho: bản đồ động đủ 3 phần còn thiếu ở trên (icon ở đầu nét, vòng đích nhấp nháy, nhiều mũi tên hai màu); 1–2 cảnh con số mỗi tập (số chạy, so kích thước, sơ đồ tay tự vẽ). Giữ style phẳng, bảng màu của tập, chữ Alegreya SC. Không phụ đề, không glitch/nhiễu hạt/chuyển cảnh lòe loẹt, không giọng/nhạc HeyGen. Cảnh đầu tiên của mỗi loại: cho người dùng xem thử trước.
+
 ---
 
 ## 4. Camera và nhịp cắt

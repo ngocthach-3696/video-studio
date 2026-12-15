@@ -1,0 +1,46 @@
+{
+ "key": "e7457dd59c22",
+ "duration": 2.19425,
+ "words": [
+  {
+   "start": 0.084,
+   "end": 0.305,
+   "text": "Tầng"
+  },
+  {
+   "start": 0.305,
+   "end": 0.526,
+   "text": "dưới"
+  },
+  {
+   "start": 0.526,
+   "end": 0.747,
+   "text": "cùng"
+  },
+  {
+   "start": 0.747,
+   "end": 0.932,
+   "text": "sâu"
+  },
+  {
+   "start": 0.932,
+   "end": 1.116,
+   "text": "tám"
+  },
+  {
+   "start": 1.116,
+   "end": 1.3,
+   "text": "đến"
+  },
+  {
+   "start": 1.3,
+   "end": 1.521,
+   "text": "mười"
+  },
+  {
+   "start": 1.521,
+   "end": 1.808,
+   "text": "mét."
+  }
+ ]
+}

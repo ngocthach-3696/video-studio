@@ -1,0 +1,810 @@
+{
+ "title": "Địa đạo Củ Chi",
+ "series": "Tập lẻ",
+ "draft": "kịch bản chốt 2026-12-15",
+ "preset": "cartoon-flat",
+ "format": "9:16",
+ "imageProvider": "manual",
+ "animate": "flow",
+ "animateScope": "marked",
+ "clipSpeed": "original",
+ "veoAudio": {
+  "volume": 1,
+  "lufs": -24
+ },
+ "motion": "alternate",
+ "pace": {
+  "tail": 2.5
+ },
+ "tts": "manual",
+ "voiceNote": "vibi.pro, giọng Tuấn Anh = ElevenLabs HG0MlJIknmaXREpTckfK, eleven_v3, stability 0.5, speed 1, lời từ tts-ngat-nhip.txt",
+ "brand": {
+  "logo": "auto",
+  "watermark": null,
+  "logoWidth": 0.18,
+  "logoOpacity": 0.7,
+  "logoBlur": 0.8,
+  "logoMarginX": 0.06
+ },
+ "loudnorm": -16,
+ "music": "projects/tap-le/dia-dao-cu-chi/music/bgm.wav",
+ "musicStart": 0,
+ "musicVolume": 1,
+ "subtitles": false,
+ "titleStyle": {
+  "marginV": 190
+ },
+ "characters": {
+  "nong-dan": {
+   "name": "Nông dân Củ Chi 1948",
+   "look": "lean sunburnt southern Vietnamese farmer about 50, thin black moustache, black ba ba clothes, black-and-white checkered scarf, conical hat, barefoot, short iron hoe"
+  },
+  "du-kich-nu": {
+   "name": "Nữ du kích Củ Chi (thập niên 1960)",
+   "look": "young southern Vietnamese woman about 20, round face, black hair in a low bun, black ba ba clothes, black-and-white checkered khan ran scarf, rubber-tyre sandals"
+  },
+  "du-kich-nam": {
+   "name": "Nam du kích Củ Chi (thập niên 1960)",
+   "look": "slim young southern Vietnamese man about 25, short black hair, black ba ba clothes, black-and-white checkered khan ran scarf, rubber-tyre sandals, old rifle on his back"
+  },
+  "linh-my": {
+   "name": "Lính bộ binh Mỹ 1966",
+   "look": "tall young American soldier, olive jungle fatigues, M1 helmet with plain olive cover, M16 rifle, black boots"
+  },
+  "chuot-cong": {
+   "name": "Lính chui hầm Mỹ (\"chuột cống\")",
+   "look": "short slim young American soldier, bare head, olive T-shirt, pistol and small flashlight"
+  },
+  "ha-si-uc": {
+   "name": "Hạ sĩ công binh Úc 1966",
+   "look": "young Australian engineer, sandy blond hair, freckles, jungle-green uniform, soft bush hat, gas mask on chest"
+  }
+ },
+ "scenes": [
+  {
+   "narration": "Tháng 1 năm 1966, tám nghìn quân Mỹ và Úc tiến vào rừng Hố Bò.",
+   "image": "Wide high view: a long column of American soldiers of 1966: olive jungle fatigues, M1 helmets with plain olive covers, M16 rifles and Australian soldiers of 1966: jungle-green uniforms, soft bush hats marching into the Ho Bo woods near Cu Chi in 1966: dense tropical forest of tall green trees and tangled undergrowth on flat red-brown laterite earth, helicopters in the sky behind, morning light; the soldiers look confident. Keep the top quarter of the frame simple (sky, treetops, earth or darkness), room for a big title.",
+   "title": "ĐỦ MỌI THỨ,\\NVẪN KHÔNG TÌM RA",
+   "characters": [
+    "linh-my"
+   ],
+   "titleSize": 92,
+   "video": "noi"
+  },
+  {
+   "narration": "Họ mang theo chó săn đánh hơi người.",
+   "image": "An American soldier holding a big German shepherd tracker dog on a leash; the dog sniffs the red earth, nose down, ears up; the Ho Bo woods near Cu Chi in 1966: dense tropical forest of tall green trees and tangled undergrowth on flat red-brown laterite earth behind.",
+   "title": "CHÓ SĂN",
+   "characters": [
+    "linh-my"
+   ]
+  },
+  {
+   "narration": "Họ mang theo hơi cay và máy bơm nước.",
+   "image": "American soldiers next to a hole in the ground: one holds a grey canister giving off thick white smoke into the hole, another runs a canvas hose from a small petrol water pump into the hole; the Ho Bo woods near Cu Chi in 1966: dense tropical forest of tall green trees and tangled undergrowth on flat red-brown laterite earth.",
+   "title": "HƠI CAY",
+   "characters": [
+    "linh-my"
+   ],
+   "video": "omni"
+  },
+  {
+   "narration": "Năm sau, họ đưa đến những chiếc xe ủi khổng lồ.",
+   "image": "Low angle: a row of huge yellow-and-olive armoured bulldozers with a giant sharp front blade (Rome plows) rolling forward on red earth, pushing down trees, clouds of red dust; tiny soldiers walking beside them for scale. Keep the top quarter of the frame simple (sky, treetops, earth or darkness), room for a big title.",
+   "title": "XE ỦI",
+   "video": "omni"
+  },
+  {
+   "narration": "Trên trời, máy bay ném bom rải thảm.",
+   "image": "Wide view: big grey bombers flying high in a blue sky in a row, many small black bombs falling toward a green forest far below, puffs of explosions on the horizon. Nobody in the scene: no people, no figures, no faces.",
+   "title": "BOM"
+  },
+  {
+   "narration": "Phía bên kia chỉ có cuốc, giỏ tre và đôi bàn tay.",
+   "image": "Close-up on the ground: a simple short iron hoe, a woven bamboo basket full of red-brown earth and two bare work-worn hands resting on the hoe handle, red earth all around. Only hands visible, no faces.",
+   "camera": {
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1
+     },
+     {
+      "t": 0.45,
+      "x": 0.5,
+      "y": 0.6,
+      "z": 1.35
+     },
+     {
+      "t": 1,
+      "x": 0.5,
+      "y": 0.6,
+      "z": 1.3905
+     }
+    ],
+    "ease": "out"
+   }
+  },
+  {
+   "narration": "Nghĩa là những đường hầm ấy phải biến mất.",
+   "image": "An American soldier standing on red earth in the forest, looking down at a small hole in the ground with a smug confident smile, rifle on his shoulder.",
+   "characters": [
+    "linh-my"
+   ]
+  },
+  {
+   "narration": "Thế mà… ba năm sau, đặc công vẫn lọt vào tận căn cứ của họ.",
+   "image": "Night: shadowy figures of Vietnamese sappers in black clothes crawling under coiled barbed wire at the edge of the big American base at Cu Chi in 1966: flat cleared red-brown earth, rows of olive army tents and tin-roofed wooden huts, sandbag bunkers, a tall wooden watchtower, several rows of coiled barbed wire fences, a long airstrip, a searchlight beam sweeping the dark sky; tension. Keep the top quarter of the frame simple (sky, treetops, earth or darkness), room for a big title.",
+   "title": "THẾ MÀ…"
+  },
+  {
+   "narration": "Chín chiếc trực thăng khổng lồ bốc cháy trong một đêm.",
+   "image": "Night: big olive-drab CH-47 Chinook twin-rotor transport helicopters (long fuselage, one rotor at each end), no markings standing in a row on the airstrip, the nearest ones bursting into big orange flames and black smoke, sparks flying; no people visible. Nobody in the scene: no people, no figures, no faces.",
+   "video": "omni"
+  },
+  {
+   "narration": "Đủ mọi thứ trong tay, vì sao họ vẫn không xóa nổi những đường hầm đào bằng tay?",
+   "image": "Split image: top half shows American helicopters, bulldozers and tracker dogs on the surface in daylight; bottom half, seen as a cutaway cross-section of the earth (like a school diagram drawn in flat cartoon style): the green surface with trees and houses on top, red-brown earth below, shows thin dark tunnels winding through the red earth like roots; a big question feeling. Keep the top quarter of the frame simple (sky, treetops, earth or darkness), room for a big title.",
+   "title": "VÌ SAO\\NKHÔNG PHÁ NỔI?",
+   "titleSize": 92
+  },
+  {
+   "narration": "Hôm nay, hãy cùng Vy chui xuống lòng đất Củ Chi nhé.",
+   "image": "A small dark square tunnel opening in red earth, half covered with dry leaves, a wooden trapdoor lid lifted slightly; warm lamp light glowing from inside; inviting and mysterious. Nobody in the scene: no people, no figures, no faces.",
+   "video": "omni"
+  },
+  {
+   "narration": "Năm 1948, ở Củ Chi, vùng đất phía tây bắc Sài Gòn.",
+   "image": "Wide establishing view of a southern Vietnamese village of Cu Chi in 1948: small houses with palm-leaf thatched roofs and earth floors, areca palms, coconut palms and bamboo hedges, red-brown laterite dirt paths, green rice fields beyond, peaceful morning, a winding red dirt road; far on the horizon a hint of a distant town under a blue sky. Nobody in the scene: no people, no figures, no faces. Keep the top quarter of the frame simple (sky, treetops, earth or darkness), room for a big title.",
+   "title": "CỦ CHI · 1948",
+   "camera": {
+    "whip": {
+     "dir": "right",
+     "dur": 0.3
+    },
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1.07
+     },
+     {
+      "t": 1,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1
+     }
+    ]
+   }
+  },
+  {
+   "narration": "Quân Pháp càn làng, người dân đào hầm bí mật để trốn.",
+   "image": "French colonial soldiers of 1948: khaki shirts and shorts, round khaki pith helmets, bolt-action rifles marching into the village and kicking open a bamboo gate; in the foreground the middle-aged farmer from the character sheet (about 50, thin moustache, black ba ba, checkered scarf) pulls a wooden lid over a hole in the floor of his hut, looking back over his shoulder. No boy, no child in the foreground.",
+   "characters": [
+    "nong-dan"
+   ]
+  },
+  {
+   "narration": "Mỗi hầm chỉ vừa vài người, miệng hầm giấu trong nhà, ngoài vườn.",
+   "image": "Inside a thatched hut: the farmer lifts a woven bamboo mat on the earth floor to show a tiny hidden pit under it, just big enough for a few people; a clay water jar and a bed nearby.",
+   "characters": [
+    "nong-dan"
+   ]
+  },
+  {
+   "narration": "Rồi hầm nhà này nối sang hầm nhà kia.",
+   "image": "seen as a cutaway cross-section of the earth (like a school diagram drawn in flat cartoon style): the green surface with trees and houses on top, red-brown earth below: two neighbouring thatched houses on top, under each a small hidden pit, and the farmer digging a narrow passage between the two pits with a hoe, lit by a small oil lamp.",
+   "characters": [
+    "nong-dan"
+   ]
+  },
+  {
+   "narration": "Làng này nối sang làng khác.",
+   "image": "seen as a cutaway cross-section of the earth (like a school diagram drawn in flat cartoon style): the green surface with trees and houses on top, red-brown earth below, wide: three small villages with thatched houses and palm trees on the surface, and thin tunnel lines joining under them into one long network. Nobody in the scene: no people, no figures, no faces."
+  },
+  {
+   "narration": "Họ đào bằng cuốc, đựng đất bằng giỏ tre.",
+   "image": "Underground, lamp light: the farmer digs into a red clay wall with a short hoe while a young villager behind him fills a woven bamboo basket with the earth.",
+   "characters": [
+    "nong-dan"
+   ]
+  },
+  {
+   "narration": "Đất Củ Chi là đất đá ong, nhiều sét và sắt.",
+   "image": "Close-up: a lump of red-brown laterite earth in a hand, showing small dark iron-rich grains and sticky clay; the tunnel wall behind with hoe marks. Only hands visible, no faces."
+  },
+  {
+   "narration": "Lúc đào thì được. Khô lại thì cứng như bê tông.",
+   "image": "Two-part picture: on the left a hoe biting easily into damp red clay; on the right the same clay dried, a hammer bouncing off it with a little spark, like hitting concrete. Only hands visible, no faces."
+  },
+  {
+   "narration": "Bom nổ gần, vách hầm vẫn đứng.",
+   "image": "seen as a cutaway cross-section of the earth (like a school diagram drawn in flat cartoon style): the green surface with trees and houses on top, red-brown earth below: a bomb exploding on the surface with a big flat orange blast, and just below a small tunnel stays whole, its round walls intact, a little dust falling inside. Nobody in the scene: no people, no figures, no faces.",
+   "video": "omni"
+  },
+  {
+   "narration": "Khi người Mỹ đến, những đường hầm ấy đã có gần hai mươi năm.",
+   "image": "Underground, warm lamp light: the farmer, now older, sits in a finished tunnel room, gently touching the smooth wall, proud and quiet; old tools hang on a peg.",
+   "characters": [
+    "nong-dan"
+   ]
+  },
+  {
+   "narration": "Đến giữa những năm 1960, địa đạo có ba tầng.",
+   "image": "seen as a cutaway cross-section of the earth (like a school diagram drawn in flat cartoon style): the green surface with trees and houses on top, red-brown earth below, big clear diagram: three levels of tunnels stacked one above the other, joined by small vertical shafts and trapdoors, small figures crawling in them; every person wears black ba ba peasant clothes and a checkered scarf, NO green uniforms, NO helmets, NO caps. Keep the top quarter of the frame simple (sky, treetops, earth or darkness), room for a big title.",
+   "title": "3 TẦNG",
+   "characters": [
+    "du-kich-nam"
+   ],
+   "camera": {
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.3,
+      "z": 1.25
+     },
+     {
+      "t": 1,
+      "x": 0.5,
+      "y": 0.7,
+      "z": 1.25
+     }
+    ],
+    "ease": "inout"
+   }
+  },
+  {
+   "narration": "Tầng trên sâu chừng ba mét, cho người chiến đấu.",
+   "image": "The top tunnel level: the young male guerrilla crouches by a small firing hole near the surface, rifle ready, a slit of daylight above him.",
+   "characters": [
+    "du-kich-nam"
+   ]
+  },
+  {
+   "narration": "Tầng giữa sâu sáu mét, cho người nghỉ và người bị thương.",
+   "image": "The middle level: a small earthen room lit by an oil lamp, a wounded young man lying on a bamboo mat with a bandaged arm, the woman guerrilla giving him water from a bowl.",
+   "characters": [
+    "du-kich-nu"
+   ]
+  },
+  {
+   "narration": "Tầng dưới cùng sâu tám đến mười mét.",
+   "image": "The deepest level: a very deep narrow shaft going down into darkness, a bamboo ladder, the woman guerrilla climbing down with a lamp, the earth walls very thick.",
+   "characters": [
+    "du-kich-nu"
+   ]
+  },
+  {
+   "narration": "Dưới đất có phòng chỉ huy, kho vũ khí, cả bệnh xá.",
+   "image": "Underground rooms in a row, cutaway view: a command room with a wooden table and a hand-drawn map (no letters), a storeroom with rifles and ammunition boxes, a small first-aid room with bottles and bandages.",
+   "characters": [
+    "du-kich-nam"
+   ]
+  },
+  {
+   "narration": "Dài bao nhiêu? Có nguồn ghi hơn hai trăm, có nguồn ghi hơn hai trăm năm mươi cây số.",
+   "image": "Aerial flat cartoon view of the Cu Chi countryside with a red dashed line of tunnels winding on and on across fields, villages and forests to the horizon. Nobody in the scene: no people, no figures, no faces. Keep the top quarter of the frame simple (sky, treetops, earth or darkness), room for a big title.",
+   "title": "DÀI BAO NHIÊU?"
+  },
+  {
+   "narration": "Sử chép khác nhau. Chỉ một điều chắc chắn: từng mét ấy đều đào bằng tay.",
+   "image": "Close-up: the woman guerrilla's hands holding a short hoe, digging one more scoop of red earth in lamp light, her face focused and patient.",
+   "characters": [
+    "du-kich-nu"
+   ]
+  },
+  {
+   "narration": "Người dưới hầm thở qua những lỗ thông hơi nhỏ.",
+   "image": "Inside a tunnel: the young guerrilla lies resting, breathing fresh air that comes down a thin bamboo pipe from the surface; a thin beam of light through the pipe.",
+   "characters": [
+    "du-kich-nam"
+   ],
+   "video": "omni"
+  },
+  {
+   "narration": "Trên mặt đất, lỗ thông hơi được đắp thành… ụ mối.",
+   "image": "On the surface in the forest: an ordinary-looking reddish termite mound among the trees, and in a cutaway a thin air pipe hidden inside it going down to a tunnel. Nobody in the scene: no people, no figures, no faces. Keep the top quarter of the frame simple (sky, treetops, earth or darkness), room for a big title.",
+   "camera": {
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1
+     },
+     {
+      "t": 0.45,
+      "x": 0.5,
+      "y": 0.55,
+      "z": 1.4
+     },
+     {
+      "t": 1,
+      "x": 0.5,
+      "y": 0.55,
+      "z": 1.442
+     }
+    ],
+    "ease": "out"
+   }
+  },
+  {
+   "narration": "Nấu ăn thì khói dễ lộ, nên khói được dẫn qua nhiều ngăn, tan ra như sương sớm.",
+   "image": "Underground kitchen: the woman guerrilla cooks rice on a clay stove; the smoke goes into a long low earthen channel with several small chambers, and far away on the surface it comes out as faint thin mist over the grass.",
+   "characters": [
+    "du-kich-nu"
+   ]
+  },
+  {
+   "narration": "Còn hàng nghìn giỏ đất đào lên thì đi đâu? Câu trả lời, Vy để dành đến cuối.",
+   "image": "A small heap of woven bamboo baskets full of red earth piled in a tunnel, more baskets stacked behind, lamp light; a big curious feeling: where does all this earth go? Nobody in the scene: no people, no figures, no faces. Keep the top quarter of the frame simple (sky, treetops, earth or darkness), room for a big title.",
+   "title": "ĐẤT ĐI ĐÂU?"
+  },
+  {
+   "narration": "Ngày 8 tháng 1 năm 1966, chiến dịch bắt đầu ở rừng Hố Bò.",
+   "image": "Helicopters landing in a forest clearing, American soldiers of 1966: olive jungle fatigues, M1 helmets with plain olive covers, M16 rifles and Australian soldiers of 1966: jungle-green uniforms, soft bush hats jumping out and spreading into the Ho Bo woods near Cu Chi in 1966: dense tropical forest of tall green trees and tangled undergrowth on flat red-brown laterite earth, red dust swirling. Keep the top quarter of the frame simple (sky, treetops, earth or darkness), room for a big title.",
+   "title": "8/1/1966",
+   "characters": [
+    "linh-my"
+   ],
+   "camera": {
+    "whip": {
+     "dir": "left",
+     "dur": 0.3
+    },
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1.07
+     },
+     {
+      "t": 1,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1
+     }
+    ]
+   }
+  },
+  {
+   "narration": "Họ biết dưới chân mình có hầm. Nhưng miệng hầm ở đâu?",
+   "image": "An American soldier stands on the forest floor scratching his helmet, looking around, puzzled; under his boots, seen as a cutaway cross-section of the earth (like a school diagram drawn in flat cartoon style): the green surface with trees and houses on top, red-brown earth below, a tunnel runs right beneath him.",
+   "characters": [
+    "linh-my"
+   ]
+  },
+  {
+   "narration": "Miệng hầm chỉ vừa một người lọt, phủ lá khô lên trên.",
+   "image": "Close-up of the forest floor: a small square wooden trapdoor only one person wide, perfectly covered with dry brown leaves and twigs, almost invisible. Nobody in the scene: no people, no figures, no faces."
+  },
+  {
+   "narration": "Họ bơm nước xuống. Nước chảy mãi… mà hầm không ngập.",
+   "image": "seen as a cutaway cross-section of the earth (like a school diagram drawn in flat cartoon style): the green surface with trees and houses on top, red-brown earth below: on the surface soldiers pump water from a hose into a hole; below, the water just spreads thinly into a long winding tunnel and soaks into the earth, nowhere near filling it.",
+   "characters": [
+    "linh-my"
+   ]
+  },
+  {
+   "narration": "Họ thả hơi cay và khói xuống miệng hầm.",
+   "image": "A soldier wearing a gas mask drops a smoking grey canister into a tunnel opening, thick white smoke curling out around him.",
+   "characters": [
+    "linh-my"
+   ],
+   "video": "omni"
+  },
+  {
+   "narration": "Họ cho chó săn đánh hơi từng lỗ thông hơi.",
+   "image": "A German shepherd tracker dog with its nose at a termite mound, an American soldier holding the leash and leaning in, hopeful.",
+   "characters": [
+    "linh-my"
+   ]
+  },
+  {
+   "narration": "Theo lời kể lại, du kích đặt xà phòng và áo lính Mỹ cạnh lỗ thông hơi.",
+   "image": "At night by a termite mound: the woman guerrilla carefully places a bar of soap and a folded olive American army shirt next to the air hole, looking around quietly.",
+   "characters": [
+    "du-kich-nu"
+   ]
+  },
+  {
+   "narration": "Chó ngửi thấy mùi quen, tưởng đó là mùi phe mình.",
+   "image": "Daytime: the tracker dog sniffs the soap and the olive shirt next to the termite mound, wags its tail happily and walks away; the handler shrugs.",
+   "characters": [
+    "linh-my"
+   ]
+  },
+  {
+   "narration": "Cuối cùng, họ phải cho người chui xuống.",
+   "image": "An American officer points down at a tunnel entrance; a small soldier next to it swallows hard, looking down into the dark hole.",
+   "characters": [
+    "chuot-cong",
+    "linh-my"
+   ]
+  },
+  {
+   "narration": "Người Mỹ gọi những người lính ấy là \"chuột cống\".",
+   "image": "The small tunnel-rat soldier squeezing head first into a narrow tunnel opening, only his upper body inside, his boots sticking out, flashlight beam ahead. Keep the top quarter of the frame simple (sky, treetops, earth or darkness), room for a big title.",
+   "title": "CHUỘT CỐNG",
+   "characters": [
+    "chuot-cong"
+   ]
+  },
+  {
+   "narration": "Họ chọn người nhỏ con, chỉ mang một khẩu súng ngắn và một cây đèn pin.",
+   "image": "Full-body view: the small tunnel-rat soldier stands ready beside a tunnel hole holding only a pistol and a small flashlight, much smaller than the big soldiers around him.",
+   "characters": [
+    "chuot-cong",
+    "linh-my"
+   ]
+  },
+  {
+   "narration": "Dưới đó tối, nóng, hầm hẹp đến mức phải bò.",
+   "image": "inside a Cu Chi tunnel: a very narrow, low tunnel with rounded walls of red-brown laterite clay showing hoe marks, only wide enough for one crawling person: the tunnel-rat soldier crawling on his elbows in the dark, sweat on his face, the flashlight beam lighting a short stretch of red clay ahead.",
+   "characters": [
+    "chuot-cong"
+   ],
+   "video": "omni"
+  },
+  {
+   "narration": "Mỗi khúc quanh là một lần không biết điều gì đang chờ.",
+   "image": "inside a Cu Chi tunnel: a very narrow, low tunnel with rounded walls of red-brown laterite clay showing hoe marks, only wide enough for one crawling person: a sharp blind turn ahead lit by the flashlight, total darkness beyond the corner; the soldier freezes, eyes wide.",
+   "characters": [
+    "chuot-cong"
+   ]
+  },
+  {
+   "narration": "Ngày thứ tư của chiến dịch, một hạ sĩ công binh người Úc chui xuống một hầm.",
+   "image": "The Australian engineer corporal pulls his gas mask over his face and lowers himself into a tunnel opening in the forest, other Australian soldiers of 1966: jungle-green uniforms, soft bush hats watching.",
+   "characters": [
+    "ha-si-uc"
+   ]
+  },
+  {
+   "narration": "Hầm hẹp dần. Anh bị kẹt.",
+   "image": "inside a Cu Chi tunnel: a very narrow, low tunnel with rounded walls of red-brown laterite clay showing hoe marks, only wide enough for one crawling person: the tunnel narrows; the Australian corporal is stuck, shoulders pressed between the clay walls, struggling.",
+   "characters": [
+    "ha-si-uc"
+   ]
+  },
+  {
+   "narration": "Trong lúc cố thoát ra, chiếc mặt nạ phòng độc bị tuột.",
+   "image": "inside a Cu Chi tunnel: a very narrow, low tunnel with rounded walls of red-brown laterite clay showing hoe marks, only wide enough for one crawling person: close-up of the Australian corporal twisting to get free, his rubber gas mask slipping off his face and hanging loose.",
+   "characters": [
+    "ha-si-uc"
+   ]
+  },
+  {
+   "narration": "Khói và hơi cay, do chính phe anh thả xuống, tràn đầy khúc hầm.",
+   "image": "inside a Cu Chi tunnel: a very narrow, low tunnel with rounded walls of red-brown laterite clay showing hoe marks, only wide enough for one crawling person: thick white smoke filling the narrow tunnel, rolling toward the camera, the flashlight beam blurred in the smoke; no face visible. Nobody in the scene: no people, no figures, no faces.",
+   "video": "omni"
+  },
+  {
+   "narration": "Một người đồng đội chui xuống cứu. Một lần, hai lần… bốn lần.",
+   "image": "At the tunnel opening: another young Australian soldier climbing down into the hole again, exhausted, sweat on his face, comrades holding a rope."
+  },
+  {
+   "narration": "Anh ấy bị lệnh rút lên trước khi kéo được bạn ra.",
+   "image": "At the tunnel opening in the forest, ONLY Australian soldiers in jungle-green uniforms and soft bush hats: an Australian officer grips the shoulder of the exhausted rescuer and pulls him back out; the rescuer looks back down into the hole, heartbroken. No Vietnamese people, no civilians, no conical hats in this scene."
+  },
+  {
+   "narration": "Người hạ sĩ chết ngạt dưới lòng đất Củ Chi.",
+   "image": "The empty tunnel opening in the forest, a lone flashlight lying switched on at the edge, its beam pointing into the dark hole; quiet, grey light. Nobody in the scene: no people, no figures, no faces.",
+   "camera": {
+    "black": 0.5,
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1
+     },
+     {
+      "t": 1,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1.06
+     }
+    ]
+   }
+  },
+  {
+   "narration": "Dưới lòng đất ấy, phe nào cũng có những người không trở lên.",
+   "image": "Wide, sombre view: dusk over the forest of Cu Chi, the red earth with several dark tunnel openings, long shadows; nobody there. Nobody in the scene: no people, no figures, no faces."
+  },
+  {
+   "narration": "Thứ mang xuống để săn người, lại giết chính người mang nó.",
+   "image": "A rubber gas mask lying abandoned beside a smoke canister at the edge of a tunnel opening, a thin wisp of smoke still curling up. Nobody in the scene: no people, no figures, no faces.",
+   "video": "omni"
+  },
+  {
+   "narration": "Chiến dịch kết thúc sau một tuần, thu được khoảng một triệu rưỡi trang tài liệu.",
+   "image": "Inside an army tent: tall stacks of captured papers and documents (blank pages) piled on folding tables, a soldier sorting them, piles everywhere.",
+   "characters": [
+    "linh-my"
+   ]
+  },
+  {
+   "narration": "Nhưng địa đạo chỉ bị phá được một phần.",
+   "image": "seen as a cutaway cross-section of the earth (like a school diagram drawn in flat cartoon style): the green surface with trees and houses on top, red-brown earth below: a short section of tunnel collapsed and blown in on the left, but on the right the long network continues untouched far into the distance. Nobody in the scene: no people, no figures, no faces."
+  },
+  {
+   "narration": "Cũng đầu năm 1966, Sư đoàn 25 bộ binh Mỹ dựng căn cứ ở Củ Chi.",
+   "image": "Wide aerial view of the big American base at Cu Chi in 1966: flat cleared red-brown earth, rows of olive army tents and tin-roofed wooden huts, sandbag bunkers, a tall wooden watchtower, several rows of coiled barbed wire fences, a long airstrip, big olive-drab CH-47 Chinook twin-rotor transport helicopters (long fuselage, one rotor at each end), no markings on the airstrip, a big blank wooden sign at the main gate. Nobody in the scene: no people, no figures, no faces. Keep the top quarter of the frame simple (sky, treetops, earth or darkness), room for a big title.",
+   "title": "SƯ ĐOÀN 25",
+   "camera": {
+    "whip": {
+     "dir": "right",
+     "dur": 0.3
+    },
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1.07
+     },
+     {
+      "t": 1,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1
+     }
+    ]
+   }
+  },
+  {
+   "narration": "Căn cứ có đường băng, có trực thăng, có nhiều lớp hàng rào dây thép gai.",
+   "image": "Close view of the base perimeter: several rows of coiled barbed wire, a sandbag bunker, a watchtower with a soldier, helicopters landing behind.",
+   "characters": [
+    "linh-my"
+   ]
+  },
+  {
+   "narration": "Họ dựng nó gần địa đạo, có chỗ ngay trên địa đạo.",
+   "image": "seen as a cutaway cross-section of the earth (like a school diagram drawn in flat cartoon style): the green surface with trees and houses on top, red-brown earth below: the American base with tents and helicopters on the surface, and right beneath its edge the old tunnels still running through the red earth. Nobody in the scene: no people, no figures, no faces."
+  },
+  {
+   "narration": "Ban ngày, lính Mỹ đi lại trên mặt đất.",
+   "image": "Daytime in the base: American soldiers walking between tents carrying crates, one drinking from a canteen, relaxed.",
+   "characters": [
+    "linh-my"
+   ]
+  },
+  {
+   "narration": "Dưới chân họ, những đường hầm vẫn còn đó.",
+   "image": "seen as a cutaway cross-section of the earth (like a school diagram drawn in flat cartoon style): the green surface with trees and houses on top, red-brown earth below: soldiers' boots walking on the surface at the top, and a few metres below the young guerrilla crawling quietly through a tunnel, looking up.",
+   "characters": [
+    "du-kich-nam"
+   ]
+  },
+  {
+   "narration": "Giống như người đi săn dựng lều ngay trên hang con mồi.",
+   "image": "A comic metaphor scene: a hunter in a pith helmet pitching his tent right on top of a burrow, while below in a cutaway a clever little mole family looks up at the tent pegs. Nobody in the scene: no people, no figures, no faces."
+  },
+  {
+   "narration": "Tháng 1 năm 1967, họ đổi cách.",
+   "image": "An American general's planning tent: officers lean over a table map (no letters), one draws a big circle with a red marker; serious faces. Keep the top quarter of the frame simple (sky, treetops, earth or darkness), room for a big title.",
+   "title": "1/1967",
+   "characters": [
+    "linh-my"
+   ],
+   "camera": {
+    "whip": {
+     "dir": "left",
+     "dur": 0.3
+    },
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1.07
+     },
+     {
+      "t": 1,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1
+     }
+    ]
+   }
+  },
+  {
+   "narration": "Không tìm từng miệng hầm nữa. Họ phá luôn mặt đất phía trên.",
+   "image": "Low angle: a line of huge yellow-and-olive armoured bulldozers with a giant sharp front blade (Rome plows) advancing over a forest, trees falling, red earth churned up behind them. Nobody in the scene: no people, no figures, no faces."
+  },
+  {
+   "narration": "Bên kia sông Sài Gòn, làng Bến Súc nằm trong vùng họ gọi là \"Tam giác sắt\".",
+   "image": "Wide view of Ben Suc, a large Vietnamese village on the bank of the Saigon River in 1967: thatched and tiled houses, fruit gardens, coconut palms, wooden boats at the river bank on a calm morning, the wide brown Saigon River in the foreground, helicopters appearing far in the sky. Keep the top quarter of the frame simple (sky, treetops, earth or darkness), room for a big title."
+  },
+  {
+   "narration": "Gần sáu nghìn người dân bị đưa đi bằng xe tải, thuyền và trực thăng.",
+   "image": "Villagers of Ben Suc, old people, women and children with bundles and baskets, being made to climb onto army trucks and boats by soldiers; sad faces, a child holding a chicken.",
+   "title": "BẾN SÚC",
+   "characters": [
+    "linh-my"
+   ]
+  },
+  {
+   "narration": "Rồi cả làng bị san phẳng, từ nhà cửa đến vườn tược.",
+   "image": "Ben Suc flattened: bulldozers pushing down thatched houses and fruit trees, only broken posts and churned earth left. Nobody in the scene: no people, no figures, no faces."
+  },
+  {
+   "narration": "Thuốc nổ được đặt xuống những đường hầm dưới làng.",
+   "image": "seen as a cutaway cross-section of the earth (like a school diagram drawn in flat cartoon style): the green surface with trees and houses on top, red-brown earth below: soldiers placing crates of explosives into tunnel openings under the ruined village, wires running back.",
+   "characters": [
+    "linh-my"
+   ]
+  },
+  {
+   "narration": "Những chiếc xe ủi khổng lồ cạo trụi từng cánh rừng.",
+   "image": "Wide: a forest being scraped bare by many huge yellow-and-olive armoured bulldozers with a giant sharp front blade (Rome plows) working side by side, leaving a huge empty field of red earth. Nobody in the scene: no people, no figures, no faces."
+  },
+  {
+   "narration": "Trên bản đồ của họ, Bến Súc không còn nữa.",
+   "image": "Close-up of a military map (no letters) on a table: a village symbol crossed out with a thick red X, an officer's hand with a marker. Only hands visible, no faces."
+  },
+  {
+   "narration": "Muốn phá hầm, họ đã phải phá cả một ngôi làng.",
+   "image": "The empty red-earth plain where Ben Suc stood, a single broken house post standing, the river behind; silence. Nobody in the scene: no people, no figures, no faces."
+  },
+  {
+   "narration": "Nhưng địa đạo không nằm dưới một làng. Nó nằm dưới cả một vùng đất.",
+   "image": "seen as a cutaway cross-section of the earth (like a school diagram drawn in flat cartoon style): the green surface with trees and houses on top, red-brown earth below, very wide: one small flattened patch on the surface, but under the whole landscape of villages and forests the tunnel network spreads on and on in every direction. Nobody in the scene: no people, no figures, no faces."
+  },
+  {
+   "narration": "Họ phá được một làng. Họ không phá hết được cả vùng đất.",
+   "image": "Two-part picture: on the left one flattened village; on the right a vast green countryside with many villages and palm trees stretching to the horizon. Nobody in the scene: no people, no figures, no faces."
+  },
+  {
+   "narration": "Rạng sáng ngày 26 tháng 2 năm 1969.",
+   "image": "Night, before dawn: the big American base at Cu Chi in 1966: flat cleared red-brown earth, rows of olive army tents and tin-roofed wooden huts, sandbag bunkers, a tall wooden watchtower, several rows of coiled barbed wire fences, a long airstrip under a dark navy sky, searchlights, the outline of big olive-drab CH-47 Chinook twin-rotor transport helicopters (long fuselage, one rotor at each end), no markings on the airstrip. Nobody in the scene: no people, no figures, no faces. Keep the top quarter of the frame simple (sky, treetops, earth or darkness), room for a big title.",
+   "title": "26/2/1969",
+   "camera": {
+    "black": 0.4,
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1
+     },
+     {
+      "t": 1,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1.06
+     }
+    ]
+   }
+  },
+  {
+   "narration": "Ba năm sau chiến dịch đầu tiên, căn cứ Củ Chi vẫn sáng đèn.",
+   "image": "Night: the base lit by flat yellow lamps and floodlights, a bored sentry yawning in the watchtower.",
+   "characters": [
+    "linh-my"
+   ]
+  },
+  {
+   "narration": "Đặc công vượt qua hàng rào, áp sát đường băng.",
+   "image": "Night: Vietnamese sappers in black shorts, faces smeared dark, cutting through barbed wire with cutters and slipping toward the airstrip, low to the ground."
+  },
+  {
+   "narration": "Những khối thuốc nổ được gài vào những chiếc trực thăng hai cánh quạt.",
+   "image": "Night: close-up of hands placing a small canvas satchel charge under the belly of a Chinook helicopter. Only hands visible, no faces."
+  },
+  {
+   "narration": "Đến sáng, chín chiếc nằm cháy rụi trên đường băng.",
+   "image": "Dawn: a row of burnt-out big olive-drab CH-47 Chinook twin-rotor transport helicopters (long fuselage, one rotor at each end), no markings on the airstrip, black skeletons, smoke still rising; American soldiers standing in shock with hands on their helmets. Keep the top quarter of the frame simple (sky, treetops, earth or darkness), room for a big title.",
+   "title": "9 TRỰC THĂNG",
+   "characters": [
+    "linh-my"
+   ]
+  },
+  {
+   "narration": "Ba năm săn lùng. Phía bên kia vẫn ở đó, ngay sát hàng rào.",
+   "image": "Just outside the barbed wire at dawn: tall grass and a quiet termite mound, and in a cutaway the guerrilla resting in a tunnel just below.",
+   "characters": [
+    "du-kich-nam"
+   ]
+  },
+  {
+   "narration": "Tháng 2 năm 1970, Sư đoàn 25 rời căn cứ Củ Chi.",
+   "image": "Army trucks and helicopters leaving the base, tents being taken down, empty sandbag bunkers left behind. Nobody in the scene: no people, no figures, no faces."
+  },
+  {
+   "narration": "Vậy đủ mọi thứ trong tay, vì sao họ vẫn không xóa nổi địa đạo?",
+   "image": "seen as a cutaway cross-section of the earth (like a school diagram drawn in flat cartoon style): the green surface with trees and houses on top, red-brown earth below, summary picture: helicopters, bulldozers, dogs and bombers on top; the calm tunnel network with small figures below. Keep the top quarter of the frame simple (sky, treetops, earth or darkness), room for a big title."
+  },
+  {
+   "narration": "Vì đất Củ Chi khô lại cứng như bê tông.",
+   "image": "Close-up of a dry red laterite tunnel wall, hard as concrete, a shell fragment bouncing off it. Nobody in the scene: no people, no figures, no faces."
+  },
+  {
+   "narration": "Vì từng mẹo nhỏ, từ ụ mối đến miếng xà phòng, đều do người dân nghĩ ra.",
+   "image": "Collage in one flat picture: a termite mound with a hidden air pipe, a bar of soap and an olive shirt, a leaf-covered trapdoor, a clay stove; the woman guerrilla smiling in the middle.",
+   "characters": [
+    "du-kich-nu"
+   ]
+  },
+  {
+   "narration": "Và vì địa đạo không phải một công trình. Nó là cả những ngôi làng nối nhau dưới đất.",
+   "image": "seen as a cutaway cross-section of the earth (like a school diagram drawn in flat cartoon style): the green surface with trees and houses on top, red-brown earth below: a row of villages on the surface with families and houses, and under each house a tunnel, all joined together into one network. Nobody in the scene: no people, no figures, no faces."
+  },
+  {
+   "narration": "Máy móc tìm được miệng hầm. Nhưng không tìm được người đã đào nó.",
+   "image": "Split: on the surface a metal detector and a soldier finding a trapdoor; below, villagers' hands holding hoes and baskets, the people who dug it.",
+   "characters": [
+    "linh-my"
+   ]
+  },
+  {
+   "narration": "Còn những giỏ đất đào lên, Vy hẹn trả lời từ đầu?",
+   "image": "The heap of woven bamboo baskets full of red earth again, now carried out of a tunnel at night by the woman guerrilla.",
+   "characters": [
+    "du-kich-nu"
+   ]
+  },
+  {
+   "narration": "Người Củ Chi kể, họ đổ xuống chính những hố bom.",
+   "image": "Night: villagers emptying baskets of red earth into a big round bomb crater, smoothing it flat.",
+   "characters": [
+    "du-kich-nu",
+    "nong-dan"
+   ]
+  },
+  {
+   "narration": "Hố bom của đối phương… lại giấu đất của mình.",
+   "image": "Daylight: the bomb crater now filled and flat, grass growing on it, nothing to see; an American patrol walking past without noticing. Keep the top quarter of the frame simple (sky, treetops, earth or darkness), room for a big title.",
+   "characters": [
+    "linh-my"
+   ],
+   "camera": {
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1
+     },
+     {
+      "t": 0.45,
+      "x": 0.5,
+      "y": 0.6,
+      "z": 1.3
+     },
+     {
+      "t": 1,
+      "x": 0.5,
+      "y": 0.6,
+      "z": 1.3390000000000002
+     }
+    ],
+    "ease": "out"
+   }
+  },
+  {
+   "narration": "Hôm nay, khách khắp nơi cúi người bò qua những khúc hầm ấy.",
+   "image": "Present day: visitors from many countries in colourful modern clothes bending and crawling through a short lit tunnel section, smiling; a guide in a green shirt.",
+   "title": "DI SẢN THẾ GIỚI?"
+  },
+  {
+   "narration": "Tháng 7 năm 2026, địa đạo Củ Chi vào danh sách dự kiến Di sản thế giới.",
+   "image": "Present day: the entrance of the Cu Chi tunnels memorial site, green trees, a big BLANK wooden sign above the entrance, visitors walking in. Keep the top quarter of the frame simple (sky, treetops, earth or darkness), room for a big title."
+  },
+  {
+   "narration": "Còn những chiếc giỏ tre đựng đất năm nào, không ai đếm được đã có bao nhiêu.",
+   "image": "Close-up: one old woven bamboo basket with a little red earth, resting alone on the red ground in soft evening light, a hoe beside it. Nobody in the scene: no people, no figures, no faces."
+  },
+  {
+   "narration": "Cảm ơn bạn đã cùng Vy xuống lòng đất hôm nay. Hẹn gặp lại ở một câu chuyện khác nhé.",
+   "image": "The small dark square tunnel opening from the start, with the wooden trapdoor lid gently closing, warm lamp light glowing through the gap, evening forest around it. Nobody in the scene: no people, no figures, no faces.",
+   "video": "omni"
+  }
+ ]
+}

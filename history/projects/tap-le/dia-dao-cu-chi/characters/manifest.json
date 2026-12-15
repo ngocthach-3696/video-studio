@@ -1,0 +1,20 @@
+{
+ "nong-dan": {
+  "provider": "manual"
+ },
+ "du-kich-nu": {
+  "provider": "manual"
+ },
+ "du-kich-nam": {
+  "provider": "manual"
+ },
+ "linh-my": {
+  "provider": "manual"
+ },
+ "chuot-cong": {
+  "provider": "manual"
+ },
+ "ha-si-uc": {
+  "provider": "manual"
+ }
+}

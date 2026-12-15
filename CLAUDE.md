@@ -25,6 +25,7 @@ Node/FFmpeg portable nằm ở `<ROOT>\tools\node` và `<ROOT>\tools\ffmpeg\bin`
 @.claude/memory/no-pink-blossoms.md
 @.claude/memory/series-character-continuity.md
 @.claude/memory/projects-by-series.md
+@.claude/memory/hyperframes-in-history.md
 
 ## Bối cảnh dự án & lưu ý kỹ thuật
 @.claude/memory/video-studio.md

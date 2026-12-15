@@ -1,0 +1,34 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans Condensed,82,&H00FFFFFF,&H000000FF,&H00000000,&H78000000,-1,0,0,0,100,100,0,0,1,6,3,2,110,110,420,1
+Style: Title,Noto Sans Condensed,120,&H00C8E6F5,&H000000FF,&H0014243A,&H64000000,-1,0,0,0,100,100,0,0,1,7,4,8,60,60,190,1
+Style: Watermark,Noto Sans Condensed,37,&H50E0E0E0,&H000000FF,&H70000000,&H00000000,-1,-1,0,0,100,100,0,0,1,2,0,6,0,162,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:05.30,Title,,0,0,0,,{\fad(120,0)\fs92}ĐỦ MỌI THỨ,\NVẪN KHÔNG TÌM RA
+Dialogue: 1,0:00:05.30,0:00:07.73,Title,,0,0,0,,{\fad(120,0)}CHÓ SĂN
+Dialogue: 1,0:00:07.73,0:00:10.10,Title,,0,0,0,,{\fad(120,0)}HƠI CAY
+Dialogue: 1,0:00:10.10,0:00:13.33,Title,,0,0,0,,{\fad(120,0)}XE ỦI
+Dialogue: 1,0:00:13.33,0:00:16.20,Title,,0,0,0,,{\fad(120,0)}BOM
+Dialogue: 1,0:00:22.33,0:00:26.80,Title,,0,0,0,,{\fad(120,0)}THẾ MÀ…
+Dialogue: 1,0:00:29.67,0:00:34.20,Title,,0,0,0,,{\fad(120,0)\fs92}VÌ SAO\NKHÔNG PHÁ NỔI?
+Dialogue: 1,0:00:37.53,0:00:42.13,Title,,0,0,0,,{\fad(120,0)}CỦ CHI · 1948
+Dialogue: 1,0:01:10.33,0:01:14.20,Title,,0,0,0,,{\fad(120,0)}3 TẦNG
+Dialogue: 1,0:01:26.53,0:01:31.77,Title,,0,0,0,,{\fad(120,0)}DÀI BAO NHIÊU?
+Dialogue: 1,0:01:47.83,0:01:53.33,Title,,0,0,0,,{\fad(120,0)}ĐẤT ĐI ĐÂU?
+Dialogue: 1,0:01:53.33,0:01:58.40,Title,,0,0,0,,{\fad(120,0)}8/1/1966
+Dialogue: 1,0:02:24.37,0:02:27.37,Title,,0,0,0,,{\fad(120,0)}CHUỘT CỐNG
+Dialogue: 1,0:03:16.47,0:03:21.90,Title,,0,0,0,,{\fad(120,0)}SƯ ĐOÀN 25
+Dialogue: 1,0:03:38.67,0:03:42.00,Title,,0,0,0,,{\fad(120,0)}1/1967
+Dialogue: 1,0:03:50.43,0:03:54.47,Title,,0,0,0,,{\fad(120,0)}BẾN SÚC
+Dialogue: 1,0:04:17.87,0:04:21.83,Title,,0,0,0,,{\fad(120,0)}26/2/1969
+Dialogue: 1,0:04:32.53,0:04:36.33,Title,,0,0,0,,{\fad(120,0)}9 TRỰC THĂNG
+Dialogue: 1,0:05:15.10,0:05:18.83,Title,,0,0,0,,{\fad(120,0)}DI SẢN THẾ GIỚI?
