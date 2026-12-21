@@ -36,7 +36,7 @@ Mẫu gần kênh mình nhất: **4, 5, 6, 8** (dọc, 5–6 phút, nhịp nhanh
 - Vắng mặt/cái chết = đồ vật; ẩn dụ = đồ vật vẽ được; nhân vật được tôn kính vẽ rõ mặt, đàng hoàng.
 
 **Chuyển động & camera**
-- 10–13 clip AI mỗi tập (Omni 1.2 Flash từ 2026-11-21), 3–5 clip trong hook, cuối video tối đa 2; mỗi clip một chuyển động chính + một lớp môi trường, camera đứng yên. Báo kế hoạch từng clip và chờ người dùng ok.
+- 10 clip AI mỗi tập (Omni 1.2 Flash; người dùng chốt 2026-12-19), chia 8 clip cho các ảnh ĐẦU video (kéo người xem) + 1 clip ở GIỮA + 1 clip ở CUỐI; mỗi clip một chuyển động chính + một lớp môi trường, camera đứng yên. Báo kế hoạch từng clip và chờ người dùng ok.
 - Nhân vật "diễn" chủ yếu bằng chuỗi 3–5 ảnh cùng bối cảnh đổi tư thế (miễn phí), không bằng clip AI.
 - Ảnh tĩnh: `"motion": "alternate"` (đẩy/kéo 7% xen kẽ). Cảnh TB ≤3 s (tách câu dài bằng `shots`). 6–10 cú máy nhấn mỗi tập (lia, zoom mạnh, whip, rung, cảnh đen), dồn ở hook và nhịp lớn.
 - Bản đồ đường đi: `layers` + `path` (miễn phí).
@@ -281,7 +281,7 @@ Vertical 9:16. Generate exactly 1 image.
 | Mẫu A (95 cảnh) | ~20% | run, buông ống tre, muỗi cắn | rải đều |
 | Mẫu B (398 cảnh) | ~7% | ít | cảnh then chốt |
 | Mẫu K (111 cảnh) | gần như mọi cảnh | nhiều | suốt video |
-Kênh mình chọn ở giữa: **10–13 clip mỗi tập** (người dùng chốt 2026-11-15).
+Kênh mình chọn ở giữa: **10 clip mỗi tập** (2026-11-15 chốt 10–13; 2026-12-19 người dùng hạ còn 10: 8 đầu + 1 giữa + 1 cuối).
 
 ### 3.2 Nhân vật "diễn" bằng chuỗi ảnh (miễn phí, chỉ tốn ảnh Flow)
 - Mỗi câu thoại là một ảnh mới cùng nhân vật, cùng bối cảnh, đổi tư thế và góc máy. Mẫu 4 kể một câu hỏi và một câu đáp bằng 5 ảnh: toàn → cận người hỏi giận "TỘI GÌ?" → đổi góc, người đáp giơ 3 ngón đúng lúc nói "ba chữ" → cận nhếch mép → người hỏi mắt xoắn ốc.
@@ -289,7 +289,7 @@ Kênh mình chọn ở giữa: **10–13 clip mỗi tập** (người dùng ch�
 - Mỗi tập 2–3 chuỗi như vậy (thêm ~6–10 ảnh). Prompt: "Same two characters, same courtyard and lighting as the previous image; now [A] raises three fingers, smug half-smile; [B] glares, sweat drop" (+ "comic motion lines, small dust puff…").
 
 ### 3.3 Clip AI (Flow; Omni 1.2 Flash cho mọi clip từ 2026-11-21, 4 s, 12 credit)
-**Chọn cảnh:** 10–13 clip; **3–5 clip trong hook**, phần còn lại ở nửa đầu và giữa, cuối video tối đa 2. Ưu tiên cảnh then chốt (mở đầu, cú ngoặt, cao trào, cái chết). Bốn nhóm, xếp theo độ an toàn:
+**Chọn cảnh:** 10 clip = **8 clip cho các ảnh đầu video + 1 clip giữa + 1 clip cuối** (người dùng 2026-12-19). Clip giữa và clip cuối đặt vào cảnh then chốt (cú ngoặt, cao trào, cái chết, cảnh kết). Bốn nhóm, xếp theo độ an toàn:
 1. **Môi trường chuyển động, nhân vật gần như yên:** khói, lửa, mưa, sương, cờ, hoa rơi, đèn lồng trong mưa.
 2. **Một động tác nhỏ** 2–3 s: run, giơ ngón tay rồi buông vật, đóng dấu, chớp mắt + giọt mồ hôi.
 3. **Biểu cảm cận mặt:** mắt liếc, chớp mắt, thở.
@@ -374,7 +374,7 @@ Mẫu 8 (140 cảnh): TB 2,46 s, trung vị 2,40 s, 17% ≤1,5 s, 9% >4 s; 10 c�
 - [ ] Cảnh tấn công: mục tiêu trước mặt quân ta, lính nhìn từ sau lưng; hai phe đối mặt nhau.
 
 **6.5 Chuyển động và camera**
-- [ ] 10–13 clip AI, 3–5 trong hook, cuối ≤2; mỗi clip một chuyển động chính + một lớp môi trường.
+- [ ] 10 clip AI = 8 ảnh đầu + 1 giữa + 1 cuối; mỗi clip một chuyển động chính + một lớp môi trường.
 - [ ] Cảnh TB ≤3 s; 6–10 cú máy nhấn; mờ qua đen ≤2 lần.
 
 ---

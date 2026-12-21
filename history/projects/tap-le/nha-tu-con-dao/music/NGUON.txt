@@ -1,0 +1,1 @@
+Nhạc nền: history/assets/music/historical-documentary.mp3 (Pixabay, ViacheslavStarostin, xem assets/music/NGUON.txt). bgm.wav = bash src/build-bgm.sh 364 (video ~355 s + 9 s).

@@ -1,0 +1,29 @@
+{
+ "sinh-vien": {
+  "provider": "manual"
+ },
+ "harkin": {
+  "provider": "manual"
+ },
+ "luce": {
+  "provider": "manual"
+ },
+ "chua-dao": {
+  "provider": "manual"
+ },
+ "linh-gac": {
+  "provider": "manual"
+ },
+ "tu-nhan": {
+  "provider": "manual"
+ },
+ "le-hong-phong": {
+  "provider": "manual"
+ },
+ "vo-thi-sau": {
+  "provider": "manual"
+ },
+ "co-van": {
+  "provider": "manual"
+ }
+}

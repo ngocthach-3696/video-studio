@@ -3,11 +3,19 @@
 - [x] Kịch bản 95 câu, duyệt 2026-12-15 ("ok được rồi đó"). Câu chào tạm A. Nhạc tạm mặc định (historical-documentary).
 - [x] Giọng: xong 95/95 câu (2026-12-15), 1 lần/câu, tổng ~5:33 lời; đã chép sang audio/. Cần nghe lại: s084 (Whisper nghe "biệt giam" thành "Việt Nam"), đuôi ngắn s041 s095.
 - [x] Prompt: characters/make-jobs.mjs (6 nhân vật), build-project.mjs → flow-jobs.json (95 job), project.json.
-- [ ] Ảnh Flow: đang chạy từ 2026-12-16 00:10.
+- [x] Ảnh Flow: XONG 89/89 (2026-12-18). Lô 8 (sheets/lo-08.jpg): 7 ảnh thiếu s089–s095 + vẽ lại s005 s022 s041 s057 s063 (prompt đã sửa, đã soát: s057 đúng 3 nam / 5 nữ). Lô 7 đã xem; vẽ lại s087 (bản đồ giấy da kiểu kho báu → tờ bản đồ bút chì như s009/s041). Ảnh cũ ở images/_thua-v1/.
+- [x] HyperFrames gắn vào (2026-12-18): videos/v2/<id>-hf.mp4 (cắt từ hf-xem-thu.mp4, soát khung đầu/cuối sheets/hf-cat.jpg), build-project.mjs HF[] → scene video "hf", veoAudio false, bỏ chữ lớn s019 s058 s080; images/<id>.jpg = khung cuối của clip (chỉ để engine không báo thiếu ảnh).
+- Lịch sử ảnh Flow:
   - Flow project (2026-12-16): https://flow.google.com/project/bd7c2f88-d81f-433a-babf-c39390f46ef2 (9:16, x1, Nano Banana 2.1), đã điền vào .playwright-mcp/batch-condao.js.
   - Cổng 8771: `bash lot.sh serve` (nền), `bash lot.sh refs`, `bash lot.sh chars` → nhân vật trước, rồi `bash lot.sh next 12` + `bash nextlot.sh lo-NN`.
+  - 2026-12-16 22:16 – 2026-12-17 00:11: Flow chạy lại bình thường, 81 ảnh mới (sheets/lo-01..07.jpg), tổng 82/89 ảnh. Thẻ Flow bị đóng ở s089, người dùng: "mai làm tiếp nhé".
+  - CÒN THIẾU 7 ảnh: s089 s090 s091 s092 s093 s094 s095. lo-07 (s079, s081–s088) CHƯA xem bằng mắt.
+  - VẼ LẠI (sửa prompt trong build-project.mjs trước): s005 (tay áo trắng xắn, không phải nâu), s022 (người tù phải nằm DƯỚI song sắt, lính đi trên đầu), s041 (tay trần/áo trắng ngắn tay, không phải tay áo xanh đậm), s057 (đúng 3 nam một phòng, 5 nữ một phòng), s063 (người tù ở dưới song sắt chỉ lên thùng vôi, không đứng ngoài sân).
+  - lot.sh đã bỏ 6 cảnh HyperFrames khỏi next/missing. Phiên mới: đổi SP, serve, refs, next 12, chạy .playwright-mcp/batch-condao.js.
+  - Câu 15: người dùng đồng ý đổi thành "cách Vũng Tàu gần hai trăm cây số"; đã sửa kich-ban, tts-ngat-nhip, project.json và đọc lại audio/s015.mp3 (3,32 s, 53 credit). HeyGen usage note: KHÔNG gửi (người dùng đồng ý).
+  - CẢNH BÁO: audio-v3/*.mp3 đã xóa, ĐỪNG chạy tts-v3.sh (sẽ đọc lại cả 95 câu).
   - 2026-12-16 00:21: 6/6 nhân vật xong (sheets/nv-1.jpg) + s001. s002 bị Flow báo "hoạt động bất thường" (cùng ngày đã tạo ~100 ảnh Củ Chi) → DỪNG, không lách. todo.json đang xếp s002–s013. Chạy tiếp: bash lot.sh serve, rồi batch-condao.js.
-- [ ] HyperFrames: tập ĐẦU TIÊN áp dụng (người dùng 2026-12-16), 1 bản đồ động + 1–2 cảnh số liệu; cho xem khung thử trước khi render.
+- [x] HyperFrames: tập ĐẦU TIÊN áp dụng (người dùng 2026-12-16), 1 bản đồ động + 1–2 cảnh số liệu; cho xem khung thử trước khi render.
   - 2026-12-16 00:26: dựng xong 6 cảnh, bản xem thử videos/hf-xem-thu.mp4 (28,8 s, không tiếng), CHỜ người dùng duyệt. Nguồn: hyperframes/make-scenes.py (đối số: geojson Natural Earth ne_10m_admin_0_countries) → compositions/. Thứ tự và mốc: ban-do s015 0–4; so-do-1 s019 4–8; so-do-2 s020 8–13; phong-1 s058 13–17,2; phong-2 s059 17,2–23,8; hop-dong s080 23,8–28,8.
   - 2026-12-16 người dùng chê cỡ chữ không đều → IN HOA hết, 2 cỡ (80/56), render lại hf-xem-thu.mp4 → người dùng DUYỆT 6 cảnh ("ok ổn rồi, bữa sau làm tiếp").
   - BỮA SAU: (1) lot.sh: đổi SP sang scratchpad của phiên mới, serve, refs, rồi chạy tiếp ảnh từ s002 (bỏ 6 cảnh HyperFrames s015 s019 s020 s058 s059 s080); (2) cắt + gắn 6 cảnh HyperFrames; (3) hỏi lại câu 15 (Vũng Tàu) và usage note HeyGen, người dùng chưa trả lời. Củ Chi còn bìa + caption.
@@ -15,5 +23,23 @@
   - Khi duyệt: cắt thành videos/v2/sNNN-hf.mp4, thêm vào CLIP_SRC, bỏ chữ lớn của s019 s058 s080 (đã có trong hình); 6 cảnh này không cần ảnh Flow.
   - s015: "cách đất liền gần 200 cây số" chỉ đúng nếu tính từ Vũng Tàu (~185 km, sources.md); bờ gần nhất (cửa sông Hậu) chừng 90 km theo bản đồ. Chờ người dùng quyết sửa lời hay không.
 - 2026-12-16 Dọn: xóa audio-v3/*.mp3 (trùng audio/), sheets/hf-*.jpg. videos/hf-xem-thu.mp4 chỉ có trên máy này (gitignore *.mp4; dựng lại được từ hyperframes/).
-- [ ] Chèn chữ vào bảng trống (danh sách cuối build-project.mjs).
-- [ ] Clip AI (Omni), nhạc nền, render, soát bản render, bìa, caption.
+- [x] Chèn chữ (2026-12-18, chu.sh, bản gốc ở images/_goc-chua-chu/): bản đồ bút chì s009 s041 s087 ("CỔNG 1", "CỔNG 2", "VƯỜN RAU"), s042 ("VƯỜN RAU", "CỬA NHỎ") màu chì #5a5a5a, FONT=NotoSans-Bold (số 1 của Alegreya đọc như chữ I); s074 bìa "LIFE" + "THE TIGER CAGES"; s082 dấu đỏ "MẬT". Để trống có chủ đích: s048 (giấy quá nhỏ), s076 trang tạp chí, băng rôn s028 s029, biển phố s037, trụ cổng s049.
+- [x] Clip AI (2026-12-18, người dùng: "làm 12 clip đi, tập trung vào đoạn đầu"): Omni 1.2 Flash, 12 cảnh / 13 clip / 156 tín dụng: s001 (s001+s001b nối = videos/v2/s001-noi.mp4, 8 s) s002 s003 s004 s007 s008 s013 s014 s016 s022 s027 s032. Prompt videos/v2/mk.mjs, script .playwright-mcp/omni-batch-condao.js (cổng 8773, scratchpad/omni). Tab Flow bị đóng ở s013 (clip đã tạo, tải tay về, không tạo lại); s022 tải hụt lần đầu làm lệch tên file → đã đổi lại theo khung đầu. Đã soát 13 clip (sheets/clips.jpg, sheets/kt-s022.jpg): đúng cảnh, ổn.
+- [x] Nhạc nền: bài mặc định historical-documentary (người dùng 2026-12-18: "từ nay đều dùng mặc định hết"), music/bgm.wav = build-bgm.sh 364 (video ước ~355 s + 9 s).
+- [x] Render 2026-12-18 19:37: final.mp4 351,7 s, 132,2 MB, 95 cảnh (13 cảnh clip AI + 6 HyperFrames). Lần 1 tiêu đề s044 "CÔN SƠN · HÈ 1970" tự xuống dòng để dấu "·" lẻ → kich-ban.md đổi thành "CÔN SƠN | HÈ 1970", render lại. Đã soát: hình 351,73 / tiếng 351,67, 0 chỗ hở tiếng, -15,9 LUFS, nhạc còn tới câu chào rồi tắt dần, logo đủ ở 260 khung quanh 26 điểm cắt clip (sheets/logo-check.jpg), khung toàn video sheets/check.jpg, tiêu đề sheets/kt-title.jpg, Whisper 3 đoạn (0, 205, 335 s) nghe rõ.
+- [ ] Bìa, caption.
+
+## BẢN 2 (viết mới, 2026-12-18): tội ác của Pháp và Mỹ ở Côn Đảo
+- Người dùng (2026-12-18): "kịch bản chưa nói lên tội ác của đế quốc Mỹ… viết mới hoàn toàn". Bản 1 (đã render 19:37, final.mp4) nằm trong commit 54b608c; ảnh/clip/giọng bản 1 cất ở images/_v1, videos/v2/_v1, audio/_v1 (reuse-v1.sh, chạy 1 lần).
+- [ ] Kịch bản 102 câu (kich-ban.md): CHỜ người dùng chốt cả bản. Câu chào 102 = B (2026-12-19).
+- [x] 2026-12-19 người dùng duyệt thêm tội ác (nguồn: sources.md mục "Bổ sung 2026-12-19"): Ma Thiên Lãnh (câu 23–25), phòng "tắm nắng" (36), ly khai + bỏ đói (58–62), sửa câu chào cờ (63). Đã ĐÁNH SỐ LẠI: câu cũ 23–54 → +3, câu cũ 55–94 → +8; đã đổi tên ảnh, _goc-*, videos/v2, HF (s013 s031 s032 s076 s081), Omni (s011 s012 s014 s034 s037 s074), CAMERA/REUSE trong build-project.mjs, lot.sh.
+- [x] Ảnh: XONG 89 ảnh Flow + 5 cảnh HyperFrames (s013 s028 s029 s068 s073) = 94/94 (2026-12-19). Sheets b2-01..06. 8 cảnh bổ sung s023–s025 s058–s062 xong (sheets/b2-07.jpg) → 102/102. s058 tờ giấy ly khai quá nhỏ: để trống có chủ đích. lot.sh collect bỏ qua *_2K.* (ảnh riêng của người dùng từng bị gom nhầm). 41 cảnh dùng lại ảnh bản 1. s090: chị tù đứng thẳng hơi nhỏ trong khung, tạm giữ.
+- [x] Clip: 6 Omni dùng lại (s011 s012 s014 s031 s034 s066) + 5 HyperFrames.
+- [ ] Giọng: audio/ đang TRỐNG; tts-ngat-nhip.txt VẪN LÀ BẢN 1, phải viết bản ngắt nhịp mới từ kich-ban.md. Chỉ đọc 94 câu khi người dùng chốt kịch bản (1 lần/câu).
+- [ ] Chèn chữ biển/bảng trống, chọn thêm clip AI (đầu + giữa), bgm, render, soát, bìa, caption.
+- [x] Giọng bản 2 (2026-12-19): tts-ngat-nhip.txt 102 dòng (7.071 ký tự), tts-v3.sh đọc 1 lần/câu, 0 lỗi, đã chép audio-v3/sNNN.mp3 → audio/. Whisper thấp (s008 s016 s054 s055 s063 s076 s077 s079 s082 s084 s086): đã soát bản ghi, chỉ là nghe sai giọng Bắc/tên riêng, đủ chữ cuối, có lặng ở đuôi → giữ. Log bản 1: audio-v3/log-v1.txt.
+- [x] Clip Omni bản 2: 6 mới (s001 s005 s008 s019 s049 s069) + 3 clip nối (s012b s069b s074b → videos/v2/sNNN-noi.mp4, 8 s) + 6 cũ = 12 cảnh có clip AI, 9 × 12 = 108 tín dụng hôm nay. Prompt videos/v2/mk-b2.mjs (id gửi Flow "b2-sNNN"). s049: Omni thêm vài vệt khói xoăn trên trời, vẫn dùng. Flow: bảng "Tác nhân Flow" bật lại làm ẩn nút cài đặt → tắt công tắc "Tác nhân Flow" rồi chọn Video/Khung hình.
+- [x] Chèn chữ: s016 biển cổng "NHÀ TÙ CÔN ĐẢO" (chu.sh, CANVAS=2000 khi chữ dài). Để trống có chủ đích (giấy quá nhỏ): s029 s042 s046 s047 s058 s086.
+- [x] Nhạc: build-bgm.sh 462 (video ước ~453 s + 9).
+- [x] Render bản 2 (2026-12-19 15:23): final.mp4 449,4 s, 165,5 MB, 102 cảnh (12 cảnh clip Omni, 5 HyperFrames), 15,4 phút. Soát: hình 449,40 / tiếng 449,34, 0 chỗ hở tiếng, -16,0 LUFS, nhạc còn tới câu chào rồi tắt dần, logo đủ ở 29 điểm cắt (sheets/logo-check.jpg), khung toàn video sheets/check.jpg, Whisper 4 đoạn (2, 150, 300, 438 s) nghe rõ. s001 s005 s076 s081: clip ngắn hơn câu → chuyển hình sớm (J-cut, clipSpeed original).
+- [x] Bìa (2026-12-21): thumbnail/BIA-CHON.jpg, người dùng chọn nền 3 (s036 chuồng cọp nắng/mưa, mk-nen.py s036 380), "NHÀ TÙ CÔN ĐẢO / ĐỊA NGỤC TRẦN GIAN", phụ đề "Hai đời chủ ngục, Pháp rồi Mỹ, / vẫn không bẻ gãy được ý chí." So sánh: thumbnail/so-sanh-nen.jpg (s034, s096, s036). caption.txt = phụ đề + #VyKeChuyenSu #ConDao #LichSuVietNam (chờ người dùng duyệt).

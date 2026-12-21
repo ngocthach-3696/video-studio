@@ -41,3 +41,18 @@ Ký hiệu dùng trong kich-ban.md. ⚠ = cần kiểm thêm trước khi chốt
 - Ngô Gia Tự mất tích khi vượt ngục bằng bè (chưa tìm được nguồn).
 - Con số "hơn 20.000 mộ ở Hàng Dương" [HD] (một nguồn, ước tính); Võ Thị Sáu, Lê Hồng Phong (chủ đề riêng, có thể làm tập khác).
 - Cảnh hỏi cung trong lời bà Mười Đào [BVH] (không phải lời các sinh viên).
+
+## Bổ sung 2026-12-19 (tìm cho câu đề xuất, CHƯA vào kịch bản)
+| Mã | Nguồn |
+|---|---|
+| [MTL] | Khu di tích Côn Đảo "Ma Thien Lanh bridge" – https://condao.com.vn/en/news/historical-sites/ma-thien-lanh-bridge-an-exciting-visiting-site-611.html ; Việt Báo – https://vietbao.vn/cay-cau-rung-ron-o-con-dao-don-khach-tro-lai-572941.html |
+| [BNA] | Báo Nghệ An 24/7/2017 "Địa ngục trần gian Côn Đảo" – https://baonghean.vn/en/dia-nguc-tran-gian-con-dao-10142362.html |
+| [ND] | Nhân Dân "Địa ngục trần gian và vùng ký ức bi tráng" – https://nhandan.vn/dia-nguc-tran-gian-va-vung-ky-uc-bi-trang-post958055.html |
+| [BRVT] | Bảo tàng Bà Rịa–Vũng Tàu "Đấu tranh chống ly khai của tù chính trị qua tư liệu Nhà tù Côn Đảo" – https://www.baotangbrvt.org.vn/dau-tranh-chong-ly-khai-cua-tu-chinh-tri-qua-tu-lieu-nha-tu-con-dao/ |
+| [VTCD] | "Đấu tranh bảo vệ khí tiết ở nhà tù Côn Đảo thời chống Mỹ" – https://vetaucondao.vn/dau-tranh-bao-ve-khi-tiet-o-nha-tu-con-dao-thoi-chong-my/ |
+| [XN] | Xưa & Nay số 303 (3/2008), qua VUSTA "Chi bộ Đảng ở Côn Đảo" – https://vusta.vn/chi-bo-dang-o-con-dao-them-mot-tu-lieu-ve-lich-su-nha-tu-con-dao-thoi-chong-my-cuu-nuoc-p75364.html |
+
+- Ma Thiên Lãnh: tù xây từ 1930 để Pháp khai thác gỗ, đá; chết vì đói, nước độc, cây đổ đá đè, lao động nặng, bị đánh; "khoảng 356 người chết khi mới xong hai mố cầu", con số do chính tù tính [MTL].
+- Phòng "tắm nắng": 60 phòng không mái của khu chuồng cọp Phú Tường (Pháp xây 1940), tù bị phơi nắng mưa [BNA]; ngày nắng bị phơi, bị dội nước và vôi đến chảy máu mũi, máu miệng (lời bà Hoàng Thị Khánh) [ND].
+- Ly khai: từ 1957 (tháng 4 [XN] hay tháng 5 [VTCD]) ép ký ly khai, chào cờ ba que, hô "Đả đảo Hồ Chí Minh" [VTCD][BRVT]; "chiến dịch chày vồ" 3/1959, lôi xuống hầm đá [BRVT]; còng cả tay chân [VTCD]; "trên 500 chiến sĩ đã ngã xuống" đến 1961 [BRVT] (VTCD: "hàng trăm"); 4/1960 hơn 1.000 tù Trại I bị đánh rã, còn 59 người, tất cả vào chuồng cọp [BRVT][VTCD]; Lưu Chí Hiếu hy sinh ở chuồng cọp 24/12/1961 [BRVT] (VTCD: tuyệt thực đến chết).
+- Đói: "mỗi ngày chỉ được ăn 1 bát cơm với muối trắng"; từ 6/1958 "trên 250 người tù bị chết đói và bệnh tật" [XN]; gạo hẩm, mắm thối [BRVT]; 1968 cai ngục: "Muốn ăn rau phải chịu chào cờ quốc gia" [VTCD].
