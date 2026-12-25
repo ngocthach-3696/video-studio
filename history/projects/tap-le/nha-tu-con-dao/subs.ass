@@ -1,0 +1,44 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans Condensed,82,&H00FFFFFF,&H000000FF,&H00000000,&H78000000,-1,0,0,0,100,100,0,0,1,6,3,2,110,110,420,1
+Style: Title,Noto Sans Condensed,120,&H00C8E6F5,&H000000FF,&H0014243A,&H64000000,-1,0,0,0,100,100,0,0,1,7,4,8,60,60,190,1
+Style: Watermark,Noto Sans Condensed,37,&H50E0E0E0,&H000000FF,&H70000000,&H00000000,-1,-1,0,0,100,100,0,0,1,2,0,6,0,162,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:04.00,Title,,0,0,0,,{\fad(120,0)\fs92}ĐẢO XANH,\NNGỤC TỐI
+Dialogue: 1,0:00:09.13,0:00:13.27,Title,,0,0,0,,{\fad(120,0)}THÙNG VÔI
+Dialogue: 1,0:00:24.43,0:00:30.70,Title,,0,0,0,,{\fad(120,0)\fs92}PHÁP DỰNG\NMỸ NUÔI
+Dialogue: 1,0:00:30.70,0:00:32.97,Title,,0,0,0,,{\fad(120,0)}CÔN ĐẢO
+Dialogue: 1,0:00:32.97,0:00:38.03,Title,,0,0,0,,{\fad(120,0)}HỌ ĐÃ LÀM GÌ?
+Dialogue: 1,0:00:45.80,0:00:51.70,Title,,0,0,0,,{\fad(120,0)}1862
+Dialogue: 1,0:01:01.87,0:01:07.17,Title,,0,0,0,,{\fad(120,0)}1908
+Dialogue: 1,0:01:12.23,0:01:16.53,Title,,0,0,0,,{\fad(120,0)}BANH I
+Dialogue: 1,0:01:27.10,0:01:31.57,Title,,0,0,0,,{\fad(120,0)}HẦM PHÂN BÒ
+Dialogue: 1,0:01:34.50,0:01:40.40,Title,,0,0,0,,{\fad(120,0)}MA THIÊN LÃNH
+Dialogue: 1,0:01:53.07,0:01:57.60,Title,,0,0,0,,{\fad(120,0)}1930
+Dialogue: 1,0:02:10.37,0:02:15.60,Title,,0,0,0,,{\fad(120,0)}1940
+Dialogue: 1,0:02:27.83,0:02:30.50,Title,,0,0,0,,{\fad(120,0)}CHUỒNG CỌP
+Dialogue: 1,0:02:44.33,0:02:49.27,Title,,0,0,0,,{\fad(120,0)}LÊ HỒNG PHONG
+Dialogue: 1,0:02:52.20,0:02:57.50,Title,,0,0,0,,{\fad(120,0)}6/9/1942
+Dialogue: 1,0:03:06.97,0:03:09.57,Title,,0,0,0,,{\fad(120,0)}1952
+Dialogue: 1,0:03:12.97,0:03:16.83,Title,,0,0,0,,{\fad(120,0)}VÕ THỊ SÁU
+Dialogue: 1,0:03:31.27,0:03:36.33,Title,,0,0,0,,{\fad(120,0)}1954
+Dialogue: 1,0:03:42.73,0:03:46.30,Title,,0,0,0,,{\fad(120,0)}TIỀN MỸ
+Dialogue: 1,0:04:02.23,0:04:09.47,Title,,0,0,0,,{\fad(120,0)}LY KHAI
+Dialogue: 1,0:04:23.40,0:04:31.93,Title,,0,0,0,,{\fad(120,0)}59 NGƯỜI
+Dialogue: 1,0:04:37.00,0:04:42.73,Title,,0,0,0,,{\fad(120,0)}CHÀO CỜ
+Dialogue: 1,0:05:15.37,0:05:19.73,Title,,0,0,0,,{\fad(120,0)}1970
+Dialogue: 1,0:05:50.90,0:05:55.50,Title,,0,0,0,,{\fad(120,0)}LIFE · 17/7/1970
+Dialogue: 1,0:05:55.50,0:05:57.87,Title,,0,0,0,,{\fad(120,0)\fs92}LỘ RỒI,\NCÓ BIẾN MẤT?
+Dialogue: 1,0:06:09.37,0:06:15.27,Title,,0,0,0,,{\fad(120,0)\fs92}CHUỒNG CỌP\NKIỂU MỸ
+Dialogue: 1,0:06:20.10,0:06:23.73,Title,,0,0,0,,{\fad(120,0)}1973
+Dialogue: 1,0:06:38.80,0:06:46.27,Title,,0,0,0,,{\fad(120,0)}1/5/1975
+Dialogue: 1,0:06:46.27,0:06:49.20,Title,,0,0,0,,{\fad(120,0)}113 NĂM

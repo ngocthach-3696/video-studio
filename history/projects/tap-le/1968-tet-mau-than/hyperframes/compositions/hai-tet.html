@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="UTF-8" /></head><body>
+<template>
+<style>
+@font-face{font-family:"AlegreyaSC";src:url("assets/fonts/AlegreyaSC-Bold.ttf");font-weight:700}
+@font-face{font-family:"NotoB";src:url("assets/fonts/NotoSans-Bold.ttf");font-weight:700}
+#root{position:absolute;inset:0;overflow:hidden;background:#F3E6C8}
+#root svg{position:absolute;left:0;top:0;width:100%;height:100%}
+#root .w{text-transform:uppercase;font-family:"AlegreyaSC";font-weight:700;text-anchor:middle}
+#root .n{font-family:"NotoB";font-weight:700;text-anchor:middle}
+#root .o{stroke:#141414;stroke-width:8;stroke-linejoin:round;stroke-linecap:round}
+</style>
+<div id="root" data-composition-id="hai-tet" data-width="1080" data-height="1920" data-duration="4.6">
+<svg id="hai-tet-svg" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+<defs></defs>
+<g id="hai-tet-a"><rect x="90" y="620" width="410" height="620" rx="18" fill="#FFFDF4" class="o"/><path d="M90 780V638Q90 620 108 620H482Q500 620 500 638V780Z" fill="#B5391F" class="o"/>
+<circle cx="200" cy="622" r="20" fill="#141414"/><circle cx="390" cy="622" r="20" fill="#141414"/>
+<text x="295" y="722" class="w" font-size="56" fill="#fff">Miền Bắc</text>
+<text x="295" y="940" class="n" font-size="73" fill="#B5391F">29</text><text x="295" y="1030" class="w" font-size="56" fill="#141414">tháng <tspan font-family="NotoB" font-size="51">1</tspan></text>
+<path d="M140 1080H450" stroke="#141414" stroke-width="5" stroke-dasharray="14 12"/><text x="295" y="1170" class="w" font-size="56" fill="#B5391F">mùng <tspan font-family="NotoB" font-size="51">1</tspan> Tết</text></g><g id="hai-tet-b"><rect x="580" y="620" width="410" height="620" rx="18" fill="#FFFDF4" class="o"/><path d="M580 780V638Q580 620 598 620H972Q990 620 990 638V780Z" fill="#2F5D8C" class="o"/>
+<circle cx="690" cy="622" r="20" fill="#141414"/><circle cx="880" cy="622" r="20" fill="#141414"/>
+<text x="785" y="722" class="w" font-size="56" fill="#fff">Miền Nam</text>
+<text x="785" y="940" class="n" font-size="73" fill="#2F5D8C">30</text><text x="785" y="1030" class="w" font-size="56" fill="#141414">tháng <tspan font-family="NotoB" font-size="51">1</tspan></text>
+<path d="M630 1080H940" stroke="#141414" stroke-width="5" stroke-dasharray="14 12"/><text x="785" y="1170" class="w" font-size="56" fill="#2F5D8C">mùng <tspan font-family="NotoB" font-size="51">1</tspan> Tết</text></g>
+<path id="hai-tet-m" d="M295 1330C360 1450 700 1450 765 1345" fill="none" stroke="#141414" stroke-width="14" stroke-linecap="round"/>
+<g id="hai-tet-k"><rect x="300" y="1470" width="480" height="130" rx="20" fill="#FFD34D" class="o"/><text x="540" y="1554" class="w" font-size="56" fill="#141414">lệch <tspan font-family="NotoB" font-size="51">1</tspan> ngày</text></g>
+<g id="hai-tet-t"><text x="540" y="300" class="w" font-size="80" fill="#141414">Một nước,</text><text x="540" y="400" class="w" font-size="80" fill="#B5391F">hai cái Tết</text></g>
+</svg>
+</div>
+<script>
+{
+const tl = gsap.timeline({ paused: true });
+const P = "#hai-tet-";
+const pop = (s, t, d = 0.35) => tl.fromTo(P + s, { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: d, ease: "back.out(1.6)" }, t);
+const fade = (s, t, d = 0.3) => tl.fromTo(P + s, { opacity: 0 }, { opacity: 1, duration: d }, t);
+const draw = (s, t, d, ease = "power1.inOut") => { const e = document.querySelector(P + s), L = e.getTotalLength(); e.style.strokeDasharray = L; tl.fromTo(e, { strokeDashoffset: L }, { strokeDashoffset: 0, duration: d, ease }, t); };
+
+fade("t",0.05,0.2);
+tl.fromTo(P+"a",{y:-1300,rotation:-8,svgOrigin:"295 620"},{y:0,rotation:-2,duration:0.55,ease:"back.out(1.1)"},0.25);
+tl.fromTo(P+"b",{y:-1300,rotation:8,svgOrigin:"785 620"},{y:0,rotation:2,duration:0.55,ease:"back.out(1.1)"},1.5);
+fade("m",2.38,0.02); draw("m",2.4,0.5); pop("k",2.8);
+tl.to(P+"k",{scale:1.06,transformOrigin:"50% 50%",duration:0.3,yoyo:true,repeat:3},3.3);
+window.__timelines = window.__timelines || {};
+window.__timelines["hai-tet"] = tl;
+}
+</script>
+</template>
+</body></html>

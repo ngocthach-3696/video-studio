@@ -1,0 +1,61 @@
+{
+ "key": "bb02c811209c",
+ "duration": 3.082438,
+ "words": [
+  {
+   "start": 0.166,
+   "end": 0.438,
+   "text": "Tháng"
+  },
+  {
+   "start": 0.438,
+   "end": 0.64,
+   "text": "5,"
+  },
+  {
+   "start": 0.749,
+   "end": 0.943,
+   "text": "hai"
+  },
+  {
+   "start": 0.943,
+   "end": 1.138,
+   "text": "bên"
+  },
+  {
+   "start": 1.138,
+   "end": 1.371,
+   "text": "ngồi"
+  },
+  {
+   "start": 1.371,
+   "end": 1.565,
+   "text": "vào"
+  },
+  {
+   "start": 1.565,
+   "end": 1.759,
+   "text": "bàn"
+  },
+  {
+   "start": 1.759,
+   "end": 1.954,
+   "text": "đàm"
+  },
+  {
+   "start": 1.954,
+   "end": 2.187,
+   "text": "phán"
+  },
+  {
+   "start": 2.187,
+   "end": 2.303,
+   "text": "ở"
+  },
+  {
+   "start": 2.303,
+   "end": 2.657,
+   "text": "Paris."
+  }
+ ]
+}

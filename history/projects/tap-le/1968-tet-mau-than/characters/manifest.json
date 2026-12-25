@@ -1,0 +1,32 @@
+{
+ "nam-lai": {
+  "provider": "manual"
+ },
+ "ba-thiep": {
+  "provider": "manual"
+ },
+ "ngo-toai": {
+  "provider": "manual"
+ },
+ "lap": {
+  "provider": "manual"
+ },
+ "lap-gia": {
+  "provider": "manual"
+ },
+ "vinh": {
+  "provider": "manual"
+ },
+ "ba-den": {
+  "provider": "manual"
+ },
+ "westmoreland": {
+  "provider": "manual"
+ },
+ "johnson": {
+  "provider": "manual"
+ },
+ "cronkite": {
+  "provider": "manual"
+ }
+}
