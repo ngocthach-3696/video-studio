@@ -1,0 +1,46 @@
+{
+ "key": "c37e10cf0965",
+ "duration": 2.272625,
+ "words": [
+  {
+   "start": 0.104,
+   "end": 0.307,
+   "text": "Máy"
+  },
+  {
+   "start": 0.307,
+   "end": 0.51,
+   "text": "bay"
+  },
+  {
+   "start": 0.51,
+   "end": 0.672,
+   "text": "Mỹ"
+  },
+  {
+   "start": 0.672,
+   "end": 0.875,
+   "text": "bay"
+  },
+  {
+   "start": 0.875,
+   "end": 1.119,
+   "text": "thấp"
+  },
+  {
+   "start": 1.119,
+   "end": 1.362,
+   "text": "cũng"
+  },
+  {
+   "start": 1.362,
+   "end": 1.646,
+   "text": "không"
+  },
+  {
+   "start": 1.646,
+   "end": 1.963,
+   "text": "yên."
+  }
+ ]
+}

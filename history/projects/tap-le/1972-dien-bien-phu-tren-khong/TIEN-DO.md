@@ -1,0 +1,15 @@
+# Tiến độ – Điện Biên Phủ trên không (bản 2: chiến công và cách đánh)
+- [x] Kịch bản bản 2: chốt 2026-12-25 (88 câu). Bản 1 (Joan Baez) đã bỏ; giọng, ảnh, nhân vật bản 1 nằm ở _cu/ (xóa khi dọn dẹp).
+- [x] Giọng: 88/88 câu, 399,9 s; 12 câu dùng lại của bản 1. Câu điểm Whisper thấp đã nghe máy lại: do giọng Bắc/tên riêng, không câu nào bị nuốt đuôi. ĐỪNG chạy lại tts-v3.sh.
+- [x] Nhân vật mới: van, phiet, vien, tuan (sheets/nv-moi.jpg).
+- [x] HyperFrames 6 cảnh: s023 s025 s035 (tầm cao) s036 (ba điểm) s038 (đón đầu) s082.
+- [x] Chữ: s021 bìa sổ, s032b mảnh xác, s074 biển ĐẠI HỌC. s084b + s039b bìa sổ, s007b lịch 18-19-20/21 tháng 12, s026 kim đồng hồ 7 giờ 10.
+- [x] Nhạc: music/bgm.wav 426 s (video 417,07 + 9).
+- [x] Ảnh Flow đủ (5 ảnh cuối 2026-12-26 21:40, Flow đã mở lại sau 2,5 giờ).
+  - s051 vẽ lại xong (bản đầu thừa 1 quả tên lửa). s019 (bản cũ có tuyết) và s075 (bản cũ thiếu dải nhiễu) cũng đã vẽ lại xong.
+  - Nếu thiếu file tải về (nextlot báo "CHỈ CÓ n FILE"): so giờ file với giờ done, tải lại từ thư viện Flow, gom bằng `lot.sh collect` theo đúng thứ tự giờ.
+- [x] 10 clip Omni 4 giây (2026-12-26, 120 tín dụng): s001 s002 s003 s004 s005 s006 s008 s009 / s054 / s088. s088-noi.mp4 = kéo chậm 1,42 lần cho đủ câu cuối. Lỗi nhỏ giữ nguyên: s004, s005 (và s088) có vài đốm ✦ do Omni nhân dấu Gemini của ảnh gốc.
+- [x] Bìa: thumbnail/BIA-CHON.jpg = nền s053, "ĐIỆN BIÊN PHỦ / TRÊN KHÔNG", phụ đề "Hai quả tên lửa quá hạn, / hai chiếc B-52 bốc cháy." caption.txt = phụ đề + 3 hashtag.
+- [x] Render (2026-12-26 22:17): final.mp4 417,1 s, 150,4 MB. Đã soát (soat.sh, soat-hinh.sh, ảnh trong soat/): 0 chỗ hở tiếng, -16,2 LUFS, logo đủ ở 23 điểm cắt clip, cảnh cuối không đứng hình, Whisper 5 đoạn rõ. s026 dùng titleTags (mới trong render.mjs) để chữ tránh đồng hồ.
+- [x] 2026-12-26 Người dùng duyệt; đã dọn (_cu, clips, soat, sheets, wav tạm, images/_thua, audio-v3/*.mp3), commit + push main. CẢNH BÁO: đừng chạy tts-v3.sh nữa.
+- [ ] Drive: "1972 - Điện Biên Phủ trên không.mp4" (người dùng kéo lên).

@@ -1,0 +1,91 @@
+{
+ "key": "1a5f110ed998",
+ "duration": 5.799125,
+ "words": [
+  {
+   "start": 0.174,
+   "end": 0.504,
+   "text": "Trung"
+  },
+  {
+   "start": 0.504,
+   "end": 0.788,
+   "text": "đoàn"
+  },
+  {
+   "start": 0.788,
+   "end": 1.024,
+   "text": "phó"
+  },
+  {
+   "start": 1.024,
+   "end": 1.26,
+   "text": "leo"
+  },
+  {
+   "start": 1.26,
+   "end": 1.496,
+   "text": "lên"
+  },
+  {
+   "start": 1.496,
+   "end": 1.732,
+   "text": "xác"
+  },
+  {
+   "start": 1.732,
+   "end": 1.968,
+   "text": "máy"
+  },
+  {
+   "start": 1.968,
+   "end": 2.275,
+   "text": "bay,"
+  },
+  {
+   "start": 2.44,
+   "end": 2.676,
+   "text": "rút"
+  },
+  {
+   "start": 2.676,
+   "end": 2.912,
+   "text": "dao"
+  },
+  {
+   "start": 2.912,
+   "end": 3.148,
+   "text": "cạy"
+  },
+  {
+   "start": 3.148,
+   "end": 3.385,
+   "text": "tấm"
+  },
+  {
+   "start": 3.385,
+   "end": 3.784,
+   "text": "nhãn."
+  },
+  {
+   "start": 3.998,
+   "end": 4.282,
+   "text": "Trên"
+  },
+  {
+   "start": 4.282,
+   "end": 4.471,
+   "text": "đó"
+  },
+  {
+   "start": 4.471,
+   "end": 4.777,
+   "text": "ghi:"
+  },
+  {
+   "start": 4.943,
+   "end": 5.372,
+   "text": "B-52G."
+  }
+ ]
+}

@@ -12,4 +12,4 @@
 - [x] Render (2026-12-25 18:57): final.mp4 365,5 s, 146,7 MB, 92 cảnh (10 clip Omni, 3 HyperFrames). Lần 1 chữ lớn s017 "MAI HỒNG QUẾ" đè lên biển cùng tên → bỏ chữ lớn, render lại. Đã soát (soat.sh): hình 365,50 / tiếng 365,44, 0 chỗ hở tiếng, -16,1 LUFS, nhạc còn tới câu chào rồi tắt dần, logo đủ (sheets/logo-toan.jpg), chữ lớn sheets/kt-title.jpg, Whisper 4 đoạn (1, 120, 230, 345 s) nghe rõ.
 - [x] Bìa: thumbnail/BIA-CHON.jpg = nền s072, "TẾT MẬU THÂN / QUÁN PHỞ GIẤU QUÂN", phụ đề "Một bộ quần áo ướt / đã cứu nhiều mạng người." (Claude tự chọn; người dùng 2026-12-25: chỉ duyệt kịch bản). caption.txt = phụ đề + 3 hashtag.
 - [x] 2026-12-25 Dọn + commit + push main. Xóa: clips/, video.mp4, wav tạm, sheets/, images/_thua, audio-v3/*.mp3 (trùng audio/), nền bìa không chọn. CẢNH BÁO: đừng chạy tts-v3.sh nữa (sẽ đọc lại cả 92 câu).
-- [ ] Drive: "1968 - Tết Mậu Thân - Quán phở giấu quân.mp4" (người dùng kéo lên).
+- [x] Drive: "1968 - Tết Mậu Thân - Quán phở giấu quân.mp4" (2026-12-25, người dùng đã kéo lên, đã đối chiếu dung lượng).

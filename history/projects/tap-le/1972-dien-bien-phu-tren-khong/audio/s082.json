@@ -1,0 +1,91 @@
+{
+ "key": "71dfe3f78c3a",
+ "duration": 4.5975,
+ "words": [
+  {
+   "start": 0.158,
+   "end": 0.402,
+   "text": "Việt"
+  },
+  {
+   "start": 0.402,
+   "end": 0.606,
+   "text": "Nam"
+  },
+  {
+   "start": 0.606,
+   "end": 0.81,
+   "text": "ghi"
+  },
+  {
+   "start": 0.81,
+   "end": 1.055,
+   "text": "nhận"
+  },
+  {
+   "start": 1.055,
+   "end": 1.259,
+   "text": "bắn"
+  },
+  {
+   "start": 1.259,
+   "end": 1.463,
+   "text": "rơi"
+  },
+  {
+   "start": 1.463,
+   "end": 1.626,
+   "text": "ba"
+  },
+  {
+   "start": 1.626,
+   "end": 1.87,
+   "text": "mươi"
+  },
+  {
+   "start": 1.87,
+   "end": 2.034,
+   "text": "tư"
+  },
+  {
+   "start": 2.034,
+   "end": 2.319,
+   "text": "chiếc"
+  },
+  {
+   "start": 2.319,
+   "end": 2.664,
+   "text": "B-52."
+  },
+  {
+   "start": 2.849,
+   "end": 3.094,
+   "text": "Phía"
+  },
+  {
+   "start": 3.094,
+   "end": 3.257,
+   "text": "Mỹ"
+  },
+  {
+   "start": 3.257,
+   "end": 3.502,
+   "text": "nhận"
+  },
+  {
+   "start": 3.502,
+   "end": 3.706,
+   "text": "mất"
+  },
+  {
+   "start": 3.706,
+   "end": 3.95,
+   "text": "mười"
+  },
+  {
+   "start": 3.95,
+   "end": 4.268,
+   "text": "lăm."
+  }
+ ]
+}

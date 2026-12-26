@@ -1,0 +1,1068 @@
+{
+ "title": "Điện Biên Phủ trên không 1972",
+ "series": "Tập lẻ",
+ "preset": "cartoon-flat",
+ "format": "9:16",
+ "imageProvider": "manual",
+ "animate": "flow",
+ "animateScope": "marked",
+ "clipSpeed": "original",
+ "veoAudio": {
+  "volume": 1,
+  "lufs": -24
+ },
+ "motion": "alternate",
+ "pace": {
+  "tail": 2.5
+ },
+ "tts": "manual",
+ "voiceNote": "vibi.pro, giọng Tuấn Anh = ElevenLabs HG0MlJIknmaXREpTckfK, eleven_v3, stability 0.5, speed 1, lời từ tts-ngat-nhip.txt",
+ "brand": {
+  "logo": "auto",
+  "watermark": null,
+  "logoWidth": 0.18,
+  "logoOpacity": 0.7,
+  "logoBlur": 0.8,
+  "logoMarginX": 0.06
+ },
+ "loudnorm": -16,
+ "music": "projects/tap-le/1972-dien-bien-phu-tren-khong/music/bgm.wav",
+ "musicStart": 0,
+ "musicVolume": 1,
+ "subtitles": false,
+ "titleStyle": {
+  "marginV": 190
+ },
+ "characters": {
+  "thuan": {
+   "name": "Dương Văn Thuận, sĩ quan điều khiển Tiểu đoàn 59",
+   "look": "young Vietnamese officer, olive-green jacket, headset"
+  },
+  "van": {
+   "name": "Đinh Thế Văn, tiểu đoàn trưởng Tiểu đoàn 77",
+   "look": "small thin officer of 35, sharp face, olive cap"
+  },
+  "phiet": {
+   "name": "Nguyễn Văn Phiệt, tiểu đoàn trưởng Tiểu đoàn 57",
+   "look": "officer of 34, round face, olive jacket"
+  },
+  "vien": {
+   "name": "Phạm Thị Viễn, tự vệ Mai Động",
+   "look": "factory woman of 21, dark-blue work jacket"
+  },
+  "tuan": {
+   "name": "Phạm Tuân, phi công MiG-21",
+   "look": "pilot of 25, white helmet, dark leather jacket"
+  },
+  "bac-1969": {
+   "name": "Bác Hồ",
+   "look": "như ảnh đã duyệt tập 1975"
+  },
+  "giap-1975": {
+   "name": "Đại tướng Võ Nguyên Giáp",
+   "look": "như ảnh đã duyệt tập 1975"
+  }
+ },
+ "scenes": [
+  {
+   "narration": "Đây là hai quả tên lửa từng bị kết luận quá hạn.",
+   "image": "In a dim repair workshop at night, two long slim SA-2 missiles with small fins, visibly old: faded pale-green paint with scratches and a few repair patches, lie side by side on wooden trolleys, large in the frame, pointing toward the viewer at a slant; one hanging lamp shines on them, dust in the light, cobweb between their fins. Nobody in the scene: no people, no figures, no faces. Keep the top quarter of the frame simple (sky, wall top, roof or darkness), room for a big title.",
+   "title": "HAI QUẢ TÊN LỬA\\NQUÁ HẠN",
+   "titleSize": 92,
+   "video": "omni"
+  },
+  {
+   "narration": "Chúng nằm trong xưởng, tưởng không còn được bắn nữa.",
+   "image": "Corner of an old army workshop: a row of dusty faded missiles without noses covered by grey canvas sheets, a chain with a padlock across them; one old Vietnamese mechanic in blue overalls stands before them scratching his head, seen from behind.",
+   "video": "omni"
+  },
+  {
+   "narration": "Vậy mà rạng sáng 21 tháng 12 năm 1972, chỉ trong mười phút…",
+   "image": "Dawn, dark blue sky with an orange line at the horizon: one long missile has just left its slanted launcher in a round earth ring, riding on a bright orange flame, big clouds of white smoke and dust; soldiers crouch with hands on their ears, seen from behind. Keep the top quarter of the frame simple (sky, wall top, roof or darkness), room for a big title.",
+   "title": "10 PHÚT\\N2 CHIẾC B-52",
+   "shots": [
+    {
+     "image": "s003b",
+     "at": 0.72
+    }
+   ],
+   "video": "omni"
+  },
+  {
+   "narration": "…chúng bắn rơi hai pháo đài bay B-52.",
+   "image": "Dark blue dawn sky over the rice fields near Hanoi: TWO huge dark-grey eight-engine bombers wrapped in bright orange flames fall at different heights with long curved trails of black smoke; tiny villages and a river below. Nobody in the scene: no people, no figures, no faces.",
+   "video": "omni"
+  },
+  {
+   "narration": "B-52 là niềm kiêu hãnh của không quân Mỹ. Nó bay cao mười cây số, giữa đêm đen.",
+   "image": "REUSE",
+   "shots": [
+    {
+     "image": "s005b",
+     "at": 0.55
+    }
+   ],
+   "video": "omni"
+  },
+  {
+   "narration": "Ra-đa nhìn lên, chỉ thấy một màn hình trắng xóa.",
+   "image": "REUSE",
+   "video": "omni"
+  },
+  {
+   "narration": "Phía Mỹ tính: tên lửa của Hà Nội chỉ đủ bắn ba ngày.",
+   "image": "REUSE",
+   "title": "CHỈ ĐỦ\\N3 NGÀY?",
+   "shots": [
+    {
+     "image": "s007b",
+     "at": 0.5
+    }
+   ],
+   "camera": {
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1
+     },
+     {
+      "t": 0.45,
+      "x": 0.5,
+      "y": 0.45,
+      "z": 1.3
+     },
+     {
+      "t": 1,
+      "x": 0.5,
+      "y": 0.45,
+      "z": 1.3390000000000002
+     }
+    ],
+    "ease": "out"
+   }
+  },
+  {
+   "narration": "Không nhìn thấy, thì bộ đội ta bắn trúng bằng cách nào?",
+   "image": "Seen from behind: a single young Vietnamese missile soldier in plain olive-green stands on an earth wall at night next to a missile on its launcher and looks up into an enormous wall of thick white fog that fills the whole sky; inside the fog only a faint dark shadow of a giant long-winged aircraft. Keep the top quarter of the frame simple (sky, wall top, roof or darkness), room for a big title.",
+   "title": "BẮN CÁCH NÀO?",
+   "video": "omni"
+  },
+  {
+   "narration": "Hôm nay, hãy cùng Vy trở lại mười hai ngày đêm trên bầu trời Hà Nội nhé.",
+   "image": "REUSE",
+   "video": "omni"
+  },
+  {
+   "narration": "Từ nhiều năm trước, Bác Hồ đã dặn: \"Mỹ nhất định thua. Nhưng nó chỉ chịu thua sau khi thua trên bầu trời Hà Nội.\"",
+   "image": "REUSE",
+   "shots": [
+    {
+     "image": "s010b",
+     "at": 0.5
+    }
+   ],
+   "camera": {
+    "whip": {
+     "dir": "left",
+     "dur": 0.3
+    },
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1.07
+     },
+     {
+      "t": 1,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1
+     }
+    ]
+   }
+  },
+  {
+   "narration": "Muốn đánh B-52, trước hết phải gặp được nó.",
+   "image": "In a bamboo headquarters hut in 1967: three Vietnamese officers in plain olive uniforms, clean-shaven, bend over a long hand-drawn map with only plain lines; one slides his finger from the top all the way down to the narrow middle of the map; an oil lamp."
+  },
+  {
+   "narration": "Trung đoàn tên lửa 238 kéo vào Vĩnh Linh, nơi B-52 vẫn thường ném bom.",
+   "image": "REUSE",
+   "title": "VĨNH LINH\\N1967",
+   "shots": [
+    {
+     "image": "s012b",
+     "at": 0.52
+    }
+   ]
+  },
+  {
+   "narration": "Dọc đường có mười hai \"cửa tử\". Nhiều người nằm lại trước khi tới nơi.",
+   "image": "REUSE"
+  },
+  {
+   "narration": "Tới nơi, tên lửa, bệ phóng lại trúng bom. Cả trung đoàn gom khí tài còn lại, ghép thành một bộ cho Tiểu đoàn 84.",
+   "image": "A bombed clearing in central Vietnam in 1967: broken launchers and bent missile parts beside big craters, burnt trees, smoke; young Vietnamese missile soldiers of 1972 in plain olive-green jackets, bareheaded, clean-shaven with tired muddy faces look at the damage, one holds his cap in his hand.",
+   "shots": [
+    {
+     "image": "s014b",
+     "at": 0.42
+    }
+   ],
+   "camera": {
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1.05
+     },
+     {
+      "t": 1,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1
+     }
+    ],
+    "shake": {
+     "at": 0.2,
+     "dur": 0.5,
+     "amp": 0.01
+    }
+   }
+  },
+  {
+   "narration": "Và chính tiểu đoàn ấy đã bắn rơi chiếc B-52 đầu tiên.",
+   "image": "Late afternoon in 1967 over green jungle hills: one long missile climbs steeply from the bushes on a bright flame and white smoke trail; high above, one of three huge eight-engine bombers is hit and burns orange. Nobody in the scene: no people, no figures, no faces. Keep the top quarter of the frame simple (sky, wall top, roof or darkness), room for a big title.",
+   "title": "17/9/1967"
+  },
+  {
+   "narration": "Nhưng thứ quý nhất họ mang về là câu trả lời: vì sao B-52 khó bắn đến thế.",
+   "image": "Night in a small earth bunker lit by an oil lamp: two muddy young Vietnamese missile soldiers of 1972 in plain olive-green jackets, bareheaded, clean-shaven, one with a bandaged forearm, sit close together and write and draw eagerly in small notebooks, on the pages only plain lines and little drawings of planes and wavy stripes.",
+   "shots": [
+    {
+     "image": "s016b",
+     "at": 0.52
+    }
+   ]
+  },
+  {
+   "narration": "Mỗi chiếc mang mười lăm máy gây nhiễu. Bay một tốp ba chiếc là bốn mươi lăm máy.",
+   "image": "Night sky: exactly three huge dark-grey B-52 bombers with very long swept-back wings and eight engines hanging in pairs under the wings, no markings fly in a triangle, and from many small round antennas on their bellies strong wavy white circles and zigzag lines burst out in all directions and overlap each other until they fill the sky. Nobody in the scene: no people, no figures, no faces. Keep the top quarter of the frame simple (sky, wall top, roof or darkness), room for a big title.",
+   "title": "15 MÁY\\NGÂY NHIỄU"
+  },
+  {
+   "narration": "Nó giấu mình trong một màn sương trên màn hình ra-đa.",
+   "image": "REUSE"
+  },
+  {
+   "narration": "Có điều, màn sương ấy lại có nét riêng.",
+   "image": "Foggy night in an old lane of Hanoi, ochre-yellow houses, wet brown muddy ground after rain, tropical trees with green leaves: a sly cartoon thief in a dark hooded cloak with a sack tiptoes away through the fog, but leaves a clear line of dark footprints in the mud behind him; far behind, a watchman with a lantern has found the footprints. No snow, no ice, no winter whiteness anywhere."
+  },
+  {
+   "narration": "Nhiễu của B-52 đậm hơn, mịn hơn. Nhìn đủ nhiều sẽ nhận ra.",
+   "image": "REUSE",
+   "camera": {
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1
+     },
+     {
+      "t": 0.45,
+      "x": 0.3,
+      "y": 0.55,
+      "z": 1.3
+     },
+     {
+      "t": 1,
+      "x": 0.3,
+      "y": 0.55,
+      "z": 1.3390000000000002
+     }
+    ],
+    "ease": "out"
+   }
+  },
+  {
+   "narration": "Từng kinh nghiệm được gom vào một cuốn sổ bìa đỏ: \"Cách đánh B-52\".",
+   "image": "REUSE"
+  },
+  {
+   "narration": "Tháng 10 năm 1972, sổ về tới từng tiểu đoàn tên lửa. Vừa kịp hai tháng.",
+   "image": "REUSE",
+   "shots": [
+    {
+     "image": "s022b",
+     "at": 0.68
+    }
+   ]
+  },
+  {
+   "narration": "Ngày 18 tháng 12, một trăm hai mươi chín chiếc B-52 cất cánh.",
+   "image": "(HyperFrames: 129 chiếc B-52)",
+   "video": "hf",
+   "veoAudio": false
+  },
+  {
+   "narration": "Ở Nghệ An, một trạm ra-đa bắt được ba chấm sáng, nhỏ bằng đầu tăm.",
+   "image": "REUSE",
+   "camera": {
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1
+     },
+     {
+      "t": 0.45,
+      "x": 0.5,
+      "y": 0.6,
+      "z": 1.35
+     },
+     {
+      "t": 1,
+      "x": 0.5,
+      "y": 0.6,
+      "z": 1.3905
+     }
+    ],
+    "ease": "out"
+   }
+  },
+  {
+   "narration": "Trạm báo gấp: B-52 đang bay vào Hà Nội.",
+   "image": "(HyperFrames: bản đồ, B-52 bay vào Hà Nội)",
+   "video": "hf",
+   "veoAudio": false
+  },
+  {
+   "narration": "Thành phố có ba mươi lăm phút. Còi hú. Người dân xuống hầm, bộ đội vào vị trí.",
+   "image": "REUSE",
+   "title": "35 PHÚT",
+   "shots": [
+    {
+     "image": "s026b",
+     "at": 0.35
+    },
+    {
+     "image": "s026c",
+     "at": 0.72
+    }
+   ],
+   "titleTags": "\\move(350,190,540,190,1933,1934)"
+  },
+  {
+   "narration": "Mười chín giờ bốn mươi tư, hai quả tên lửa đầu tiên bay lên. Không trúng.",
+   "image": "Night view over a missile site at the edge of Hanoi: two missiles climb on bright flames with two parallel white smoke trails and pass far beside the tiny dark shapes of high bombers, exploding as small white bursts in empty sky; young Vietnamese missile soldiers of 1972 in plain olive-green jackets, bareheaded, clean-shaven below look up, disappointed."
+  },
+  {
+   "narration": "Ở Cổ Loa, Tiểu đoàn 59 căng mắt nhìn màn hình. Chỉ thấy nhiễu.",
+   "image": "inside a cramped dark missile control cabin of 1972: a wall of dials and knobs, three round green radar screens, a small red lamp: the young officer with the headset and three young Vietnamese missile soldiers of 1972 in plain olive-green jackets, bareheaded, clean-shaven sit shoulder to shoulder, tense, staring at the round green screens full of white snow stripes; sweat drops.",
+   "characters": [
+    "thuan"
+   ]
+  },
+  {
+   "narration": "Rồi giữa đám nhiễu, hiện ra một dải đậm hơn, mịn hơn.",
+   "image": "Extreme close view of a round green radar screen full of thin messy white stripes; in the middle one single thick smooth very bright vertical band stands out clearly. Nobody in the scene: no people, no figures, no faces."
+  },
+  {
+   "narration": "Đúng thứ họ đã học. Dương Văn Thuận bấm nút phóng.",
+   "image": "inside a cramped dark missile control cabin of 1972: a wall of dials and knobs, three round green radar screens, a small red lamp: close view of the young officer, determined eyes fixed on the screen, his finger pressing a big round red button on the panel; green light on his face.",
+   "characters": [
+    "thuan"
+   ],
+   "camera": {
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1
+     },
+     {
+      "t": 0.45,
+      "x": 0.5,
+      "y": 0.6,
+      "z": 1.35
+     },
+     {
+      "t": 1,
+      "x": 0.5,
+      "y": 0.6,
+      "z": 1.3905
+     }
+    ],
+    "ease": "out",
+    "shake": {
+     "at": 0.5,
+     "dur": 0.4,
+     "amp": 0.006
+    }
+   }
+  },
+  {
+   "narration": "Hai mươi giờ mười ba, một khối lửa lao xuống cánh đồng Phù Lỗ.",
+   "image": "Night over dark rice fields north of Hanoi: a huge burning ball of orange fire with a long trail of smoke falls in a curve toward the fields; two thin white missile trails in the navy sky; small villagers with conical hats watch from a dike, seen from behind. Keep the top quarter of the frame simple (sky, wall top, roof or darkness), room for a big title.",
+   "title": "20 GIỜ 13",
+   "camera": {
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1.05
+     },
+     {
+      "t": 1,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1
+     }
+    ],
+    "shake": {
+     "at": 0.2,
+     "dur": 0.5,
+     "amp": 0.01
+    }
+   }
+  },
+  {
+   "narration": "Trung đoàn phó leo lên xác máy bay, rút dao cạy tấm nhãn. Trên đó ghi: B-52G.",
+   "image": "Night in a muddy rice field: a Vietnamese officer of about 40 in a plain olive uniform, clean-shaven, kneels on top of the huge broken grey body of a crashed aircraft and prises at a small metal plate with a short tool; soldiers below hold up torches; smoke.",
+   "shots": [
+    {
+     "image": "s032b",
+     "at": 0.62
+    }
+   ]
+  },
+  {
+   "narration": "Nghe tin, Đại tướng Võ Nguyên Giáp mừng quá, quay sang báo ngay, bỏ quên cả ống nghe.",
+   "image": "Underground command room in Hanoi in 1972: the Vietnamese general with grey temples turns joyfully with open arms to a group of smiling older officials in plain dark tunics, clean-shaven; in the foreground, forgotten on the desk, the black telephone receiver lies off its hook with small sound lines coming out.",
+   "characters": [
+    "giap-1975"
+   ]
+  },
+  {
+   "narration": "Nhiều người kể rằng ta đã nối thêm tầng cho tên lửa bay cao hơn. Không phải vậy.",
+   "image": "Funny imaginary scene in a workshop inside a big white thought-cloud: three mechanics in blue overalls on ladders try to screw a second long missile on top of an already standing missile, so that it becomes absurdly tall and bends; bright daylight.",
+   "camera": {
+    "whip": {
+     "dir": "right",
+     "dur": 0.3
+    },
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1.07
+     },
+     {
+      "t": 1,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1
+     }
+    ]
+   }
+  },
+  {
+   "narration": "SAM-2 vốn bắn tới hơn hai mươi cây số. Cái thiếu không phải tầm cao, mà là đôi mắt.",
+   "image": "(HyperFrames: tầm cao SAM-2 và B-52)",
+   "video": "hf",
+   "veoAudio": false
+  },
+  {
+   "narration": "Cách thứ nhất tên là \"ba điểm\": đài ra-đa, quả tên lửa và chiếc B-52, luôn nằm trên một đường thẳng.",
+   "image": "(HyperFrames: cách ba điểm)",
+   "video": "hf",
+   "veoAudio": false
+  },
+  {
+   "narration": "Không cần thấy máy bay. Cứ bám dải nhiễu mà bắn lên. Màn sương che B-52, giờ lại chỉ đường tới nó.",
+   "image": "Night: a long pale-green missile with a bright flame flies upward INSIDE a wide glowing white band of fog like on a road of light; far ahead at the end of the band the dark shape of a huge eight-engine bomber; below a small radar dish on the ground from which the band seems to start. Nobody in the scene: no people, no figures, no faces."
+  },
+  {
+   "narration": "Cách thứ hai là \"vượt nửa góc\". Giống như ném bóng cho người đang chạy: ném vào chỗ người ấy sắp tới.",
+   "image": "(HyperFrames: cách đón đầu)",
+   "shots": [
+    {
+     "image": "s038b",
+     "at": 0.45
+    }
+   ],
+   "video": "hf",
+   "veoAudio": false
+  },
+  {
+   "narration": "Cách này chính xác hơn, nhưng phải nhìn thấy mục tiêu. Lúc huấn luyện, gần như không ai tin dùng được với B-52.",
+   "image": "Classroom hut of a missile unit in autumn 1972: young Vietnamese missile soldiers of 1972 in plain olive-green jackets, bareheaded, clean-shaven sit on wooden benches, most of them shake their heads or shrug doubtfully with raised eyebrows; at the front an instructor in a plain olive uniform holds a small wooden model of a bomber beside a dark-green board with only one curved chalk line.",
+   "shots": [
+    {
+     "image": "s039b",
+     "at": 0.45
+    }
+   ]
+  },
+  {
+   "narration": "Ở trận địa Chèm, tiểu đoàn trưởng Đinh Thế Văn vẫn thử.",
+   "image": "Night at a missile site beside the Red River dike: the thin battalion commander alone under a lamp bends over a wooden box, drawing curved lines and angles on paper with a pencil and a set square, stubborn bright eyes, a small half-smile; a missile launcher behind him.",
+   "characters": [
+    "van"
+   ]
+  },
+  {
+   "narration": "Ông để ý: khi B-52 sắp thả bom, máy bay hộ tống phải dạt ra xa.",
+   "image": "Night sky above Hanoi: one huge dark-grey eight-engine bomber flies straight on in the middle toward the viewer, while four small grey fighter jets with bent wing tips, no markings turn sharply away to the left and right in curves, leaving it alone; curved white lines behind them. Nobody in the scene: no people, no figures, no faces."
+  },
+  {
+   "narration": "Đúng lúc đó, chiếc B-52 to lớn hiện rõ giữa màn nhiễu.",
+   "image": "inside a cramped dark missile control cabin of 1972: a wall of dials and knobs, three round green radar screens, a small red lamp: the thin battalion commander leans forward with wide amazed eyes; on the big round green screen in front of him, between messy white stripes, one big solid bright spot shines very clearly.",
+   "characters": [
+    "van"
+   ],
+   "camera": {
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1
+     },
+     {
+      "t": 0.45,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1.3
+     },
+     {
+      "t": 1,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1.3390000000000002
+     }
+    ],
+    "ease": "out"
+   }
+  },
+  {
+   "narration": "Nhưng chỉ được mở ra-đa chừng mười giây. Lâu hơn, tên lửa Shrike của Mỹ sẽ lần theo sóng mà lao xuống.",
+   "image": "inside a cramped dark missile control cabin of 1972: a wall of dials and knobs, three round green radar screens, a small red lamp: close view of a hand quickly turning a big switch off, a round stopwatch with plain marks and no numerals in the other hand, green light, sweat drops. Only hands visible, no faces.",
+   "title": "10 GIÂY",
+   "shots": [
+    {
+     "image": "s043b",
+     "at": 0.42
+    }
+   ]
+  },
+  {
+   "narration": "Bốn giờ ba mươi chín sáng 19 tháng 12, ông cho phóng hai quả. Một chiếc B-52 rơi xuống Thanh Oai.",
+   "image": "Before dawn at a missile site by a river dike: two missiles rise one behind the other on bright flames, two bent white smoke trails curve forward in the same direction; the thin battalion commander's figure small at the cabin door with raised arm.",
+   "characters": [
+    "van"
+   ],
+   "shots": [
+    {
+     "image": "s044b",
+     "at": 0.58
+    }
+   ]
+  },
+  {
+   "narration": "Cả chiến dịch, tiểu đoàn của ông được ghi nhận bắn rơi bốn chiếc B-52.",
+   "image": "Sunny winter day at a missile site: the thin battalion commander and exactly four young Vietnamese missile soldiers of 1972 in plain olive-green jackets, bareheaded, clean-shaven stand proudly side by side with arms on each other's shoulders in front of a missile launcher, tired happy smiles, seen from the front.",
+   "characters": [
+    "van"
+   ]
+  },
+  {
+   "narration": "Nhưng tên lửa vơi quá nhanh. Hai đêm đầu, ta bắn hơn một trăm quả.",
+   "image": "Dawn at a missile site near Hanoi: a round earth ring with six slanted launchers, five of them EMPTY and only one still carries a missile; two young Vietnamese missile soldiers of 1972 in plain olive-green jackets, bareheaded, clean-shaven stand looking worried at the empty launchers.",
+   "shots": [
+    {
+     "image": "s046b",
+     "at": 0.45
+    }
+   ],
+   "camera": {
+    "whip": {
+     "dir": "left",
+     "dur": 0.3
+    },
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1.07
+     },
+     {
+      "t": 1,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1
+     }
+    ]
+   }
+  },
+  {
+   "narration": "Lệnh truyền xuống: tên lửa, để dành cho B-52.",
+   "image": "inside a cramped dark missile control cabin of 1972: a wall of dials and knobs, three round green radar screens, a small red lamp: a missile soldier with raised open hand holds back his comrade's finger from a red button; through the open cabin door small fighter jets race past in the evening sky, and far behind them, high and big, the dark outline of a huge eight-engine bomber. Keep the top quarter of the frame simple (sky, wall top, roof or darkness), room for a big title.",
+   "title": "DÀNH TÊN LỬA\\NCHO B-52"
+  },
+  {
+   "narration": "Trong xưởng còn những quả bị chuyên gia kết luận quá hạn. Thợ ta tẩy rửa, nạp nhiên liệu mới, rồi chở thẳng ra trận địa.",
+   "image": "Night workshop full of light: Vietnamese mechanics, women and men in blue overalls with rolled-up sleeves, scrub and wash a long old faded missile on a trolley with brushes, rags and buckets, foam and water drops, determined faces, sweat drops.",
+   "shots": [
+    {
+     "image": "s048b",
+     "at": 0.62
+    },
+    {
+     "image": "s048c",
+     "at": 0.36
+    }
+   ]
+  },
+  {
+   "narration": "Người nhận là Tiểu đoàn 57 của Nguyễn Văn Phiệt. Ngày đi tuyển quân, anh từng bị loại, vì trái tim nằm bên phải.",
+   "image": "Night at a missile site: the young battalion commander with the round face stands at the roadside and receives a truck carrying a long missile under canvas, he lays one hand on the missile and nods seriously; two young Vietnamese missile soldiers of 1972 in plain olive-green jackets, bareheaded, clean-shaven beside him.",
+   "characters": [
+    "phiet"
+   ],
+   "shots": [
+    {
+     "image": "s049b",
+     "at": 0.42
+    }
+   ]
+  },
+  {
+   "narration": "Đêm thứ ba, B-52 vẫn vào theo lối cũ. Dưới đất, người ta đã chờ sẵn.",
+   "image": "Night view from far below: a long straight line of huge dark-grey B-52 bombers with very long swept-back wings and eight engines hanging in pairs under the wings, no markings one behind another follows exactly the same dotted path in the sky; on the dark ground in front long slim pale-green SA-2 missiles with small fins, each on a slanted launcher inside a round earth ring already point at that path. Nobody in the scene: no people, no figures, no faces. Keep the top quarter of the frame simple (sky, wall top, roof or darkness), room for a big title.",
+   "title": "ĐÊM THỨ BA",
+   "shots": [
+    {
+     "image": "s050b",
+     "at": 0.58
+    }
+   ]
+  },
+  {
+   "narration": "Gần sáng, trên bệ phóng của anh Phiệt chỉ còn hai quả dùng được.",
+   "image": "Before dawn at a missile site: a wide round earth ring with exactly FOUR slanted launchers: the two on the left are bare EMPTY frames, the two on the right hold one old missile each. EXACTLY TWO missiles in the whole picture, not three; the young battalion commander with the round face stands in the middle, small, seen from behind, looking at the two missiles.",
+   "characters": [
+    "phiet"
+   ]
+  },
+  {
+   "narration": "Bình thường, mỗi chiếc B-52 phải bắn hai quả. Lần này, chỉ có thể bắn từng quả một.",
+   "image": "inside a cramped dark missile control cabin of 1972: a wall of dials and knobs, three round green radar screens, a small red lamp: close view of the young battalion commander with the round face, calm and very serious, holding up exactly ONE finger to his crew; three young Vietnamese missile soldiers of 1972 in plain olive-green jackets, bareheaded, clean-shaven look at him with wide eyes and hold their breath.",
+   "characters": [
+    "phiet"
+   ],
+   "shots": [
+    {
+     "image": "s052b",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "narration": "Người từng bị loại, và hai quả tên lửa từng bị loại.",
+   "image": "Before dawn, front view: the young battalion commander with the round face stands upright between two long slim SA-2 missiles with small fins, visibly old: faded pale-green paint with scratches and a few repair patches, one on each side of him on low launchers; his right hand lies on the RIGHT side of his chest; lamp light, quiet proud look.",
+   "characters": [
+    "phiet"
+   ],
+   "camera": {
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1
+     },
+     {
+      "t": 0.45,
+      "x": 0.5,
+      "y": 0.4,
+      "z": 1.2
+     },
+     {
+      "t": 1,
+      "x": 0.5,
+      "y": 0.4,
+      "z": 1.236
+     }
+    ],
+    "ease": "out"
+   }
+  },
+  {
+   "narration": "Năm giờ chín phút. Quả thứ nhất bay lên. Một chiếc B-52 bốc cháy.",
+   "image": "Before dawn: one old faded missile bursts out of its launcher on an enormous orange flame, white smoke rolls over the earth ring; next to it the last missile still waits on its launcher; deep blue sky. Nobody in the scene: no people, no figures, no faces. Keep the top quarter of the frame simple (sky, wall top, roof or darkness), room for a big title.",
+   "title": "5 GIỜ 09",
+   "shots": [
+    {
+     "image": "s054b",
+     "at": 0.6
+    }
+   ],
+   "video": "omni"
+  },
+  {
+   "narration": "Mười phút sau, tốp khác lao vào. Quả thứ hai. Thêm một chiếc nữa.",
+   "image": "Dawn: all launchers empty now, the very last missile climbs steeply into a deep-blue and orange sky leaving one tall white smoke column, young Vietnamese missile soldiers of 1972 in plain olive-green jackets, bareheaded, clean-shaven below look up holding each other's arms, seen from behind. Keep the top quarter of the frame simple (sky, wall top, roof or darkness), room for a big title.",
+   "title": "5 GIỜ 19",
+   "shots": [
+    {
+     "image": "s055b",
+     "at": 0.62
+    }
+   ],
+   "camera": {
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1.05
+     },
+     {
+      "t": 1,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1
+     }
+    ],
+    "shake": {
+     "at": 0.2,
+     "dur": 0.5,
+     "amp": 0.01
+    }
+   }
+  },
+  {
+   "narration": "Riêng đêm ấy, ta ghi nhận hạ bảy chiếc B-52, năm chiếc rơi tại chỗ.",
+   "image": "Morning after the battle: a wide view over winter rice fields and villages around Hanoi, several separate tall columns of black smoke rise far apart on the horizon; in the foreground Vietnamese villagers of 1972 in brown and indigo peasant clothes and conical hats on a dike point at them and cheer."
+  },
+  {
+   "narration": "Chính sử Không quân Mỹ tả lại: \"Địa ngục vỡ tung.\"",
+   "image": "Seen from inside the cockpit over the shoulders of two American pilots in helmets, seen from the back: the whole night sky in front is full of rising bright orange missile lights and white bursts, the pilots duck."
+  },
+  {
+   "narration": "Ba ngày đã qua. Hà Nội vẫn còn tên lửa. Còn B-52, từ đêm 22, phải tạm tránh Hà Nội.",
+   "image": "Wide night view: on the right side the lit roofs and lake of Hanoi with a ring of missiles on launchers pointing up like a protecting fence; on the left side high in the sky three huge dark-grey B-52 bombers with very long swept-back wings and eight engines hanging in pairs under the wings, no markings make a wide turn away from the city, a curved dotted line behind them. Nobody in the scene: no people, no figures, no faces.",
+   "shots": [
+    {
+     "image": "s058b",
+     "at": 0.45
+    }
+   ]
+  },
+  {
+   "narration": "Máy bay Mỹ bay thấp cũng không yên.",
+   "image": "Daytime over Hanoi: two small grey fighter jets with bent wing tips, no markings rush very low over brown tiled roofs, while from many rooftops, factory yards and dikes at once lines of small orange tracer dots rise toward them; laundry flies up, speed lines. Nobody in the scene: no people, no figures, no faces.",
+   "camera": {
+    "whip": {
+     "dir": "right",
+     "dur": 0.3
+    },
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1.07
+     },
+     {
+      "t": 1,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1
+     }
+    ]
+   }
+  },
+  {
+   "narration": "Đêm 22, công nhân ba nhà máy trực bên súng máy cao xạ, ngay bãi sông Hồng.",
+   "image": "Night on the sandy bank of the wide Red River: Vietnamese factory workers of 1972, young women and men in dark-blue work clothes and padded jackets, some with plain steel helmets stand ready around two anti-aircraft machine guns with long thin barrels on round mounts pointing up into the sky, sandbags around; the long dark steel bridge of Hanoi far behind. Keep the top quarter of the frame simple (sky, wall top, roof or darkness), room for a big title.",
+   "title": "TỰ VỆ\\NHÀ NỘI"
+  },
+  {
+   "narration": "Một chiếc F-111 lao qua, nhanh như một đốm sáng. Họ chỉ kịp bắn đúng một loạt.",
+   "image": "Night over the river bank: a sleek dark swept-wing jet shoots past extremely low from left to right as a streak of light, one single short row of bright orange tracer dots from the ground meets its belly; Vietnamese factory workers of 1972, young women and men in dark-blue work clothes and padded jackets, some with plain steel helmets at the gun lean back from the wind."
+  },
+  {
+   "narration": "Mười chín viên đạn. Sáng hôm sau mới biết: chiếc F-111 đã rơi ở Hòa Bình.",
+   "image": "Close view on a wooden ammunition box in morning light: exactly nineteen empty brass cartridge cases standing in neat rows; two hands of a worker in dark-blue sleeves put down the last one. Only hands visible, no faces. Keep the top quarter of the frame simple (sky, wall top, roof or darkness), room for a big title.",
+   "title": "19 VIÊN ĐẠN",
+   "shots": [
+    {
+     "image": "s062b",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "narration": "Trong đội có chị Phạm Thị Viễn. Bom Mỹ đã cướp mất mẹ chị, rồi cướp nốt người cha.",
+   "image": "Grey morning: the young factory woman sits alone on a pile of broken bricks before her ruined small house, holding a folded old jacket of her father against her chest, eyes lowered, dignified sadness.",
+   "characters": [
+    "vien"
+   ]
+  },
+  {
+   "narration": "Chị chít khăn tang trắng, đứng bên mâm pháo.",
+   "image": "Portrait: the young factory woman with a plain WHITE mourning headband tied around her forehead stands upright beside an anti-aircraft machine gun, one hand on the gun mount, firm eyes looking up to the sky, wind in her hair; grey winter sky, the river behind.",
+   "characters": [
+    "vien"
+   ]
+  },
+  {
+   "narration": "Đêm 26, một trăm hai mươi chiếc B-52 cùng ập tới. Bom rơi trúng phố Khâm Thiên.",
+   "image": "Night sky seen from old roofs in Hanoi: very many huge dark-grey B-52 bombers with very long swept-back wings and eight engines hanging in pairs under the wings, no markings come at the same time from the left, the right and the middle in many small triangles, filling the sky; searchlight beams. Nobody in the scene: no people, no figures, no faces. Keep the top quarter of the frame simple (sky, wall top, roof or darkness), room for a big title.",
+   "title": "KHÂM THIÊN\\N26/12",
+   "shots": [
+    {
+     "image": "s065b",
+     "at": 0.6
+    }
+   ],
+   "camera": {
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1.05
+     },
+     {
+      "t": 1,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1
+     }
+    ],
+    "shake": {
+     "at": 0.2,
+     "dur": 0.5,
+     "amp": 0.01
+    }
+   }
+  },
+  {
+   "narration": "Gần ba trăm người chết. Năm mươi lăm người trong đó là trẻ em.",
+   "image": "Close quiet view on broken bricks: a small cloth school bag, a wooden spinning top, a rag doll and a few very small sandals lie in a neat row covered with grey dust. Nobody in the scene: no people, no figures, no faces.",
+   "camera": {
+    "black": 0.4,
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1
+     },
+     {
+      "t": 1,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1.06
+     }
+    ]
+   }
+  },
+  {
+   "narration": "Cũng đêm ấy, các bệ phóng quanh Hà Nội đã đầy tên lửa trở lại.",
+   "image": "Night at a missile site near Hanoi: a full ring of long slim pale-green SA-2 missiles with small fins, each on a slanted launcher inside a round earth ring, every launcher carries a missile, all pointing up to the navy sky; young Vietnamese missile soldiers of 1972 in plain olive-green jackets, bareheaded, clean-shaven stand ready beside them with raised heads."
+  },
+  {
+   "narration": "Đêm 27, Phạm Tuân lái MiG-21 cất cánh từ Yên Bái, lách qua đám tiêm kích hộ tống.",
+   "image": "Night at a small mountain airfield: a small silver MiG-21 jet with delta wings, a long pointed nose and no markings races along the runway and lifts off with a long orange flame at its tail, dark mountains behind, runway lamps, two ground crew men crouch and wave, seen from behind. Keep the top quarter of the frame simple (sky, wall top, roof or darkness), room for a big title.",
+   "title": "27/12",
+   "shots": [
+    {
+     "image": "s068b",
+     "at": 0.58
+    }
+   ]
+  },
+  {
+   "narration": "Trước mặt anh là hai dãy đèn. B-52 đang bật đèn cho máy bay hộ tống bay theo.",
+   "image": "Night view from inside a small jet cockpit over the pilot's helmet, seen from behind: far ahead in the black sky two parallel rows of small yellow lights and the dim outline of two huge long-winged bombers; moonlit clouds below."
+  },
+  {
+   "narration": "Mặt đất ra lệnh bắn. Anh đáp: \"Chờ tí.\"",
+   "image": "Close view in a small jet cockpit at night: the young pilot with raised visor, calm sharp eyes looking ahead, one hand a little raised as if to say wait, a tiny patient half-smile; dim green instrument light.",
+   "characters": [
+    "tuan"
+   ],
+   "camera": {
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1
+     },
+     {
+      "t": 0.45,
+      "x": 0.5,
+      "y": 0.4,
+      "z": 1.3
+     },
+     {
+      "t": 1,
+      "x": 0.5,
+      "y": 0.4,
+      "z": 1.3390000000000002
+     }
+    ],
+    "ease": "out"
+   }
+  },
+  {
+   "narration": "Lệnh lần hai. Vẫn chờ. Anh muốn tới thật gần.",
+   "image": "Night sky: a small silver MiG-21 jet with delta wings, a long pointed nose and no markings flies close behind and a little below a gigantic dark-grey eight-engine bomber, the bomber's huge tail and rows of lights fill most of the picture, the jet looks tiny. Nobody in the scene: no people, no figures, no faces."
+  },
+  {
+   "narration": "Lệnh lần ba, anh phóng cả hai quả. Một vầng lửa bùng lên, chiếc MiG lao vọt qua.",
+   "image": "Night sky high above the clouds: a small silver MiG-21 jet with delta wings, a long pointed nose and no markings has just fired two bright small missiles side by side toward the tail of a huge dark-grey eight-engine bomber on the left; bright trails, speed lines, moon. Nobody in the scene: no people, no figures, no faces.",
+   "shots": [
+    {
+     "image": "s072b",
+     "at": 0.45
+    }
+   ]
+  },
+  {
+   "narration": "Cùng đêm, Tiểu đoàn 72 nghe tin Khâm Thiên ngay trong xe chờ trận. Cả kíp lặng người.",
+   "image": "inside a cramped dark missile control cabin of 1972: a wall of dials and knobs, three round green radar screens, a small red lamp: a missile crew of exactly five young Vietnamese soldiers in plain olive-green jackets sits silent with lowered heads, one clenches his fist on the desk, one covers his eyes with his hand; the commander, about 35, holds a telephone receiver lowered in his hand."
+  },
+  {
+   "narration": "Ba người ngồi trước màn hình đều là sinh viên đại học.",
+   "image": "Three young Vietnamese students of 1972, exactly three, one with round glasses, walk smiling out of a yellow university building in Hanoi in white shirts with books under their arms; sunny day, green trees."
+  },
+  {
+   "narration": "Hai mươi ba giờ ba phút, họ bắt được dải nhiễu. Hai quả tên lửa, cách nhau sáu giây.",
+   "image": "Extreme close view of a round green radar screen: the whole screen is filled with thin messy green noise stripes and in the middle stands ONE thick smooth vertical pale-green band, much brighter and wider than the rest; NO sweeping beam, NO circles; at the edge of the frame a young man with round glasses, plain olive-green jacket, watches it closely, one hand on a small wheel; green light on his glasses.",
+   "title": "23 GIỜ 03",
+   "shots": [
+    {
+     "image": "s075b",
+     "at": 0.48
+    }
+   ]
+  },
+  {
+   "narration": "Chiếc B-52 bốc cháy ngay trên trời Hà Nội, khi chưa kịp cắt bom.",
+   "image": "Night above the roofs and lakes of Hanoi: a huge dark-grey eight-engine bomber wrapped in bright orange flames with a long trail of black smoke, falling slowly like a giant torch that lights up the whole city orange; tiny people on the roofs raise their arms, seen from behind."
+  },
+  {
+   "narration": "Một phần thân rơi xuống hồ Hữu Tiệp, giữa làng hoa Ngọc Hà.",
+   "image": "Daylight: a big broken piece of a dark-grey bomber with a wheel sticks out of a small green pond between old low Hanoi houses and small vegetable and flower gardens; Hanoi townspeople of 1972 in dark padded cotton jackets, woollen scarves and conical hats stand on the bank and look at it, amazed."
+  },
+  {
+   "narration": "Đêm sau, tới lượt Vũ Xuân Thiều. Anh áp sát một chiếc B-52, bắn cháy nó ở cự ly rất gần.",
+   "image": "Night sky over dark mountains: a small silver MiG-21 jet with delta wings, a long pointed nose and no markings extremely close behind the tail of a gigantic dark-grey eight-engine bomber, the bomber already burns bright orange in the middle and the light shines on the small jet. Nobody in the scene: no people, no figures, no faces. Keep the top quarter of the frame simple (sky, wall top, roof or darkness), room for a big title.",
+   "title": "28/12"
+  },
+  {
+   "narration": "Rồi mặt đất gọi mãi, không còn nghe anh trả lời.",
+   "image": "A quiet command room at night: three Vietnamese air force officers in plain olive uniforms stand around a table with a big old microphone and a headset, one bends to the microphone calling, the others listen motionless with sad worried eyes; a clock with plain marks and no numerals.",
+   "shots": [
+    {
+     "image": "s079b",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "narration": "Ngày 30 tháng 12, Mỹ ngừng ném bom Hà Nội. Bốn tuần sau, Hiệp định Paris được ký.",
+   "image": "Calm sunny morning over Hanoi: clear blue sky, people climb out of the round shelter holes along an old Hanoi street in winter 1972: low ochre-yellow houses with brown tiled roofs and green shutters, bicycles, and round one-person shelter holes with concrete lids along the pavement, look up and breathe out, a girl stretches her arms. Keep the top quarter of the frame simple (sky, wall top, roof or darkness), room for a big title.",
+   "title": "30/12/1972",
+   "shots": [
+    {
+     "image": "s080b",
+     "at": 0.55
+    }
+   ],
+   "camera": {
+    "black": 0.4,
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1
+     },
+     {
+      "t": 1,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1.06
+     }
+    ]
+   }
+  },
+  {
+   "narration": "Mỹ rút quân. Đúng như lời Bác dặn: thua trên bầu trời Hà Nội rồi mới chịu thua.",
+   "image": "Early 1973: American airmen of 1972 in plain olive-green flight suits with nothing written on them with duffel bags walk up the ramp of a big grey transport plane in a long line, ALL seen from the back; tropical evening sky.",
+   "shots": [
+    {
+     "image": "s081b",
+     "at": 0.42
+    }
+   ]
+  },
+  {
+   "narration": "Việt Nam ghi nhận bắn rơi ba mươi tư chiếc B-52. Phía Mỹ nhận mất mười lăm.",
+   "image": "(HyperFrames: 34 và 15)",
+   "video": "hf",
+   "veoAudio": false
+  },
+  {
+   "narration": "Vậy, không nhìn thấy, thì bắn trúng bằng cách nào?",
+   "image": "Front view through the glass of a big round green radar screen full of white stripes: behind it the lit faces of three young young Vietnamese missile soldiers of 1972 in plain olive-green jackets, bareheaded, clean-shaven look straight at the viewer with intense searching eyes."
+  },
+  {
+   "narration": "Bằng những người dám đi tìm nó từ sớm, rồi học cho tới khi màn sương cũng thành dấu vết.",
+   "image": "Moonlit road in central Vietnam: a line of young Vietnamese missile soldiers of 1972 in plain olive-green jackets, bareheaded, clean-shaven with leaves on their backs walks forward into thick white fog, the first one holds a lamp whose light opens a clear path through the fog; seen from behind.",
+   "shots": [
+    {
+     "image": "s084b",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "narration": "Bằng người thợ không chịu bỏ đi một quả tên lửa cũ.",
+   "image": "Warm workshop light: an old Vietnamese mechanic with short grey hair, clean-shaven, blue overalls, gently wipes the nose of an old faded missile with a cloth like something precious, a satisfied smile."
+  },
+  {
+   "narration": "Và bằng những người lính, chỉ còn hai quả, vẫn bình tĩnh bắn từng quả một.",
+   "image": "Sunrise at a missile site: the young battalion commander with the round face sits on an earth wall with a tin cup of tea, tired and peaceful, behind him two EMPTY launchers with thin smoke; golden light.",
+   "characters": [
+    "phiet"
+   ]
+  },
+  {
+   "narration": "Mảnh xác B-52 đến nay vẫn nằm giữa hồ Hữu Tiệp. Quanh hồ, trẻ con tan học vẫn ríu rít đi qua.",
+   "image": "Hanoi today: a small green pond surrounded by narrow colourful houses, in the middle of the water a big rusty broken piece of a bomber with a wheel; happy schoolchildren in white shirts and red scarves with school bags walk past along the railing, sunny afternoon."
+  },
+  {
+   "narration": "Cảm ơn bạn đã thức cùng Vy qua mười hai đêm Hà Nội.",
+   "image": "Peaceful winter night over Hanoi today: the old stone Turtle Tower on its little island in the lake, warm lights of houses mirrored in the water, a wide calm starry EMPTY sky, a young couple sits on a bench at the bank, seen from behind.",
+   "video": "omni"
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "key": "27eba669b868",
+ "duration": 3.3175,
+ "words": [
+  {
+   "start": 0.141,
+   "end": 0.311,
+   "text": "Và"
+  },
+  {
+   "start": 0.311,
+   "end": 0.608,
+   "text": "chính"
+  },
+  {
+   "start": 0.608,
+   "end": 0.862,
+   "text": "tiểu"
+  },
+  {
+   "start": 0.862,
+   "end": 1.116,
+   "text": "đoàn"
+  },
+  {
+   "start": 1.116,
+   "end": 1.286,
+   "text": "ấy"
+  },
+  {
+   "start": 1.286,
+   "end": 1.456,
+   "text": "đã"
+  },
+  {
+   "start": 1.456,
+   "end": 1.668,
+   "text": "bắn"
+  },
+  {
+   "start": 1.668,
+   "end": 1.88,
+   "text": "rơi"
+  },
+  {
+   "start": 1.88,
+   "end": 2.176,
+   "text": "chiếc"
+  },
+  {
+   "start": 2.176,
+   "end": 2.431,
+   "text": "B-52"
+  },
+  {
+   "start": 2.431,
+   "end": 2.643,
+   "text": "đầu"
+  },
+  {
+   "start": 2.643,
+   "end": 3.001,
+   "text": "tiên."
+  }
+ ]
+}

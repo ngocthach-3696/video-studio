@@ -1,0 +1,76 @@
+{
+ "key": "c891e84a17b0",
+ "duration": 4.048938,
+ "words": [
+  {
+   "start": 0,
+   "end": 0.251,
+   "text": "Từng"
+  },
+  {
+   "start": 0.251,
+   "end": 0.501,
+   "text": "kinh"
+  },
+  {
+   "start": 0.501,
+   "end": 0.835,
+   "text": "nghiệm"
+  },
+  {
+   "start": 0.835,
+   "end": 1.086,
+   "text": "được"
+  },
+  {
+   "start": 1.086,
+   "end": 1.295,
+   "text": "gom"
+  },
+  {
+   "start": 1.295,
+   "end": 1.503,
+   "text": "vào"
+  },
+  {
+   "start": 1.503,
+   "end": 1.712,
+   "text": "một"
+  },
+  {
+   "start": 1.712,
+   "end": 1.963,
+   "text": "cuốn"
+  },
+  {
+   "start": 1.963,
+   "end": 2.13,
+   "text": "sổ"
+  },
+  {
+   "start": 2.13,
+   "end": 2.339,
+   "text": "bìa"
+  },
+  {
+   "start": 2.339,
+   "end": 2.583,
+   "text": "đỏ:"
+  },
+  {
+   "start": 2.715,
+   "end": 3.007,
+   "text": "\"Cách"
+  },
+  {
+   "start": 3.007,
+   "end": 3.257,
+   "text": "đánh"
+  },
+  {
+   "start": 3.257,
+   "end": 3.638,
+   "text": "B-52\"."
+  }
+ ]
+}

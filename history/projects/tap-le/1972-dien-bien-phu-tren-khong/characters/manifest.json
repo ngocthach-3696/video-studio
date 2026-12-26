@@ -1,0 +1,23 @@
+{
+ "thuan": {
+  "provider": "manual"
+ },
+ "van": {
+  "provider": "manual"
+ },
+ "phiet": {
+  "provider": "manual"
+ },
+ "vien": {
+  "provider": "manual"
+ },
+ "tuan": {
+  "provider": "manual"
+ },
+ "bac-1969": {
+  "provider": "manual"
+ },
+ "giap-1975": {
+  "provider": "manual"
+ }
+}

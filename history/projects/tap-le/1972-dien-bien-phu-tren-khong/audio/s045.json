@@ -1,0 +1,81 @@
+{
+ "key": "db74090b65a7",
+ "duration": 3.970563,
+ "words": [
+  {
+   "start": 0.177,
+   "end": 0.329,
+   "text": "Cả"
+  },
+  {
+   "start": 0.329,
+   "end": 0.597,
+   "text": "chiến"
+  },
+  {
+   "start": 0.597,
+   "end": 0.87,
+   "text": "dịch,"
+  },
+  {
+   "start": 1.017,
+   "end": 1.247,
+   "text": "tiểu"
+  },
+  {
+   "start": 1.247,
+   "end": 1.476,
+   "text": "đoàn"
+  },
+  {
+   "start": 1.476,
+   "end": 1.667,
+   "text": "của"
+  },
+  {
+   "start": 1.667,
+   "end": 1.858,
+   "text": "ông"
+  },
+  {
+   "start": 1.858,
+   "end": 2.087,
+   "text": "được"
+  },
+  {
+   "start": 2.087,
+   "end": 2.278,
+   "text": "ghi"
+  },
+  {
+   "start": 2.278,
+   "end": 2.508,
+   "text": "nhận"
+  },
+  {
+   "start": 2.508,
+   "end": 2.699,
+   "text": "bắn"
+  },
+  {
+   "start": 2.699,
+   "end": 2.89,
+   "text": "rơi"
+  },
+  {
+   "start": 2.89,
+   "end": 3.081,
+   "text": "bốn"
+  },
+  {
+   "start": 3.081,
+   "end": 3.348,
+   "text": "chiếc"
+  },
+  {
+   "start": 3.348,
+   "end": 3.671,
+   "text": "B-52."
+  }
+ ]
+}
