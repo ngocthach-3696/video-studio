@@ -1,0 +1,1188 @@
+{
+ "title": "Đường Trường Sơn",
+ "series": "Tập lẻ",
+ "preset": "cartoon-flat",
+ "format": "9:16",
+ "imageProvider": "manual",
+ "animate": "flow",
+ "animateScope": "marked",
+ "clipSpeed": "original",
+ "veoAudio": {
+  "volume": 1,
+  "lufs": -24
+ },
+ "motion": "alternate",
+ "pace": {
+  "tail": 2.5
+ },
+ "tts": "manual",
+ "voiceNote": "vibi.pro, giọng Tuấn Anh = ElevenLabs HG0MlJIknmaXREpTckfK, eleven_v3, stability 0.5, speed 1, lời từ tts-ngat-nhip.txt",
+ "brand": {
+  "logo": "auto",
+  "watermark": null,
+  "logoWidth": 0.18,
+  "logoOpacity": 0.7,
+  "logoBlur": 0.8,
+  "logoMarginX": 0.06
+ },
+ "loudnorm": -16,
+ "music": "projects/tap-le/duong-truong-son/music/bgm.wav",
+ "musicStart": 0,
+ "musicVolume": 1,
+ "subtitles": false,
+ "titleStyle": {
+  "marginV": 190
+ },
+ "characters": {
+  "bam": {
+   "name": "Võ Bẩm, người mở đường 559",
+   "look": "officer of 44, square face, plain olive uniform"
+  },
+  "sinh": {
+   "name": "Nguyễn Viết Sinh, chiến sĩ gùi hàng",
+   "look": "small wiry porter of 22, brown clothes"
+  },
+  "dam": {
+   "name": "Nguyễn Đàm, binh trạm trưởng",
+   "look": "officer of 40, lean, plain olive uniform"
+  },
+  "phan": {
+   "name": "Phạm Thị Phàn, nữ lái xe Trường Sơn",
+   "look": "tiny woman driver of 20, two braids"
+  },
+  "khang": {
+   "name": "Nguyễn Khang, Binh trạm 34",
+   "look": "witty soldier of 30, soft cap"
+  },
+  "nguyen": {
+   "name": "Đồng Sỹ Nguyên, Tư lệnh Trường Sơn",
+   "look": "tall commander of 48, crew cut"
+  },
+  "mai": {
+   "name": "Lê Thị Mai, thanh niên xung phong",
+   "look": "young volunteer woman, short bob hair"
+  }
+ },
+ "scenes": [
+  {
+   "narration": "Trường Sơn, năm 1968. Máy nghe trộm của Mỹ bắt được tiếng một đoàn xe.",
+   "image": "Night in dense tall green jungle of the Truong Son mountains with vines, ferns and steep limestone hills: in the foreground, very large, a fake metal plant: a thin dark-green metal tube stuck in the ground like a spike, with four stiff thin leaf-like antenna twigs on top, looking almost like a small jungle shrub, small white sound waves enter its twigs; behind it a dark empty jungle gorge. Nobody in the scene: no people, no figures, no faces. Night, flat navy sky.",
+   "title": "MỘT TRẬN BOM,\\NMỘT CHIẾC ĐÀI",
+   "shots": [
+    {
+     "image": "s001b",
+     "at": 0.314
+    }
+   ],
+   "titleSize": 92,
+   "video": "omni"
+  },
+  {
+   "narration": "Pháo đài bay B-52 lập tức kéo tới, rải bom kín cả hẻm núi.",
+   "image": "Night sky over a narrow jungle gorge between steep limestone cliffs: three huge dark-grey B-52 bombers with very long swept-back wings and eight engines hanging in pairs under the wings, no markings fly in a triangle high above, and the whole gorge below glows with a long row of orange explosions and rolling smoke. Nobody in the scene: no people, no figures, no faces.",
+   "video": "omni"
+  },
+  {
+   "narration": "Nhưng dưới ấy không có chiếc xe nào.",
+   "image": "Night: a narrow winding red-earth jungle road at the bottom of a rocky gorge, completely EMPTY, no vehicles at all; fresh round smoking craters on both sides, drifting grey smoke, a few glowing embers on burnt branches. Nobody in the scene: no people, no figures, no faces.",
+   "video": "omni"
+  },
+  {
+   "narration": "Cũng không có một bóng người.",
+   "image": "Night in a rocky jungle gorge: an empty clearing with only smoke, bent ferns and one big owl on a broken branch looking around in surprise with huge round eyes. Nobody in the scene: no people, no figures, no faces.",
+   "video": "omni"
+  },
+  {
+   "narration": "Chỉ có một chiếc đài cũ, đang phát lại tiếng động cơ.",
+   "image": "Night, close view: an old battered portable 1960s radio tape recorder: a dark-brown box with a carrying handle, two small round tape reels on the front, one round speaker grille, a bent silver antenna and a strip of cloth tape on one corner, stands alone on a flat mossy rock among ferns, large in the middle of the frame, its two reels turning, white sound waves come out of the speaker; thin smoke behind. Nobody in the scene: no people, no figures, no faces.",
+   "title": "CHIẾC ĐÀI CŨ",
+   "video": "omni"
+  },
+  {
+   "narration": "Bộ đội ta đã đặt nó ở đó.",
+   "image": "Night jungle: two young Vietnamese soldiers of the jungle road in plain olive-green uniforms, soft plain olive cloth caps with nothing on them, black rubber sandals, clean-shaven crouch behind ferns with a cheeky satisfied smile and look at an old battered portable 1960s radio tape recorder: a dark-brown box with a carrying handle, two small round tape reels on the front, one round speaker grille, a bent silver antenna and a strip of cloth tape on one corner, which stands on a flat mossy rock in front of them; one of them holds one finger to his lips.",
+   "video": "omni"
+  },
+  {
+   "narration": "Suốt cuộc chiến, gần bốn triệu tấn bom đạn trút xuống Trường Sơn.",
+   "image": "Wide high view of endless dense tall green jungle of the Truong Son mountains with vines, ferns and steep limestone hills in daylight: very many separate columns of smoke rise over the green mountains to the horizon, high above in the sky several huge dark-grey B-52 bombers with very long swept-back wings and eight engines hanging in pairs under the wings, no markings in rows drop long lines of small dark bombs. Nobody in the scene: no people, no figures, no faces.",
+   "title": "4 TRIỆU TẤN BOM",
+   "shots": [
+    {
+     "image": "s007b",
+     "at": 0.262
+    }
+   ]
+  },
+  {
+   "narration": "Hai mươi nghìn máy nghe trộm rải khắp rừng.",
+   "image": "Daylight over dense tall green jungle of the Truong Son mountains with vines, ferns and steep limestone hills: a low grey propeller plane without markings drops many thin dark-green metal tubes; dozens of them fall in the sky, some under small green parachutes, others already stand between the ferns like strange plants. Nobody in the scene: no people, no figures, no faces.",
+   "title": "20.000\\NMÁY NGHE TRỘM",
+   "video": "omni"
+  },
+  {
+   "narration": "Vậy mà con đường không đứt. Vì sao?",
+   "image": "Late afternoon: a narrow winding red-earth jungle road winds unbroken over green mountains to the horizon between many round old bomb craters; a long line of small old rounded olive-green 1960s army cargo trucks with canvas-covered beds and fresh leaves tied all over them, no markings keeps driving on it in warm orange light.",
+   "title": "VÌ SAO\\NKHÔNG ĐỨT?",
+   "video": "omni"
+  },
+  {
+   "narration": "Hôm nay, hãy cùng Vy đi dọc Trường Sơn để tìm câu trả lời nhé.",
+   "image": "Sunny morning at the start of a narrow winding red-earth jungle road leading under huge green trees into the mountains, seen from the traveller's eye level like an invitation; sunbeams between the leaves, butterflies, an old wooden signpost with one COMPLETELY BLANK board on the left. Nobody in the scene: no people, no figures, no faces."
+  },
+  {
+   "narration": "Ngày 19 tháng 5 năm 1959, Thượng tá Võ Bẩm nhận lệnh mở một con đường bí mật vào Nam.",
+   "image": "A simple office in Hanoi in 1959 with ochre walls and green shutters: the officer with the square face stands upright before a big wall map that shows only plain green mountains and one thin dotted line, he listens gravely and nods.",
+   "title": "19/5/1959",
+   "characters": [
+    "bam"
+   ],
+   "shots": [
+    {
+     "image": "s011b",
+     "at": 0.624
+    }
+   ],
+   "camera": {
+    "whip": {
+     "dir": "left",
+     "dur": 0.3
+    },
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1.07
+     },
+     {
+      "t": 1,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1
+     }
+    ]
+   }
+  },
+  {
+   "narration": "Đơn vị mang tên Đoàn 559. Ban đầu chỉ có khoảng năm trăm người, vào rừng dưới cái tên công nhân khai thác gỗ.",
+   "image": "Edge of a deep jungle in 1959: a long line of Vietnamese men of 1959 disguised as loggers in plain brown and indigo peasant clothes, cloth head scarves, rubber sandals, clean-shaven carrying axes, saws and bundles walks away along a stream into the trees, looking innocent.",
+   "shots": [
+    {
+     "image": "s012b",
+     "at": 0.587
+    }
+   ]
+  },
+  {
+   "narration": "Họ dặn nhau: đi không dấu, nấu không khói, nói không tiếng.",
+   "image": "Jungle twilight: a line of Vietnamese men of 1959 disguised as loggers in plain brown and indigo peasant clothes, cloth head scarves, rubber sandals, clean-shaven walks barefoot-quiet on stones in a stream so that no footprints remain; the first man turns to the viewer with one finger on his lips.",
+   "title": "NÓI\\NKHÔNG TIẾNG",
+   "shots": [
+    {
+     "image": "s013b",
+     "at": 0.458
+    }
+   ]
+  },
+  {
+   "narration": "Tháng 8 năm ấy, chuyến hàng đầu tiên lên đường. Tất cả nằm trên lưng người.",
+   "image": "Misty August dawn at the foot of high green mountains: a small group of Vietnamese men of 1959 disguised as loggers in plain brown and indigo peasant clothes, cloth head scarves, rubber sandals, clean-shaven in single file climbs a steep path, each carrying a heavy long bundle wrapped in brown cloth on his back; seen from behind and below.",
+   "shots": [
+    {
+     "image": "s014b",
+     "at": 0.64
+    }
+   ]
+  },
+  {
+   "narration": "Tám ngày đêm băng rừng, súng đạn tới nơi an toàn.",
+   "image": "Rainy jungle: Vietnamese men of 1959 disguised as loggers in plain brown and indigo peasant clothes, cloth head scarves, rubber sandals, clean-shaven pull each other up a slippery steep rock with a vine rope, heavy wrapped bundles on their backs, wet leaves, determined faces.",
+   "shots": [
+    {
+     "image": "s015b",
+     "at": 0.49
+    }
+   ]
+  },
+  {
+   "narration": "Những năm sau đó, con đường lớn lên từ những đôi vai như thế.",
+   "image": "dense tall green jungle of the Truong Son mountains with vines, ferns and steep limestone hills: a very long line of porters in plain olive and brown clothes with a tall wooden back frame loaded high with tightly tied sacks on every back winds up the mountain on a narrow path, tiny at the top and large in front, seen from behind."
+  },
+  {
+   "narration": "Có một chàng trai Nghệ An tên là Nguyễn Viết Sinh.",
+   "image": "Portrait in the jungle: the small wiry young porter stands with a tall wooden back frame loaded high with tightly tied sacks on his back that rises above his head, both hands hold the shoulder straps, he smiles brightly and honestly at the viewer; sunbeams.",
+   "title": "NGUYỄN VIẾT SINH",
+   "characters": [
+    "sinh"
+   ]
+  },
+  {
+   "narration": "Anh nặng chừng năm mươi lăm cân. Có hôm, anh gùi tới bảy mươi lăm cân hàng.",
+   "image": "Funny size comparison on a jungle path: the small wiry young porter bends deeply forward under an enormous load of sacks on his back frame, bigger and heavier than himself, step by step uphill, sweat drops, teeth clenched but cheerful eyes.",
+   "characters": [
+    "sinh"
+   ],
+   "shots": [
+    {
+     "image": "s018b",
+     "at": 0.44
+    }
+   ],
+   "camera": {
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1
+     },
+     {
+      "t": 0.45,
+      "x": 0.5,
+      "y": 0.45,
+      "z": 1.3
+     },
+     {
+      "t": 1,
+      "x": 0.5,
+      "y": 0.45,
+      "z": 1.3390000000000002
+     }
+    ],
+    "ease": "out"
+   }
+  },
+  {
+   "narration": "Quai gùi thít vào vai đến tứa máu, rồi thành chai.",
+   "image": "Close view from behind of a porter's shoulder in a worn brown shirt: a wide rough woven strap presses deep into the cloth, the shirt is rubbed thin and patched there, sweat drops; a hand grips the strap. No wound, no blood, no bare skin."
+  },
+  {
+   "narration": "Mùa mưa năm 1962, đơn vị anh đứt bữa, phải ăn măng rừng hơn mười ngày.",
+   "image": "Heavy rain at a leaf-roof jungle shelter in 1962: the small wiry young porter and three thin comrades sit around a small smoking pot with boiled bamboo shoots, hungry faces, each with a tin bowl; rain curtains outside.",
+   "characters": [
+    "sinh"
+   ],
+   "shots": [
+    {
+     "image": "s020b",
+     "at": 0.543
+    }
+   ]
+  },
+  {
+   "narration": "Gạo vẫn ở ngay trên lưng. Nhưng đó là gạo của chiến trường, không ai động tới.",
+   "image": "Inside the same leaf shelter: a row of full rice sacks stands dry under a cover, neatly tied and untouched; the small wiry young porter gently pulls the cover over them against the rain, his own tin bowl with bamboo shoots on the ground.",
+   "characters": [
+    "sinh"
+   ],
+   "shots": [
+    {
+     "image": "s021b",
+     "at": 0.333
+    }
+   ]
+  },
+  {
+   "narration": "Cộng lại, anh đã gùi hàng qua hơn bốn mươi mốt nghìn cây số.",
+   "image": "A wide green mountain landscape with many ridges one behind the other: a thin dotted path goes over all of them to the horizon; the small wiry young porter with a tall wooden back frame loaded high with tightly tied sacks walks along the nearest ridge, seen from the side, big sky.",
+   "title": "41.025 KM",
+   "characters": [
+    "sinh"
+   ]
+  },
+  {
+   "narration": "Dài hơn một vòng Trái Đất.",
+   "image": "(HyperFrames: vòng Trái Đất)",
+   "video": "hf",
+   "veoAudio": false
+  },
+  {
+   "narration": "Nhưng chiến trường ngày một lớn, đôi vai không gánh kịp nữa. Phải có xe.",
+   "image": "A jungle supply station: a mountain of sacks, wooden crates and drums is piled up high under the trees; three exhausted porters with empty back frames stand before it and look up, scratching their heads.",
+   "camera": {
+    "whip": {
+     "dir": "right",
+     "dur": 0.3
+    },
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1.07
+     },
+     {
+      "t": 1,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1
+     }
+    ]
+   }
+  },
+  {
+   "narration": "Từ năm 1965, xe tải nối nhau vào Trường Sơn.",
+   "image": "Morning: a long row of old rounded olive-green 1960s army cargo trucks with canvas-covered beds and fresh leaves tied all over them, no markings drives one behind the other around the bends of a narrow winding red-earth jungle road in green mountains, the first truck very large in front, its young driver leans out of the window and laughs.",
+   "title": "1965"
+  },
+  {
+   "narration": "Có xe là có tiếng động, có bụi, có ánh đèn. Con đường không còn giấu được.",
+   "image": "Dusk: an old rounded olive-green 1960s army cargo truck with a canvas-covered bed and fresh leaves tied all over it, no markings rattles toward the viewer on a narrow winding red-earth jungle road, a huge red dust cloud behind it, two yellow light beams, engine noise as white zigzag lines; birds fly up from the trees.",
+   "shots": [
+    {
+     "image": "s026b",
+     "at": 0.595
+    }
+   ]
+  },
+  {
+   "narration": "Máy bay Mỹ tìm tới, đánh vào từng con đèo, từng bến phà.",
+   "image": "Daylight: exactly three small grey fighter jets with bent wing tips, no markings dive toward a narrow road on a steep green mountain pass, small dark bombs fall, brown earth fountains and smoke along the road. Nobody in the scene: no people, no figures, no faces.",
+   "shots": [
+    {
+     "image": "s027b",
+     "at": 0.768
+    }
+   ],
+   "camera": {
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1.05
+     },
+     {
+      "t": 1,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1
+     }
+    ],
+    "shake": {
+     "at": 0.2,
+     "dur": 0.5,
+     "amp": 0.01
+    }
+   }
+  },
+  {
+   "narration": "Năm 1968, bom chặn đường, xăng không vào được. Có lúc cả nghìn chiếc xe nằm chờ.",
+   "image": "1968, a hidden jungle parking place: very many old rounded olive-green 1960s army cargo trucks with canvas-covered beds and fresh leaves tied all over them, no markings stand close together in long still rows under the trees; a young driver holds an empty jerrycan upside down, one single drop falls from it, worried face.",
+   "shots": [
+    {
+     "image": "s028b",
+     "at": 0.325
+    }
+   ]
+  },
+  {
+   "narration": "Ở Quảng Bình, bộ đội bọc xăng trong túi ni lông, cho vào ba lô rồi cõng qua bãi lầy.",
+   "image": "Quang Binh in 1968: a line of young Vietnamese soldiers of the jungle road in plain olive-green uniforms, soft plain olive cloth caps with nothing on them, black rubber sandals, clean-shaven walks up to their knees through a wide brown swamp, each carries on his back a cloth backpack with a bulging transparent plastic bag of pale-yellow fuel inside; grey sky, reeds.",
+   "title": "GÙI XĂNG",
+   "shots": [
+    {
+     "image": "s029b",
+     "at": 0.25
+    }
+   ]
+  },
+  {
+   "narration": "Năm trăm người lội bùn suốt một ngày, chỉ đủ đổ đầy hai xe bồn.",
+   "image": "Wide high view: an endless curved line of hundreds of tiny young Vietnamese soldiers of the jungle road in plain olive-green uniforms, soft plain olive cloth caps with nothing on them, black rubber sandals, clean-shaven with bulging backpacks crosses a huge brown mud swamp; at the far end on firm ground stand only two small olive-green tank trucks.",
+   "shots": [
+    {
+     "image": "s030b",
+     "at": 0.603
+    }
+   ]
+  },
+  {
+   "narration": "Xăng ngấm qua túi, bốn mươi người bỏng rộp lưng. Có người không qua khỏi.",
+   "image": "Evening at a jungle aid station: young Vietnamese soldiers of the jungle road in plain olive-green uniforms, soft plain olive cloth caps with nothing on them, black rubber sandals, clean-shaven with tired pained faces sit in a row on a bamboo bench, fresh clean white cloth over their shoulders and backs; a young nurse in olive green pours water from a bowl over a cloth. Calm, sad, no wounds visible.",
+   "shots": [
+    {
+     "image": "s031b",
+     "at": 0.671
+    }
+   ]
+  },
+  {
+   "narration": "Binh trạm trưởng Nguyễn Đàm nói: \"Giá đắt quá, ta phải tìm cách khác.\"",
+   "image": "In a jungle hut by lamp light: the lean officer has taken off his cap and looks at a row of empty wet cloth backpacks hanging on a line, sad and firm, one fist on the wooden table.",
+   "characters": [
+    "dam"
+   ]
+  },
+  {
+   "narration": "Họ gom ống cao su, cuốn tôn thành ống. Vẫn thiếu, thì đục rỗng cây tre rừng mà nối vào.",
+   "image": "Busy jungle workshop under a leaf roof: young Vietnamese soldiers of the jungle road in plain olive-green uniforms, soft plain olive cloth caps with nothing on them, black rubber sandals, clean-shaven bend sheets of tin around a log into tubes, others join black rubber hoses; pieces of pipe lie everywhere, hammers.",
+   "shots": [
+    {
+     "image": "s033b",
+     "at": 0.448
+    }
+   ]
+  },
+  {
+   "narration": "Xăng được bơm lên đỉnh đèo, rồi tự chảy xuống trong lòng những ống tre.",
+   "image": "Side view of a green mountain pass in daylight like a clear picture: a long thin line of joined yellow-green bamboo pipes on wooden forks runs from the very top of the pass down the whole slope to a small olive tank truck at the bottom; a few tiny young Vietnamese soldiers of the jungle road in plain olive-green uniforms, soft plain olive cloth caps with nothing on them, black rubber sandals, clean-shaven stand along the pipe.",
+   "title": "ỐNG TRE\\NDẪN XĂNG",
+   "shots": [
+    {
+     "image": "s034b",
+     "at": 0.394
+    }
+   ]
+  },
+  {
+   "narration": "Cũng năm ấy, đường ống thép bắt đầu được lắp. Nó sẽ vượt Trường Sơn, vào tận miền Đông Nam Bộ.",
+   "image": "(HyperFrames: bản đồ đường ống xăng)",
+   "video": "hf",
+   "veoAudio": false
+  },
+  {
+   "narration": "Có xăng, xe lại lăn bánh. Sau vô lăng, có cả những cô gái tuổi đôi mươi.",
+   "image": "Cab of a jungle truck in morning light, seen through the windshield frame: the tiny young woman driver with two braids sits proudly behind a big steering wheel and smiles, leaves around the window.",
+   "characters": [
+    "phan"
+   ]
+  },
+  {
+   "narration": "Đêm 2 tháng 4 năm 1969, Phạm Thị Phàn lái xe dẫn đầu đoàn, vượt dốc Cổng Trời. Cô nặng hơn bốn mươi cân.",
+   "image": "Night: an old rounded olive-green 1960s army cargo truck with a canvas-covered bed and fresh leaves tied all over it, no markings climbs an extremely steep winding road between two high rocks that form a gate to the starry sky, very many dark trucks follow behind; behind the wheel, small but clearly visible, the tiny young woman driver.",
+   "title": "CỔNG TRỜI\\N2/4/1969",
+   "characters": [
+    "phan"
+   ],
+   "shots": [
+    {
+     "image": "s037b",
+     "at": 0.76
+    }
+   ]
+  },
+  {
+   "narration": "Ánh đèn dưới gầm xe hắt lên, máy bay phát hiện. Cô nhấn ga lao tới, cả đoàn bám theo.",
+   "image": "Close view at night in a truck cab: the tiny young woman driver with two braids leans forward with blazing determined eyes, both hands clutch the big steering wheel, orange light from outside on her face, speed lines.",
+   "characters": [
+    "phan"
+   ],
+   "shots": [
+    {
+     "image": "s038b",
+     "at": 0.565
+    }
+   ]
+  },
+  {
+   "narration": "Xe vừa qua khỏi, con dốc phía sau bốc cháy.",
+   "image": "Night: seen from the back of a racing truck, the steep mountain road behind it stands completely in bright orange flames between two high rocks; the leaf-covered line of trucks has just escaped and drives toward the viewer.",
+   "camera": {
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1.05
+     },
+     {
+      "t": 1,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1
+     }
+    ],
+    "shake": {
+     "at": 0.2,
+     "dur": 0.5,
+     "amp": 0.01
+    }
+   }
+  },
+  {
+   "narration": "Cũng quãng thời gian ấy, có chuyện lạ. Xe cứ nổ máy là máy bay tới.",
+   "image": "Night under the trees: a young driver in olive green has just turned the key of an old rounded olive-green 1960s army cargo truck with a canvas-covered bed and fresh leaves tied all over it, no markings, white engine sound lines; at once in the sky above the leaves dark planes appear, he looks up from the window with wide eyes.",
+   "title": "1968"
+  },
+  {
+   "narration": "Bộ đội nghi có biệt kích, lùng khắp rừng mà chẳng thấy ai. Chỉ thấy những \"cái cây\" lạ, cắm dưới đất, treo trên cành.",
+   "image": "Daylight in dense tall green jungle of the Truong Son mountains with vines, ferns and steep limestone hills: young Vietnamese soldiers of the jungle road in plain olive-green uniforms, soft plain olive cloth caps with nothing on them, black rubber sandals, clean-shaven search in a wide line between the ferns, one looks behind a tree trunk, one lifts a big leaf; puzzled raised eyebrows, nobody else there.",
+   "shots": [
+    {
+     "image": "s041b",
+     "at": 0.504
+    }
+   ]
+  },
+  {
+   "narration": "Lính ta gọi chúng là cây nhiệt đới. Trong thân cây là máy nghe trộm.",
+   "image": "Clear cutaway picture: a fake metal plant: a thin dark-green metal tube stuck in the ground like a spike, with four stiff thin leaf-like antenna twigs on top, looking almost like a small jungle shrub, very large in the middle; the front of its tube is cut open and shows a small round microphone, coils, wires and batteries inside; its spike is in the red soil, ferns around. Nobody in the scene: no people, no figures, no faces.",
+   "title": "CÂY NHIỆT ĐỚI",
+   "camera": {
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1
+     },
+     {
+      "t": 0.45,
+      "x": 0.5,
+      "y": 0.45,
+      "z": 1.35
+     },
+     {
+      "t": 1,
+      "x": 0.5,
+      "y": 0.45,
+      "z": 1.3905
+     }
+    ],
+    "ease": "out"
+   }
+  },
+  {
+   "narration": "Có lần, máy thu được tiếng một người lính nhờ bạn trèo lên gỡ chiếc dù. Anh muốn lấy vải cho người yêu may áo.",
+   "image": "High in a jungle tree: one of the young Vietnamese soldiers of the jungle road in plain olive-green uniforms, soft plain olive cloth caps with nothing on them, black rubber sandals, clean-shaven climbs along a branch and reaches for a small green parachute from which a dark-green metal tube with short antennas hangs; below another soldier waves up to him, happy and begging.",
+   "shots": [
+    {
+     "image": "s043b",
+     "at": 0.655
+    }
+   ]
+  },
+  {
+   "narration": "Ở Thái Lan, hai máy tính mạnh bậc nhất thời đó gom hết tiếng động, chỉ chỗ cho máy bay.",
+   "image": "A windowless American military computer hall in Thailand in 1968: two enormous grey-blue mainframe cabinets with turning tape reels and small coloured lamps, American airmen in plain olive-green flight suits with nothing written on them without helmets sit at desks with headphones and look at a wall map with only plain lines and light dots.",
+   "shots": [
+    {
+     "image": "s044b",
+     "at": 0.77
+    }
+   ]
+  },
+  {
+   "narration": "Hệ thống này tốn khoảng một tỷ đô la mỗi năm.",
+   "image": "A big funnel in a bright office: a cartoon stream of very many green dollar-like banknotes without any writing falls into the top of a giant grey machine with lamps, out of the bottom comes only a fake metal plant: a thin dark-green metal tube stuck in the ground like a spike, with four stiff thin leaf-like antenna twigs on top, looking almost like a small jungle shrub, small; a man in a suit wipes his forehead.",
+   "title": "1 TỶ ĐÔ LA\\NMỖI NĂM"
+  },
+  {
+   "narration": "Người ta có thể đập hết những cái cây ấy đi. Nhưng ở Binh trạm 34, anh Nguyễn Khang nghĩ khác.",
+   "image": "Jungle, EXACTLY TWO soldiers: on the left an angry young soldier, one of the young Vietnamese soldiers of the jungle road in plain olive-green uniforms, soft plain olive cloth caps with nothing on them, black rubber sandals, clean-shaven, lifts a big wooden stick over a fake metal plant: a thin dark-green metal tube stuck in the ground like a spike, with four stiff thin leaf-like antenna twigs on top, looking almost like a small jungle shrub; on the right the witty soldier from the character sheet (soft olive cloth cap with a visor, NOT a round helmet) grips the end of the stick with one hand to stop him and raises one finger of the other hand with a calm smile, he has an idea.",
+   "characters": [
+    "khang"
+   ]
+  },
+  {
+   "narration": "Nó thích nghe, thì cho nó nghe.",
+   "image": "Close view: the witty soldier squats beside a fake metal plant: a thin dark-green metal tube stuck in the ground like a spike, with four stiff thin leaf-like antenna twigs on top, looking almost like a small jungle shrub and looks at it sideways with a sly smile and one raised eyebrow, his hand cupped behind his ear, making fun of it.",
+   "title": "DÙNG NÓ\\NLỪA NÓ",
+   "characters": [
+    "khang"
+   ],
+   "camera": {
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1
+     },
+     {
+      "t": 0.45,
+      "x": 0.5,
+      "y": 0.45,
+      "z": 1.3
+     },
+     {
+      "t": 1,
+      "x": 0.5,
+      "y": 0.45,
+      "z": 1.3390000000000002
+     }
+    ],
+    "ease": "out"
+   }
+  },
+  {
+   "narration": "Anh em tháo râu ăng-ten cho máy điếc hẳn, rồi mang tới một nơi hoang vắng, tên là hang Chó Sói.",
+   "image": "Jungle: the witty soldier carefully unscrews the thin antenna twigs from the top of a dark-green metal tube, two comrades hold their breath behind him with fingers on their lips.",
+   "characters": [
+    "khang"
+   ],
+   "shots": [
+    {
+     "image": "s048b",
+     "at": 0.442
+    }
+   ]
+  },
+  {
+   "narration": "Họ xin một chiếc đài cũ, thu tiếng xe chạy, tiếng máy nổ.",
+   "image": "Jungle truck park: the witty soldier holds an old battered portable 1960s radio tape recorder: a dark-brown box with a carrying handle, two small round tape reels on the front, one round speaker grille, a bent silver antenna and a strip of cloth tape on one corner close to the running engine of an old rounded olive-green 1960s army cargo truck with a canvas-covered bed and fresh leaves tied all over it, no markings, white sound waves go from the engine into the recorder; a driver grins behind the wheel.",
+   "characters": [
+    "khang"
+   ],
+   "shots": [
+    {
+     "image": "s049b",
+     "at": 0.772
+    }
+   ]
+  },
+  {
+   "narration": "Cắm râu lại. Bật đài lên. Rồi rút thật xa, ngồi chờ.",
+   "image": "Dusk at the mouth of a lonely rocky cave: an old battered portable 1960s radio tape recorder: a dark-brown box with a carrying handle, two small round tape reels on the front, one round speaker grille, a bent silver antenna and a strip of cloth tape on one corner stands on a rock right next to a fake metal plant: a thin dark-green metal tube stuck in the ground like a spike, with four stiff thin leaf-like antenna twigs on top, looking almost like a small jungle shrub, white sound waves go from the recorder to the metal plant; a finger has just pressed a button on the recorder. Only hands visible, no faces.",
+   "shots": [
+    {
+     "image": "s050b",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "narration": "Không lâu sau, trên trời ù ù như tiếng xay lúa. B-52 tới.",
+   "image": "Night: from a dark trench with ferns the witty soldier and two comrades look up at the sky, seen from behind; high above in the navy sky appear three huge dark-grey B-52 bombers with very long swept-back wings and eight engines hanging in pairs under the wings, no markings with white humming sound rings.",
+   "characters": [
+    "khang"
+   ]
+  },
+  {
+   "narration": "Mười lăm ngày liền, hôm thì tiếng xe, hôm thì tiếng kéo pháo. Bom cứ rơi xuống chỗ không người.",
+   "image": "Night: far below in an empty rocky valley many orange explosions flash where nobody is; in the foreground on a safe hill the witty soldier and three young Vietnamese soldiers of the jungle road in plain olive-green uniforms, soft plain olive cloth caps with nothing on them, black rubber sandals, clean-shaven sit in a row like in a cinema and laugh with folded arms, seen from the side.",
+   "title": "15 NGÀY",
+   "characters": [
+    "khang"
+   ],
+   "shots": [
+    {
+     "image": "s052b",
+     "at": 0.211
+    }
+   ]
+  },
+  {
+   "narration": "Phía Mỹ còn có loại máy đánh hơi người, nhạy với mùi mồ hôi, mùi nước tiểu.",
+   "image": "Inside a noisy American helicopter over the jungle: American airmen in plain olive-green flight suits with nothing written on them watch a box with a round dial and a long hose that points down out of the open door like a sniffing nose; small wavy smell lines rise from the forest.",
+   "shots": [
+    {
+     "image": "s053b",
+     "at": 0.533
+    }
+   ]
+  },
+  {
+   "narration": "Bộ đội ta bèn treo những xô nước tiểu lên cây. Sau này, một tạp chí về không quân của Mỹ cũng kể lại chuyện ấy.",
+   "image": "Funny jungle scene: several old metal buckets hang by ropes from tree branches in an empty clearing, wavy yellowish smell lines rise from them; one of the young Vietnamese soldiers of the jungle road in plain olive-green uniforms, soft plain olive cloth caps with nothing on them, black rubber sandals, clean-shaven ties up the last bucket and pinches his nose with the other hand, laughing.",
+   "shots": [
+    {
+     "image": "s054b",
+     "at": 0.423
+    }
+   ]
+  },
+  {
+   "narration": "Có đoạn núi đá quá cứng, công binh còn nhử máy bay tới ném bom, rồi ra san đá làm đường.",
+   "image": "Daylight: a bare high wall of hard grey rock blocks a road under construction; two young Vietnamese soldiers of the jungle road in plain olive-green uniforms, soft plain olive cloth caps with nothing on them, black rubber sandals, clean-shaven with pickaxes sit exhausted before it and look up cleverly at the sky, where a small plane appears; one winks.",
+   "shots": [
+    {
+     "image": "s055b",
+     "at": 0.727
+    }
+   ]
+  },
+  {
+   "narration": "Nhưng rồi trên trời xuất hiện một đối thủ khác. Đó là chiếc AC-130.",
+   "image": "Night: a big dark-grey four-propeller AC-130 cargo aircraft with straight high wings and two gun barrels sticking out of its LEFT side, no markings flies slowly over dark mountains, very large and threatening in the frame, seen from its left side and below; moon, dark clouds. Nobody in the scene: no people, no figures, no faces.",
+   "title": "AC-130",
+   "camera": {
+    "whip": {
+     "dir": "left",
+     "dur": 0.3
+    },
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1.07
+     },
+     {
+      "t": 1,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1
+     }
+    ]
+   }
+  },
+  {
+   "narration": "Nó nhìn được trong đêm, dò ra hơi nóng động cơ, và bắn từ trên cao ba nghìn mét.",
+   "image": "Night, inside a dark aircraft: one of the American airmen in plain olive-green flight suits with nothing written on them looks at a round green screen that shows a small glowing white truck shape between black trees; green light on his face.",
+   "shots": [
+    {
+     "image": "s057b",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "narration": "Xe nổ máy là lộ. Lính lái xe gọi đây là nỗi sợ lớn nhất.",
+   "image": "Close view at night in a truck cab: a young male driver in olive green sits stiff behind the wheel with wide frightened eyes looking upward, his hand trembles at the ignition key, sweat drops; a slanted beam of light outside."
+  },
+  {
+   "narration": "Năm 1971, một sĩ quan Mỹ tự tin nói: đối phương từng có hai thứ, bóng đêm và rừng cây.",
+   "image": "A briefing room in 1971: a self-confident American officer in a plain khaki shirt with nothing on it stands with crossed arms before a big wall picture that shows only a black night sky on the left half and green trees on the right half; he smiles smugly."
+  },
+  {
+   "narration": "\"Giờ thì họ chẳng còn gì.\"",
+   "image": "Cartoon image of an idea: a big hand in a khaki sleeve wipes a dark-blue night sky and green trees off a wall picture with a cloth, and a tiny truck stands naked and alone on the empty beige area, looking startled. Only hands visible, no faces.",
+   "title": "\"GIỜ HỌ\\NCHẲNG CÒN GÌ\"",
+   "titleSize": 92,
+   "camera": {
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1
+     },
+     {
+      "t": 0.45,
+      "x": 0.5,
+      "y": 0.6,
+      "z": 1.3
+     },
+     {
+      "t": 1,
+      "x": 0.5,
+      "y": 0.6,
+      "z": 1.3390000000000002
+     }
+    ],
+    "ease": "out"
+   }
+  },
+  {
+   "narration": "Tư lệnh Đồng Sỹ Nguyên nhìn lại bài toán ấy. Chiếc máy bay kia giỏi nhất vào ban đêm.",
+   "image": "Command hut in the jungle at night: the tall commander with crew cut stands alone bent over a wide table with a hand-drawn map of only plain lines and a small wooden model of a four-propeller aircraft; an oil lamp, he thinks with narrowed eyes.",
+   "characters": [
+    "nguyen"
+   ],
+   "shots": [
+    {
+     "image": "s061b",
+     "at": 0.529
+    }
+   ]
+  },
+  {
+   "narration": "Vậy thì, ta chạy ban ngày.",
+   "image": "Brilliant sunny day: an old rounded olive-green 1960s army cargo truck with a canvas-covered bed and fresh leaves tied all over it, no markings drives straight toward the viewer, large, in full daylight out of a tunnel of green leaves, the young driver laughs broadly and leans out of the window; blue sky patches between the leaves, sunbeams.",
+   "title": "CHẠY BAN NGÀY",
+   "video": "omni"
+  },
+  {
+   "narration": "Nghe như tự sát. Giữa trưa, trên trời đầy máy bay, làm sao giấu nổi cả đoàn xe?",
+   "image": "Noon with a blazing sun: a row of old rounded olive-green 1960s army cargo trucks with canvas-covered beds, no markings stands completely exposed on a bare open red-earth plain; above them the blue sky is full of small grey fighter jets with bent wing tips, no markings; drivers look up in horror."
+  },
+  {
+   "narration": "Công binh mở những con đường nằm trọn dưới tán rừng già, gọi là đường kín.",
+   "image": "dense tall green jungle of the Truong Son mountains with vines, ferns and steep limestone hills, daylight: under a completely closed roof of giant trees young Vietnamese soldiers of the jungle road in plain olive-green uniforms, soft plain olive cloth caps with nothing on them, black rubber sandals, clean-shaven and young adult Vietnamese road volunteers in plain dark-green and brown work clothes, soft cloth hats, rubber sandals build a new red-earth road with shovels, hoes and baskets; green light, the sky is not visible.",
+   "title": "ĐƯỜNG KÍN",
+   "shots": [
+    {
+     "image": "s064b",
+     "at": 0.77
+    }
+   ]
+  },
+  {
+   "narration": "Chỗ nào hở trời, họ dựng giàn như giàn mướp, phủ lá lên, tưới nước cho cây luôn xanh.",
+   "image": "Daylight: young adult Vietnamese road volunteers in plain dark-green and brown work clothes, soft cloth hats, rubber sandals stand on ladders and lay leafy branches on a long arched bamboo trellis that spans a red-earth road like a garden arbour; an old rounded olive-green 1960s army cargo truck with a canvas-covered bed and fresh leaves tied all over it, no markings passes below in the shade.",
+   "shots": [
+    {
+     "image": "s065b",
+     "at": 0.671
+    }
+   ]
+  },
+  {
+   "narration": "Còn con đường cũ, ban đêm vẫn \"có xe chạy\".",
+   "image": "Night: an old open mountain road seen from far above, EMPTY of trucks, but along it shine many pairs of small yellow lights in a row like a truck convoy. Nobody in the scene: no people, no figures, no faces. Night, flat navy sky."
+  },
+  {
+   "narration": "Đó là những bình ắc quy, nối với bóng đèn, đặt dọc đường. Vẫn mẹo của chiếc đài năm nào.",
+   "image": "Night, close view at the roadside: two yellow round light bulbs on a short bamboo stake, connected by wires to a black car battery on the ground; behind it the same again and again along the road; one of the young Vietnamese soldiers of the jungle road in plain olive-green uniforms, soft plain olive cloth caps with nothing on them, black rubber sandals, clean-shaven connects the last wire with a sly smile.",
+   "title": "ĐOÀN XE GIẢ",
+   "camera": {
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1
+     },
+     {
+      "t": 0.45,
+      "x": 0.5,
+      "y": 0.6,
+      "z": 1.3
+     },
+     {
+      "t": 1,
+      "x": 0.5,
+      "y": 0.6,
+      "z": 1.3390000000000002
+     }
+    ],
+    "ease": "out"
+   }
+  },
+  {
+   "narration": "Máy bay cứ thế săn những ngọn đèn không người lái.",
+   "image": "Night: a big dark-grey four-propeller AC-130 cargo aircraft with straight high wings and two gun barrels sticking out of its LEFT side, no markings fires bright tracer lines down at pairs of small yellow lamps on bamboo stakes along an empty road; earth splashes, no trucks anywhere, and one lamp still shines cheekily. Nobody in the scene: no people, no figures, no faces."
+  },
+  {
+   "narration": "Đêm xuống, người lính lái xe được ngủ. Sáng ra, họ chạy giữa màu xanh.",
+   "image": "Quiet night under big trees: a young driver sleeps deeply and happily in a hammock tied to his parked leaf-covered truck, a cap over his chest, moonlight, fireflies.",
+   "shots": [
+    {
+     "image": "s069b",
+     "at": 0.557
+    }
+   ]
+  },
+  {
+   "narration": "Trước kia, một đêm đi được nhiều nhất một trăm ba mươi cây số. Nay, một ngày có thể tới bốn trăm.",
+   "image": "(HyperFrames: 130 km và 400 km)",
+   "video": "hf",
+   "veoAudio": false
+  },
+  {
+   "narration": "Riêng mùa khô 1970–1971, Không quân Mỹ báo cáo đã đánh trúng hai mươi nghìn xe tải.",
+   "image": "American office in 1971: a smiling officer in a plain khaki shirt proudly unrolls an extremely long paper list with countless tiny plain truck pictures that rolls across the floor and out of the door."
+  },
+  {
+   "narration": "Nhưng các trợ lý Thượng viện Mỹ nhận xét: con số ấy vượt xa số xe được cho là có trên cả miền Bắc.",
+   "image": "A senate office with wooden panels in 1971: two sceptical men in suits with glasses look at a small paper heap and a gigantic heap of toy trucks beside it, one scratches his head, the other raises an eyebrow.",
+   "shots": [
+    {
+     "image": "s072b",
+     "at": 0.429
+    }
+   ]
+  },
+  {
+   "narration": "Nhưng không phải lần nào mưu trí cũng cứu được người.",
+   "image": "Rainy grey afternoon: a narrow winding red-earth jungle road beside a high limestone cliff, wet leaves, an abandoned soft cloth hat lies on a stone at the roadside, a shovel leans beside it; quiet and sad. Nobody in the scene: no people, no figures, no faces.",
+   "camera": {
+    "black": 0.4,
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1
+     },
+     {
+      "t": 1,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1.06
+     }
+    ]
+   }
+  },
+  {
+   "narration": "Chiều 14 tháng 11 năm 1972, B-52 rải bom xuống đường 20 Quyết Thắng, Quảng Bình.",
+   "image": "Afternoon in November: exactly three huge dark-grey B-52 bombers with very long swept-back wings and eight engines hanging in pairs under the wings, no markings high in a grey sky above a narrow road between steep limestone cliffs, long rows of small dark bombs fall, first smoke clouds at the horizon. Nobody in the scene: no people, no figures, no faces.",
+   "title": "ĐƯỜNG 20\\N14/11/1972"
+  },
+  {
+   "narration": "Tám thanh niên xung phong chạy vào hang đá trú ẩn. Bốn nam, bốn nữ, đều quê Hoằng Hóa, Thanh Hóa.",
+   "image": "Eight young adult Vietnamese road volunteers in plain dark-green and brown work clothes, soft cloth hats, rubber sandals, exactly four young women and four young men, run together from a road with shovels into a dark cave mouth at the foot of a grey limestone cliff, helping each other, seen from behind; dust in the background.",
+   "shots": [
+    {
+     "image": "s075b",
+     "at": 0.526
+    }
+   ]
+  },
+  {
+   "narration": "Bom giết năm chiến sĩ pháo binh ngay gần cửa hang. Rồi một tảng đá khổng lồ sập xuống, bịt kín lối ra.",
+   "image": "Dust and shaking lines: a gigantic grey boulder breaks off a limestone cliff and comes down in front of a dark cave mouth at the foot of a grey limestone cliff, clouds of grey dust, small stones fly. Nobody in the scene: no people, no figures, no faces.",
+   "shots": [
+    {
+     "image": "s076b",
+     "at": 0.853
+    }
+   ],
+   "camera": {
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1.05
+     },
+     {
+      "t": 1,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1
+     }
+    ],
+    "shake": {
+     "at": 0.2,
+     "dur": 0.5,
+     "amp": 0.01
+    }
+   }
+  },
+  {
+   "narration": "Bên trong vẫn có tiếng người gọi. Đồng đội mang xe xích tới kéo, tảng đá không nhúc nhích.",
+   "image": "one single gigantic grey boulder, as big as a house, completely sealing the foot of a limestone cliff; three desperate young adult Vietnamese road volunteers in plain dark-green and brown work clothes, soft cloth hats, rubber sandals press their ears and hands against the rock and listen, eyes wide.",
+   "shots": [
+    {
+     "image": "s077b",
+     "at": 0.378
+    }
+   ]
+  },
+  {
+   "narration": "Không thể nổ mìn, vì sẽ giết chết người trong hang.",
+   "image": "Before one single gigantic grey boulder, as big as a house, completely sealing the foot of a limestone cliff: an army engineer in olive green slowly puts a small wooden box of explosives back on the ground and shakes his head, a comrade covers his face with one hand."
+  },
+  {
+   "narration": "Họ luồn một ống nhỏ qua kẽ đá, rót cháo loãng vào. Lính hành quân ngang qua, cũng dừng lại nghiêng bi đông cho từng ngụm nước.",
+   "image": "Close view: careful hands push a long thin tube into a narrow dark crack beside a huge grey rock, another hand pours thin white rice soup from a tin bowl into a small funnel at the end of the tube. Only hands visible, no faces.",
+   "shots": [
+    {
+     "image": "s079b",
+     "at": 0.405
+    }
+   ]
+  },
+  {
+   "narration": "Đến ngày thứ chín, người ta nghe tiếng một cô gái gọi mẹ. Rồi hang đá lặng im.",
+   "image": "Dusk in the rain: a young woman volunteer sits leaning against one single gigantic grey boulder, as big as a house, completely sealing the foot of a limestone cliff, her forehead and one palm on the stone, eyes closed, listening, tears; a small oil lamp beside her.",
+   "title": "NGÀY THỨ CHÍN",
+   "shots": [
+    {
+     "image": "s080b",
+     "at": 0.744
+    }
+   ]
+  },
+  {
+   "narration": "Người lớn nhất trong hang mới hai mươi tuổi.",
+   "image": "Quiet close view at the foot of a huge grey rock: EXACTLY EIGHT small soft cloth hats, in two neat rows of FOUR and FOUR, lie on the grass, a few small burning incense sticks before them, thin smoke, soft evening light. Nobody in the scene: no people, no figures, no faces."
+  },
+  {
+   "narration": "Đầu năm 1975, Trung đoàn công binh 575 nhận một lệnh lạ: mở sáu mươi cây số đường tới sát Buôn Ma Thuột, chỉ bằng cưa tay.",
+   "image": "Early 1975 in a flat highland forest of the Central Highlands: young Vietnamese soldiers of the jungle road in plain olive-green uniforms, soft plain olive cloth caps with nothing on them, black rubber sandals, clean-shaven in a long row, two men at each long hand saw, saw into the trunks of straight trees; no machines at all, sunbeams.",
+   "title": "1975",
+   "shots": [
+    {
+     "image": "s082b",
+     "at": 0.861
+    }
+   ],
+   "camera": {
+    "black": 0.4,
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1
+     },
+     {
+      "t": 1,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1.06
+     }
+    ]
+   }
+  },
+  {
+   "narration": "Không máy móc, không tiếng nổ. Mỗi thân cây chỉ cưa ba phần, chừa lại một phần cho cây vẫn đứng.",
+   "image": "Clear close picture of one straight tree trunk: a hand saw has cut three quarters through the trunk from the left, a thin uncut quarter on the right still holds the tree upright; two hands pull the saw out carefully. Only hands visible, no faces."
+  },
+  {
+   "narration": "Từ trên cao nhìn xuống, rừng vẫn là rừng.",
+   "image": "View from high above: an unbroken thick green forest to the horizon like a carpet, no road visible anywhere; a small grey observation plane without markings circles over it. Nobody in the scene: no people, no figures, no faces."
+  },
+  {
+   "narration": "Mười sáu năm sau ngày mở đường, họ lại đi không dấu, nói không tiếng.",
+   "image": "Dusk in the forest in 1975: a long line of young Vietnamese soldiers of the jungle road in plain olive-green uniforms, soft plain olive cloth caps with nothing on them, black rubber sandals, clean-shaven walks on stones through a stream without leaving footprints, hand saws on their shoulders wrapped in cloth; the first man turns to the viewer with one finger on his lips."
+  },
+  {
+   "narration": "Rạng sáng 10 tháng 3, xe tăng rồ máy, húc đổ hàng cây cưa sẵn. Con đường hiện ra.",
+   "image": "Before dawn: a big olive-green T-54 tank without markings rolls straight toward the viewer and pushes over a row of already sawn trees, trunks tip to both sides, splinters and dust, two yellow headlights.",
+   "title": "10/3/1975",
+   "camera": {
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1.05
+     },
+     {
+      "t": 1,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1
+     }
+    ],
+    "shake": {
+     "at": 0.2,
+     "dur": 0.5,
+     "amp": 0.01
+    }
+   }
+  },
+  {
+   "narration": "Buôn Ma Thuột được giải phóng. Chưa đầy hai tháng sau, cờ bay trên Dinh Độc Lập.",
+   "image": "Morning over a highland town with red-tiled roofs, red earth streets and thin smoke at the edge: joyful townspeople and young Vietnamese soldiers of the jungle road in plain olive-green uniforms, soft plain olive cloth caps with nothing on them, black rubber sandals, clean-shaven meet in the street, waving hands and hats, an olive-green tank stands behind them.",
+   "shots": [
+    {
+     "image": "s087b",
+     "at": 0.388
+    }
+   ]
+  },
+  {
+   "narration": "Lối mòn năm nào, giờ đã thành mạng đường gần hai mươi nghìn cây số.",
+   "image": "(HyperFrames: mạng đường 20.000 km)",
+   "video": "hf",
+   "veoAudio": false
+  },
+  {
+   "narration": "Để giữ con đường ấy, hơn hai mươi nghìn người đã ngã xuống. Tính ra, cứ mỗi cây số đường lại có một người nằm lại.",
+   "image": "Endless quiet rows of simple white gravestones without any writing on a green hill between pine trees, one small burning incense stick before each stone, soft morning mist, seen in deep perspective. Nobody in the scene: no people, no figures, no faces.",
+   "title": "HƠN 20.000\\NNGƯỜI NGÃ XUỐNG",
+   "shots": [
+    {
+     "image": "s089b",
+     "at": 0.526
+    }
+   ],
+   "titleSize": 92
+  },
+  {
+   "narration": "Năm 2025, khi tôn tạo hang đá trên đường 20, người ta tìm thấy hài cốt của những người năm ấy.",
+   "image": "Vietnam today: before a limestone cliff with an opened cave entrance and moved rocks, careful workers in plain blue helmets and work clothes stand with bowed heads and hats in their hands around a small table with a bowl of burning incense."
+  },
+  {
+   "narration": "Nhờ giám định ADN, chị Lê Thị Mai được trả lại tên. Em trai chị đã chờ hơn năm mươi năm.",
+   "image": "Vietnam today: an elderly Vietnamese man of 65 with short grey hair, clean-shaven, in a white shirt holds with both hands a framed old portrait photo; the photo shows exactly the young volunteer woman; his eyes are wet, he smiles softly.",
+   "characters": [
+    "mai"
+   ],
+   "shots": [
+    {
+     "image": "s091b",
+     "at": 0.591
+    }
+   ]
+  },
+  {
+   "narration": "Vậy, vì sao con đường không đứt?",
+   "image": "Evening light: a narrow winding red-earth jungle road with old bomb craters on both sides winds from the viewer's feet over many green mountain ridges into a golden sky. Nobody in the scene: no people, no figures, no faces.",
+   "camera": {
+    "black": 0.4,
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1
+     },
+     {
+      "t": 1,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1.06
+     }
+    ]
+   }
+  },
+  {
+   "narration": "Vì mỗi khi một lối bị chặn, lại có người tìm ra lối khác.",
+   "image": "High view: a red-earth jungle road ends at a huge bomb crater, but right before it a new small track already turns off into the green trees, young adult Vietnamese road volunteers in plain dark-green and brown work clothes, soft cloth hats, rubber sandals with shovels wave an old rounded olive-green 1960s army cargo truck with a canvas-covered bed and fresh leaves tied all over it, no markings onto the new track."
+  },
+  {
+   "narration": "Bằng đôi vai, bằng ống tre, bằng một giàn lá xanh.",
+   "image": "Three pictures side by side as three tall vertical panels with thick black borders: left panel a porter's back with a high load on a wooden back frame, middle panel a line of yellow-green bamboo pipes down a slope, right panel a green leaf arbour over a red road."
+  },
+  {
+   "narration": "Máy móc nghe được cả chuyện người lính xin mảnh dù may áo cho người yêu.",
+   "image": "Evening in a Vietnamese village: a young woman in a new blouse sewn from plain olive-green parachute cloth looks at herself in a small hand mirror and smiles shyly; needle, thread and a rest of the green cloth on a wooden table."
+  },
+  {
+   "narration": "Nhưng không cỗ máy nào đoán được, một chiếc đài cũ có thể lừa cả pháo đài bay.",
+   "image": "Low heroic view: an old battered portable 1960s radio tape recorder: a dark-brown box with a carrying handle, two small round tape reels on the front, one round speaker grille, a bent silver antenna and a strip of cloth tape on one corner, large in the foreground on a flat mossy rock, small and brave under a huge navy sky in which three huge dark-grey B-52 bombers with very long swept-back wings and eight engines hanging in pairs under the wings, no markings look tiny and turn away. Nobody in the scene: no people, no figures, no faces.",
+   "camera": {
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1
+     },
+     {
+      "t": 0.45,
+      "x": 0.5,
+      "y": 0.6,
+      "z": 1.25
+     },
+     {
+      "t": 1,
+      "x": 0.5,
+      "y": 0.6,
+      "z": 1.2875
+     }
+    ],
+    "ease": "out"
+   }
+  },
+  {
+   "narration": "Hôm nay, xe vẫn chạy trên đường Trường Sơn. Chẳng còn ai phải tắt đèn, cũng chẳng ai phải nói khẽ.",
+   "image": "Vietnam today, evening: a smooth modern asphalt mountain road with white edge lines winds through green mountains, colourful modern trucks and a bus drive with bright headlights; peaceful pink-free golden sky.",
+   "shots": [
+    {
+     "image": "s097b",
+     "at": 0.449
+    }
+   ]
+  },
+  {
+   "narration": "Lần tới đi ngang Trường Sơn, bạn nhớ bấm một hồi còi chào họ nhé.",
+   "image": "Vietnam today, sunrise: a modern red truck seen from behind drives away on a winding asphalt road through high green mountains into golden light, white sound waves of its horn on both sides; at the roadside on a small grassy bank a simple stone memorial without writing with burning incense.",
+   "camera": {
+    "path": [
+     {
+      "t": 0,
+      "x": 0.5,
+      "y": 0.55,
+      "z": 1.16
+     },
+     {
+      "t": 1,
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1
+     }
+    ],
+    "ease": "inout"
+   }
+  }
+ ]
+}

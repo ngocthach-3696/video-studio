@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "historyId": "781b8bbb-21d8-439d-83fa-71ecfa5219fd",
+  "currentRevision": "f7ddb636-3a64-4609-8a93-d64f7a967e59",
+  "pendingChanges": false,
+  "files": {
+    "assets/dat.json": {
+      "hash": "3aca81cf22039d9f74b3405e0308d50a243b03bab9b49c4704a1faa9cde746ad",
+      "content": "C:\\Users\\huynh.ngoc.thach\\.cache\\hyperframes\\history\\781b8bbb-21d8-439d-83fa-71ecfa5219fd\\blobs\\3a\\3aca81cf22039d9f74b3405e0308d50a243b03bab9b49c4704a1faa9cde746ad"
+    },
+    "assets/fonts/AlegreyaSC-Bold.ttf": {
+      "hash": "3ef96cbf3be7b84d9dff9b1aa1e2ac40eec0cf323ccd0638395cdef9c5a91528",
+      "content": "C:\\Users\\huynh.ngoc.thach\\.cache\\hyperframes\\history\\781b8bbb-21d8-439d-83fa-71ecfa5219fd\\blobs\\3e\\3ef96cbf3be7b84d9dff9b1aa1e2ac40eec0cf323ccd0638395cdef9c5a91528"
+    },
+    "assets/fonts/NotoSans-Bold.ttf": {
+      "hash": "7c15ac396d2ce6bc33a3b4efacdbd322c9e46376599a725c6f790d8036052cab",
+      "content": "C:\\Users\\huynh.ngoc.thach\\.cache\\hyperframes\\history\\781b8bbb-21d8-439d-83fa-71ecfa5219fd\\blobs\\7c\\7c15ac396d2ce6bc33a3b4efacdbd322c9e46376599a725c6f790d8036052cab"
+    },
+    "compositions/duong-ong.html": {
+      "hash": "471fcc245751ade5e61b89a1a4706f28ceabbe285af99167721b40d1bcf9bea6",
+      "content": "C:\\Users\\huynh.ngoc.thach\\.cache\\hyperframes\\history\\781b8bbb-21d8-439d-83fa-71ecfa5219fd\\blobs\\47\\471fcc245751ade5e61b89a1a4706f28ceabbe285af99167721b40d1bcf9bea6"
+    },
+    "compositions/mang-duong.html": {
+      "hash": "c1e66bcec5d4e84edb4b3560ebaf0a8d649fe4dce1b25576bde743e81a68f034",
+      "content": "C:\\Users\\huynh.ngoc.thach\\.cache\\hyperframes\\history\\781b8bbb-21d8-439d-83fa-71ecfa5219fd\\blobs\\c1\\c1e66bcec5d4e84edb4b3560ebaf0a8d649fe4dce1b25576bde743e81a68f034"
+    },
+    "compositions/so-130-400.html": {
+      "hash": "9d2584c61238e78f30fcbccca706ea3e96cf03b480d33be022b63aee5e0d8bdd",
+      "content": "C:\\Users\\huynh.ngoc.thach\\.cache\\hyperframes\\history\\781b8bbb-21d8-439d-83fa-71ecfa5219fd\\blobs\\9d\\9d2584c61238e78f30fcbccca706ea3e96cf03b480d33be022b63aee5e0d8bdd"
+    },
+    "compositions/vong-trai-dat.html": {
+      "hash": "017673e97eacfff80deaae7e5b08e56456290e28af9e14784516319d7ddc0c99",
+      "content": "C:\\Users\\huynh.ngoc.thach\\.cache\\hyperframes\\history\\781b8bbb-21d8-439d-83fa-71ecfa5219fd\\blobs\\01\\017673e97eacfff80deaae7e5b08e56456290e28af9e14784516319d7ddc0c99"
+    },
+    "hyperframes.json": {
+      "hash": "35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7",
+      "content": "C:\\Users\\huynh.ngoc.thach\\.cache\\hyperframes\\history\\781b8bbb-21d8-439d-83fa-71ecfa5219fd\\blobs\\35\\35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7"
+    },
+    "index.html": {
+      "hash": "2c88ff6e223fb50dfd2606846abc29255acbce5464c5e91fe42281ec75870312",
+      "content": "C:\\Users\\huynh.ngoc.thach\\.cache\\hyperframes\\history\\781b8bbb-21d8-439d-83fa-71ecfa5219fd\\blobs\\2c\\2c88ff6e223fb50dfd2606846abc29255acbce5464c5e91fe42281ec75870312"
+    },
+    "make-scenes.py": {
+      "hash": "91767f73ef11a129fb2abe6ea94fa8a48dec8bbc0bba1c32ac55a99f42032ab3",
+      "content": "C:\\Users\\huynh.ngoc.thach\\.cache\\hyperframes\\history\\781b8bbb-21d8-439d-83fa-71ecfa5219fd\\blobs\\91\\91767f73ef11a129fb2abe6ea94fa8a48dec8bbc0bba1c32ac55a99f42032ab3"
+    },
+    "meta.json": {
+      "hash": "dc83fe5cbbfc613d6a3760b12b00e71285a8a1f3eb90cdce17044ad46b441ebc",
+      "content": "C:\\Users\\huynh.ngoc.thach\\.cache\\hyperframes\\history\\781b8bbb-21d8-439d-83fa-71ecfa5219fd\\blobs\\dc\\dc83fe5cbbfc613d6a3760b12b00e71285a8a1f3eb90cdce17044ad46b441ebc"
+    },
+    "package.json": {
+      "hash": "a95277e357763f0338eca14205f0ea5f7d9d3e7f264bc85e607c69b035881a8e",
+      "content": "C:\\Users\\huynh.ngoc.thach\\.cache\\hyperframes\\history\\781b8bbb-21d8-439d-83fa-71ecfa5219fd\\blobs\\a9\\a95277e357763f0338eca14205f0ea5f7d9d3e7f264bc85e607c69b035881a8e"
+    },
+    "render.sh": {
+      "hash": "0188781980198833356d6dc100a4fc5f2fcdd59d8a83822a30b24932102ee0b1",
+      "content": "C:\\Users\\huynh.ngoc.thach\\.cache\\hyperframes\\history\\781b8bbb-21d8-439d-83fa-71ecfa5219fd\\blobs\\01\\0188781980198833356d6dc100a4fc5f2fcdd59d8a83822a30b24932102ee0b1"
+    },
+    "vong-trai-dat.mp4": {
+      "hash": "c680b705159f86d9258fed28b5350cd91270d186e670397b49f3a14f58303a03",
+      "content": "C:\\Users\\huynh.ngoc.thach\\.cache\\hyperframes\\history\\781b8bbb-21d8-439d-83fa-71ecfa5219fd\\blobs\\c6\\c680b705159f86d9258fed28b5350cd91270d186e670397b49f3a14f58303a03"
+    },
+    "duong-ong.mp4": {
+      "hash": "efc448ff28c3edcc1821f9b9cace649c5be4d3d355de34640c691b4894b03126",
+      "content": "C:\\Users\\huynh.ngoc.thach\\.cache\\hyperframes\\history\\781b8bbb-21d8-439d-83fa-71ecfa5219fd\\blobs\\ef\\efc448ff28c3edcc1821f9b9cace649c5be4d3d355de34640c691b4894b03126"
+    },
+    "so-130-400.mp4": {
+      "hash": "e8a2a2c97de00134e5ee6f7fded2ab8f9445b9b73c71b2e47d6cc5d86395b47e",
+      "content": "C:\\Users\\huynh.ngoc.thach\\.cache\\hyperframes\\history\\781b8bbb-21d8-439d-83fa-71ecfa5219fd\\blobs\\e8\\e8a2a2c97de00134e5ee6f7fded2ab8f9445b9b73c71b2e47d6cc5d86395b47e"
+    },
+    "mang-duong.mp4": {
+      "hash": "04c807a3984b0874a2e56ad71c092cba6fba70cda246ac6c85e6fc17abd00b87",
+      "content": "C:\\Users\\huynh.ngoc.thach\\.cache\\hyperframes\\history\\781b8bbb-21d8-439d-83fa-71ecfa5219fd\\blobs\\04\\04c807a3984b0874a2e56ad71c092cba6fba70cda246ac6c85e6fc17abd00b87"
+    }
+  },
+  "revisions": {
+    "f7ddb636-3a64-4609-8a93-d64f7a967e59": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1798463511196,
+      "endedAt": 1798463511224,
+      "files": {
+        "compositions/duong-ong.html": {
+          "before": "C:\\Users\\huynh.ngoc.thach\\.cache\\hyperframes\\history\\781b8bbb-21d8-439d-83fa-71ecfa5219fd\\blobs\\f5\\f5292414e1ae723340a354c9dbae8bfb4c36104b99f77fdd2c63ee35a80ece69",
+          "after": "C:\\Users\\huynh.ngoc.thach\\.cache\\hyperframes\\history\\781b8bbb-21d8-439d-83fa-71ecfa5219fd\\blobs\\47\\471fcc245751ade5e61b89a1a4706f28ceabbe285af99167721b40d1bcf9bea6"
+        },
+        "compositions/mang-duong.html": {
+          "before": "C:\\Users\\huynh.ngoc.thach\\.cache\\hyperframes\\history\\781b8bbb-21d8-439d-83fa-71ecfa5219fd\\blobs\\3b\\3b645c1c85082a1b4c723497f3e51f042f6655c742ceb529c8df13109157e340",
+          "after": "C:\\Users\\huynh.ngoc.thach\\.cache\\hyperframes\\history\\781b8bbb-21d8-439d-83fa-71ecfa5219fd\\blobs\\c1\\c1e66bcec5d4e84edb4b3560ebaf0a8d649fe4dce1b25576bde743e81a68f034"
+        },
+        "compositions/so-130-400.html": {
+          "before": "C:\\Users\\huynh.ngoc.thach\\.cache\\hyperframes\\history\\781b8bbb-21d8-439d-83fa-71ecfa5219fd\\blobs\\17\\1736ce8ec2f6428dc877f467e18a3ccbe9464199b85e7ace9b04a6359d7f1b24",
+          "after": "C:\\Users\\huynh.ngoc.thach\\.cache\\hyperframes\\history\\781b8bbb-21d8-439d-83fa-71ecfa5219fd\\blobs\\9d\\9d2584c61238e78f30fcbccca706ea3e96cf03b480d33be022b63aee5e0d8bdd"
+        },
+        "duong-ong.mp4": {
+          "before": null,
+          "after": "C:\\Users\\huynh.ngoc.thach\\.cache\\hyperframes\\history\\781b8bbb-21d8-439d-83fa-71ecfa5219fd\\blobs\\ef\\efc448ff28c3edcc1821f9b9cace649c5be4d3d355de34640c691b4894b03126"
+        },
+        "make-scenes.py": {
+          "before": "C:\\Users\\huynh.ngoc.thach\\.cache\\hyperframes\\history\\781b8bbb-21d8-439d-83fa-71ecfa5219fd\\blobs\\3c\\3cde666c907f4227c8aca8bc7fa68b943b9a8a23a23dee383f9caa7bd1bc101e",
+          "after": "C:\\Users\\huynh.ngoc.thach\\.cache\\hyperframes\\history\\781b8bbb-21d8-439d-83fa-71ecfa5219fd\\blobs\\91\\91767f73ef11a129fb2abe6ea94fa8a48dec8bbc0bba1c32ac55a99f42032ab3"
+        },
+        "mang-duong.mp4": {
+          "before": null,
+          "after": "C:\\Users\\huynh.ngoc.thach\\.cache\\hyperframes\\history\\781b8bbb-21d8-439d-83fa-71ecfa5219fd\\blobs\\04\\04c807a3984b0874a2e56ad71c092cba6fba70cda246ac6c85e6fc17abd00b87"
+        },
+        "so-130-400.mp4": {
+          "before": null,
+          "after": "C:\\Users\\huynh.ngoc.thach\\.cache\\hyperframes\\history\\781b8bbb-21d8-439d-83fa-71ecfa5219fd\\blobs\\e8\\e8a2a2c97de00134e5ee6f7fded2ab8f9445b9b73c71b2e47d6cc5d86395b47e"
+        },
+        "vong-trai-dat.mp4": {
+          "before": null,
+          "after": "C:\\Users\\huynh.ngoc.thach\\.cache\\hyperframes\\history\\781b8bbb-21d8-439d-83fa-71ecfa5219fd\\blobs\\c6\\c680b705159f86d9258fed28b5350cd91270d186e670397b49f3a14f58303a03"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "94db65ba-7a26-4521-a512-0dc589a82694",
+      "completedAt": 1798463543767,
+      "output": "C:\\Users\\huynh.ngoc.thach\\Desktop\\video-studio\\history\\projects\\tap-le\\duong-truong-son\\videos\\hf-xem-thu.mp4",
+      "status": "completed",
+      "revision": "f7ddb636-3a64-4609-8a93-d64f7a967e59"
+    },
+    "retainedRevisions": [
+      "f7ddb636-3a64-4609-8a93-d64f7a967e59"
+    ]
+  },
+  "pendingArtifactCleanup": []
+}

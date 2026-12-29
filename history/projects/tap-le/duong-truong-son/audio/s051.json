@@ -1,0 +1,71 @@
+{
+ "key": "6ff70a61eb24",
+ "duration": 4.440813,
+ "words": [
+  {
+   "start": 0.168,
+   "end": 0.497,
+   "text": "Không"
+  },
+  {
+   "start": 0.497,
+   "end": 0.731,
+   "text": "lâu"
+  },
+  {
+   "start": 0.731,
+   "end": 1.036,
+   "text": "sau,"
+  },
+  {
+   "start": 1.2,
+   "end": 1.482,
+   "text": "trên"
+  },
+  {
+   "start": 1.482,
+   "end": 1.763,
+   "text": "trời"
+  },
+  {
+   "start": 1.763,
+   "end": 1.904,
+   "text": "ù"
+  },
+  {
+   "start": 1.904,
+   "end": 2.045,
+   "text": "ù"
+  },
+  {
+   "start": 2.045,
+   "end": 2.279,
+   "text": "như"
+  },
+  {
+   "start": 2.279,
+   "end": 2.608,
+   "text": "tiếng"
+  },
+  {
+   "start": 2.608,
+   "end": 2.842,
+   "text": "xay"
+  },
+  {
+   "start": 2.842,
+   "end": 3.208,
+   "text": "lúa."
+  },
+  {
+   "start": 3.405,
+   "end": 3.686,
+   "text": "B-52"
+  },
+  {
+   "start": 3.686,
+   "end": 4.052,
+   "text": "tới."
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "bam": {
+  "provider": "manual"
+ },
+ "sinh": {
+  "provider": "manual"
+ },
+ "dam": {
+  "provider": "manual"
+ },
+ "phan": {
+  "provider": "manual"
+ },
+ "khang": {
+  "provider": "manual"
+ },
+ "nguyen": {
+  "provider": "manual"
+ },
+ "mai": {
+  "provider": "manual"
+ }
+}

@@ -1,0 +1,18 @@
+# Tiến độ – Đường Trường Sơn
+- [x] Nghiên cứu + sources.md; kịch bản 98 câu CHỐT 2026-12-28 (người dùng: "ok chốt. làm hết lun đi nhé")
+- [x] Giọng: 98 câu, mỗi câu 1 lần, tổng 454,7 s (audio/). s006 chỉ thêm fade + lặng cuối.
+- [x] 7 nhân vật (characters/). Dự án Flow "Đường Trường Sơn" 9874b6a8-a7a3-4a55-9af0-32b827a3f6de
+- [x] HyperFrames: s023 vong-trai-dat, s035 duong-ong, s070 so-130-400, s088 mang-duong
+- [x] Ảnh Flow: đủ 140 ảnh (flow-jobs.json). Chạy nền bằng .playwright-mcp/batch-truongson-bg.js, gom bằng gom.sh, chờ bằng cho.sh
+  - 2026-12-28 21:05: Flow CHẶN ("hoạt động bất thường"), s041b và s042 hỏng liền nhau. Làm tiếp: `bash lot.sh missing` xem ảnh thiếu, `bash lot.sh serve` (cổng 8771), `bash lot.sh next 200`, chạy batch-truongson-bg.js, log -> gom.sh
+  - 2026-12-29: Flow hết chặn, chạy tiếp từ s041b. Chrome hay ngắt điều khiển tab (tab vẫn còn; nghi do tiện ích khác): batch-truongson-bg.js tự nối lại. Canh nền: canh.sh N. s046 vẽ sai Khang (mũ cối) -> images/_loi, tạo lại
+  - 2026-12-29 17:35: Flow CHẶN lần 2 ("hoạt động bất thường") ở s082 sau ~50 ảnh/1,5 giờ. Còn 24 ảnh (`bash lot.sh missing`), gồm làm lại s046, s075b, s081 (prompt đã sửa, ảnh hỏng ở images/_loi). s052b đã xóa bớt vạch còn 15.
+  - Chạy tiếp: đổi SP trong lot.sh sang scratchpad phiên mới -> `lot.sh refs`, `lot.sh next 200`, `lot.sh serve` (nền) -> batch-truongson-bg.js -> `canh.sh 14` (nền) -> gom bằng `gomt.sh` (dòng "id t0 t1" từ __ts.log)
+  - Omni: chép videos/v2/khung-dau/*, omni-prompts.json (đổi tên prompts.json), model.txt ("Omni 1.2 Flash"), omni-ids.json vào SP; khung s098 làm khi có ảnh; Flow phải ở chế độ Video > Khung hình
+  - 2026-12-29 18:32: chạy lại từ 18:01 được 23 ảnh rồi CHẶN lần 3 ở s098. CHỈ CÒN THIẾU s098 (chờ ~25 phút là chạy lại được một đợt). s094 đã cắt dải đen đáy.
+- [x] Chữ trên biển: s010, s089b (LIỆT SĨ CHƯA BIẾT TÊN), s098 (ĐỜI ĐỜI NHỚ ƠN)
+- [x] Clip Omni 9/10: s001-s006 s008 s009 s062 (videos/v2/*-omni.mp4; s002-noi kéo 1.08x). s098 bị Flow chặn 2 lần -> dùng ảnh tĩnh + lùi máy (CAMERA 98). Khung đầu s098 vẫn ở videos/v2/khung-dau, nếu làm sau: kéo thành s098-noi.mp4 >= 6,5 s
+- [x] Nhạc: music/bgm.wav 482,6 s (video 473,6 + 9)
+- [x] Render 2026-12-29 19:11: final.mp4 473,6 s, 206 MB. Đã soát: 0 chỗ hở tiếng, -15,9 LUFS, logo đủ 19 điểm cắt, 28 chữ lớn không tràn, cảnh cuối không đứng hình (đứng 1,4 s ở 5:21 là chủ ý của HyperFrames s070)
+- [x] Dọn dẹp + commit/push 2026-12-29. CÒN: đưa final.mp4 lên Drive (tên "Đường Trường Sơn.mp4"). Flow đang để chế độ Video > Khung hình: đổi lại Hình ảnh trước khi tạo ảnh tập sau
+- [x] Bìa thumbnail/BIA-CHON.png (nền s006); [x] caption.txt
